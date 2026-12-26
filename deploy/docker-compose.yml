@@ -1,0 +1,61 @@
+name: labhtex
+
+services:
+  sootra:
+    build:
+      context: ../project-2-sootra
+    restart: unless-stopped
+    environment:
+      GROQ_API_KEY: ${GROQ_API_KEY:?Set GROQ_API_KEY in deploy/.env}
+      SOOTRA_GROQ_MODEL: ${SOOTRA_GROQ_MODEL:-openai/gpt-oss-120b}
+      HF_HOME: /app/.cache/huggingface
+    expose:
+      - "7860"
+    volumes:
+      - hf_cache:/app/.cache/huggingface
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:7860/api/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 10
+      start_period: 120s
+
+  tantu:
+    build:
+      context: ../project-1-tantu
+    restart: unless-stopped
+    environment:
+      HF_HOME: /app/.cache/huggingface
+    expose:
+      - "7860"
+    volumes:
+      - hf_cache:/app/.cache/huggingface
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:7860/api/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 10
+      start_period: 300s
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on:
+      - sootra
+      - tantu
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      SOOTRA_HOST: ${SOOTRA_HOST:?Set SOOTRA_HOST in deploy/.env}
+      TANTU_HOST: ${TANTU_HOST:?Set TANTU_HOST in deploy/.env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  hf_cache:
+  caddy_data:
+  caddy_config:

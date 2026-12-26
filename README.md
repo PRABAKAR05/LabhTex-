@@ -32,6 +32,22 @@ py -m uvicorn app:app --host 127.0.0.1 --port 8010
 
 Open <http://127.0.0.1:8010>. You can also put the key in a local `.env` or `.groq_key` file (see `.env.example`); both are git-ignored.
 
+## Hosting
+
+Ready-to-run container configuration is included for both apps:
+
+- `project-1-tantu/Dockerfile` and `project-2-sootra/Dockerfile` — CPU-only container images (Python 3.12, port 7860)
+- [`deploy/`](deploy/) — Docker Compose stack with Caddy (automatic HTTPS) and a step-by-step guide for a free Oracle Cloud Always Free VM: [`deploy/README.md`](deploy/README.md)
+
+On any Ubuntu VM with Docker and ports 80/443 open:
+
+```bash
+git clone https://github.com/PRABAKAR05/LabhTex-.git
+cd LabhTex-/deploy
+cp .env.example .env    # add GROQ_API_KEY and your two hostnames
+docker compose up -d --build
+```
+
 ## Repository notes
 
 - **No API keys are committed.** `.env`, `.env.local` and `.groq_key` are ignored in both projects.

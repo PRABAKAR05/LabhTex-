@@ -1,0 +1,14 @@
+.git
+.venv
+venv
+__pycache__
+.pytest_cache
+*.pyc
+*.pyo
+*.zip
+*.log
+data/raw
+data/build.log
+data/contact_sheet.jpg
+data/sample_check.jpg
+data/color_check.jpg
