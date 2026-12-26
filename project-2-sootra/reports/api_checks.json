@@ -1,0 +1,199 @@
+{
+  "base_url": "http://127.0.0.1:8010",
+  "checks": [
+    {
+      "name": "GET / serves the SPA",
+      "ok": true,
+      "detail": "status=200 bytes=28582"
+    },
+    {
+      "name": "GET /static/app.js",
+      "ok": true,
+      "detail": "status=200 bytes=61342"
+    },
+    {
+      "name": "GET /static/styles.css",
+      "ok": true,
+      "detail": "status=200 bytes=55160"
+    },
+    {
+      "name": "GET /api/health",
+      "ok": true,
+      "detail": "{\"llm\": \"Groq \\u00b7 openai/gpt-oss-120b\", \"indexed\": {\"baseline\": 61, \"improved\": 105}}"
+    },
+    {
+      "name": "GET /api/samples",
+      "ok": true,
+      "detail": "Q01:single_source, Q05:single_source, Q07:multi_source, Q08:multi_source, Q10:multi_source, Q12:unanswerable"
+    },
+    {
+      "name": "GET /api/documents",
+      "ok": true,
+      "detail": "9 docs, disclaimer=222 chars"
+    },
+    {
+      "name": "GET /api/evaluation",
+      "ok": true,
+      "detail": "status=complete improved_pass=0.9333"
+    },
+    {
+      "name": "GET /api/evaluation/file",
+      "ok": true,
+      "detail": "bytes=352548"
+    },
+    {
+      "name": "POST /api/chat whitespace-only question -> 400",
+      "ok": true,
+      "detail": "status=400 detail=Please type a question."
+    },
+    {
+      "name": "POST /api/chat >500 chars -> 422",
+      "ok": true,
+      "detail": "status=422"
+    },
+    {
+      "name": "POST /api/chat unknown mode -> 422",
+      "ok": true,
+      "detail": "status=422"
+    },
+    {
+      "name": "POST /api/chat missing question -> 422",
+      "ok": true,
+      "detail": "status=422"
+    },
+    {
+      "name": "POST /api/chat improved Q03",
+      "ok": true,
+      "detail": "status=200 attribution=explicit cites=['quality_inspection'] latency=1.1s"
+    },
+    {
+      "name": "POST /api/chat improved Q14 refuses",
+      "ok": true,
+      "detail": "status=200 trigger=llm_refusal cites=0 latency=1.3s"
+    },
+    {
+      "name": "POST /api/chat baseline Q03",
+      "ok": true,
+      "detail": "status=200 cites=0 raw_len=170 latency=1.3s"
+    }
+  ],
+  "improved_q03": {
+    "answer": "Defects over 9 inches score 4 points, and a roll is rejected if the average for the roll exceeds 20 points per 100 square yards. Source: [S1]",
+    "refused": false,
+    "citations": [
+      {
+        "n": 1,
+        "doc_id": "quality_inspection",
+        "section": "2. Fabric inspection › 2.1 The four-point system",
+        "page": 1
+      }
+    ],
+    "guardrail": {
+      "checked": true,
+      "valid_citations": [
+        1
+      ],
+      "dropped_citations": [],
+      "attribution": "explicit",
+      "sentences": []
+    },
+    "timings_ms": {
+      "retrieval": 33.2,
+      "llm": 1073.9,
+      "total": 1107.2
+    },
+    "provider": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "label": "Groq · openai/gpt-oss-120b"
+    },
+    "variant": "hybrid_structured",
+    "top_k": 6,
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "quality_inspection-002",
+        "dense": 0.7605,
+        "bm25": 58.7179,
+        "rrf": 0.03279,
+        "cited": 1
+      },
+      {
+        "rank": 2,
+        "chunk_id": "quality_inspection-003",
+        "dense": 0.5362,
+        "bm25": 18.3185,
+        "rrf": 0.03226,
+        "cited": null
+      },
+      {
+        "rank": 3,
+        "chunk_id": "quality_inspection-009",
+        "dense": 0.3765,
+        "bm25": 5.7529,
+        "rrf": 0.03126,
+        "cited": null
+      },
+      {
+        "rank": 4,
+        "chunk_id": "quality_inspection-004",
+        "dense": 0.3461,
+        "bm25": 5.0197,
+        "rrf": 0.03054,
+        "cited": null
+      },
+      {
+        "rank": 5,
+        "chunk_id": "quality_inspection-005",
+        "dense": 0.2902,
+        "bm25": 8.6509,
+        "rrf": 0.03037,
+        "cited": null
+      },
+      {
+        "rank": 6,
+        "chunk_id": "supplier_onboarding-012",
+        "dense": 0.3622,
+        "bm25": 4.3966,
+        "rrf": 0.02971,
+        "cited": null
+      }
+    ]
+  },
+  "improved_q14": {
+    "answer": "The available documents do not contain enough information to answer this question.",
+    "refusal_trigger": "llm_refusal",
+    "guardrail": {
+      "checked": true,
+      "valid_citations": [],
+      "dropped_citations": [],
+      "attribution": "model_refusal"
+    },
+    "timings_ms": {
+      "retrieval": 10.4,
+      "llm": 1252.5,
+      "total": 1263.1
+    }
+  },
+  "baseline_q03": {
+    "answer": "Defects that are longer than 9 inches receive **4 points** under the four‑point system. A roll is rejected when its **average exceeds 20 points per 100 square yards**【1】.",
+    "raw_answer": "Defects that are longer than 9 inches receive **4 points** under the four‑point system. A roll is rejected when its **average exceeds 20 points per 100 square yards**【1】.",
+    "guardrail": {
+      "checked": false,
+      "valid_citations": [],
+      "dropped_citations": [],
+      "attribution": "none"
+    },
+    "citations": [],
+    "timings_ms": {
+      "retrieval": 29.1,
+      "llm": 1245.9,
+      "total": 1275.1
+    },
+    "variant": "dense_fixed",
+    "top_k": 4
+  },
+  "passed": true,
+  "passed_count": 15,
+  "total": 15
+}

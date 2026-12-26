@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tantu is a visual search engine for fashion and textile images, built with FashionSigLIP, flip TTA and an exact FAISS index.">
+  <meta name="theme-color" content="#f3eee4">
+  <title>Tantu — Find the cloth by looking at it</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#search" data-home-link aria-label="Tantu home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="currentColor"/>
+        <path d="M9 7v18M16 7v18M23 7v18" stroke="#f6f0e5" stroke-width="2.3" stroke-linecap="round"/>
+        <path d="M6.5 10.5h19M6.5 16h19M6.5 21.5h19" stroke="#f6f0e5" stroke-width="2.3" stroke-linecap="round" opacity=".55"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-word">Tantu</span>
+        <span class="brand-sub">visual textile search</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary">
+      <button class="nav-link is-active" type="button" data-view="search" aria-current="page">Search</button>
+      <button class="nav-link" type="button" data-view="benchmark">Benchmark</button>
+      <button class="nav-link" type="button" data-view="method">Method</button>
+    </nav>
+
+    <div class="header-meta" aria-label="Index status">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span id="header-count">1,000 pieces · 29 categories</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================ SEARCH -->
+    <section class="view is-active" id="view-search" data-view-panel="search" aria-labelledby="search-title">
+      <div class="hero">
+        <div class="hero-main">
+          <p class="eyebrow"><span class="eyebrow-num">01</span> Visual search for fashion &amp; textile</p>
+          <h1 id="search-title">Find the cloth<br>by <em>looking</em> at it.</h1>
+        </div>
+        <div class="hero-aside">
+          <p class="hero-lead">Upload a photograph or start with a piece from the archive. Tantu reads shape, print and colour, then returns the five nearest pieces from a thousand fashion products.</p>
+          <dl class="hero-facts" aria-label="Archive facts">
+            <div><dt>Archive</dt><dd>1,000</dd></div>
+            <div><dt>Categories</dt><dd>29</dd></div>
+            <div><dt>Embedding</dt><dd>768-d</dd></div>
+            <div><dt>Matches</dt><dd>Top 5</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="workspace">
+        <aside class="query-panel" id="query-panel" aria-label="Query image and retrieval settings">
+          <!-- Empty state; replaced by app.js once a query is active. -->
+          <div class="query-empty">
+            <div class="panel-heading">
+              <p class="eyebrow eyebrow-tight"><span class="eyebrow-num">A</span> Your query</p>
+              <h2>Start with an image</h2>
+            </div>
+            <label class="dropzone" id="dropzone" for="file-input" tabindex="0">
+              <span class="drop-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none">
+                  <rect x="5" y="5" width="30" height="30" rx="9" stroke="currentColor" stroke-width="1.6" stroke-dasharray="4 4"/>
+                  <path d="M20 26V14M20 14l-5 5M20 14l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="drop-title">Drop an image here</span>
+              <span class="drop-sub">or <u>browse your files</u></span>
+            </label>
+            <p class="field-hint">JPG, PNG or WebP · up to 12 MB. Product shots and flat-lays work best.</p>
+            <ol class="mini-steps" aria-label="How Tantu reads a piece">
+              <li><span>1</span><p><strong>Reads the piece</strong> with a fashion-tuned vision encoder.</p></li>
+              <li><span>2</span><p><strong>Pairs it with its mirror</strong> (flip TTA) for a steadier match.</p></li>
+              <li><span>3</span><p><strong>Returns five neighbours</strong> from an exact FAISS index.</p></li>
+            </ol>
+          </div>
+        </aside>
+
+        <section class="results-area" id="results-area" aria-live="polite" aria-busy="false">
+          <!-- Empty state; replaced by app.js when a search starts. -->
+          <div class="results-head">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-num">B</span> Or begin with a piece</p>
+              <h2>Six from the archive.</h2>
+            </div>
+            <p class="results-intro">Pick any piece and Tantu will find its five closest neighbours. The chosen item itself is left out of the results.</p>
+          </div>
+          <div class="sample-grid" id="sample-grid" aria-label="Sample query images">
+            <div class="sample-loading">Loading the archive…</div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ========================================================= BENCHMARK -->
+    <section class="view" id="view-benchmark" data-view-panel="benchmark" aria-labelledby="benchmark-title" hidden>
+      <div class="page-head">
+        <p class="eyebrow"><span class="eyebrow-num">02</span> Evidence, not adjectives</p>
+        <h1 id="benchmark-title">Before &amp; after, <em>measured.</em></h1>
+        <p class="page-lead">The improved retriever is evaluated against a general-purpose CLIP baseline on the same held-out catalogue queries. Relevance is a clear, reproducible proxy: two pieces count as a match when they share the same <code>article_type</code>.</p>
+      </div>
+
+      <div id="benchmark-content" class="benchmark-content">
+        <div class="loading-block">
+          <span class="spinner" aria-hidden="true"></span>
+          <p>Reading the benchmark report…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ METHOD -->
+    <section class="view" id="view-method" data-view-panel="method" aria-labelledby="method-title" hidden>
+      <div class="page-head">
+        <p class="eyebrow"><span class="eyebrow-num">03</span> How it works</p>
+        <h1 id="method-title">How Tantu <em>sees</em> cloth.</h1>
+        <p class="page-lead">A deliberately small system: one fashion-tuned embedding model with flip TTA, one exact vector index, and an optional colour re-ranker that was tested and left off by default. No training from scratch, no external API keys, no managed database.</p>
+      </div>
+
+      <div class="method-body">
+        <section aria-labelledby="pipeline-title">
+          <div class="section-head">
+            <p class="eyebrow eyebrow-tight"><span class="eyebrow-num">A</span> Retrieval pipeline</p>
+            <h2 id="pipeline-title">From pixels to five neighbours.</h2>
+          </div>
+          <ol class="pipeline" aria-label="Tantu retrieval pipeline">
+            <li class="pipe-step">
+              <span class="pipe-num">01</span>
+              <div class="pipe-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="6" width="28" height="28" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="15" cy="15" r="2.6" fill="currentColor"/><path d="M8 29l8-8 6 5 5-5 6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>Query image</h3>
+              <p>An upload or a catalogue sample. EXIF rotation is applied; transparency is composited onto white.</p>
+              <span class="tech-chip">PIL · ≤ 12 MB</span>
+            </li>
+            <li class="pipe-step">
+              <span class="pipe-num">02</span>
+              <div class="pipe-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none"><path d="M9 11h22M9 20h22M9 29h22" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="15" cy="11" r="3.2" fill="currentColor"/><circle cx="25" cy="20" r="3.2" fill="currentColor"/><circle cx="18" cy="29" r="3.2" fill="currentColor"/></svg>
+              </div>
+              <h3>Embedding</h3>
+              <p>Marqo-FashionSigLIP encodes the piece into a 768-d vector. Flip TTA averages the view with its mirror.</p>
+              <span class="tech-chip">OpenCLIP · L2-normalised</span>
+            </li>
+            <li class="pipe-step">
+              <span class="pipe-num">03</span>
+              <div class="pipe-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none"><circle cx="16" cy="16" r="8" stroke="currentColor" stroke-width="1.7"/><path d="M22 22l9 9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M12 16h8M16 12v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <h3>Candidate retrieval</h3>
+              <p>Inner product on unit vectors equals cosine similarity. FAISS returns the exact top 5; colour re-ranking, when switched on, reorders the top 50.</p>
+              <span class="tech-chip">FAISS IndexFlatIP · exact</span>
+            </li>
+            <li class="pipe-step">
+              <span class="pipe-num">04</span>
+              <div class="pipe-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none"><path d="M8 25c5-10 8 6 13-4s7 3 11-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="11" cy="13" r="3" fill="currentColor" opacity=".85"/><circle cx="20" cy="12" r="3" fill="currentColor" opacity=".55"/><circle cx="29" cy="13" r="3" fill="currentColor" opacity=".3"/></svg>
+              </div>
+              <h3>Optional colour re-rank</h3>
+              <p>A foreground CIELAB histogram (216-d) can be blended into the top 50 candidates. It is off by default: every non-zero weight lowered dev Precision@5.</p>
+              <span class="tech-chip">Tested · not selected</span>
+            </li>
+            <li class="pipe-step pipe-step-result">
+              <span class="pipe-num">05</span>
+              <div class="pipe-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none"><rect x="5" y="7" width="13" height="26" rx="3" stroke="currentColor" stroke-width="1.7"/><rect x="22" y="7" width="13" height="26" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M9 12h5M26 12h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </div>
+              <h3>Top 5 results</h3>
+              <p>Results are returned with a match score (cosine similarity × 100) and, when colour re-ranking is on, its visual and colour components.</p>
+              <span class="tech-chip">FastAPI + vanilla JS</span>
+            </li>
+          </ol>
+        </section>
+
+        <section aria-labelledby="choices-title">
+          <div class="section-head">
+            <p class="eyebrow eyebrow-tight"><span class="eyebrow-num">B</span> Technology choices</p>
+            <h2 id="choices-title">Chosen for fit, compared honestly.</h2>
+          </div>
+          <div class="choice-grid">
+            <article class="choice-card">
+              <p class="choice-kicker">Embedding model</p>
+              <h3>Marqo-FashionSigLIP <span class="chosen-tag">Chosen</span></h3>
+              <p class="choice-why">A SigLIP ViT-B/16 fine-tuned on fashion products. With flip TTA, the final system lifts Precision@5 on the held-out split from <strong data-bind="base-p5">—</strong> to <strong data-bind="imp-p5">—</strong> over general CLIP, and remains a drop-in OpenCLIP model.</p>
+              <div class="table-wrap">
+                <table class="compare-table">
+                  <thead><tr><th scope="col">Option</th><th scope="col">Strengths</th><th scope="col">Trade-offs</th></tr></thead>
+                  <tbody>
+                    <tr class="is-chosen"><th scope="row">Marqo-FashionSigLIP</th><td>Fashion-specific shape, category and detail cues; strongest measured retrieval here.</td><td>~203M parameters; about 3× slower per view on CPU than ViT-B/32, and flip TTA doubles query encoding (1,221 ms vs 235 ms per query here).</td></tr>
+                    <tr><th scope="row">OpenCLIP ViT-B/32 <span class="baseline-tag">Baseline</span></th><td>Fast, small, general-purpose; no domain assumptions.</td><td>Weaker fine-grained fashion and category matching; misses subtle print differences.</td></tr>
+                    <tr><th scope="row">OpenAI CLIP ViT-B/32</th><td>Well-known reference; broad ecosystem.</td><td>Same general-domain limitation; typically needs OpenAI-hosted weights and is not fashion-tuned.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="choice-card">
+              <p class="choice-kicker">Vector store</p>
+              <h3>FAISS IndexFlatIP <span class="chosen-tag">Chosen</span></h3>
+              <p class="choice-why">With 1,000 vectors, exact brute-force cosine search is already sub-millisecond. FAISS needs no server, persists to one file and removes any recall-versus-speed trade-off at this scale.</p>
+              <div class="table-wrap">
+                <table class="compare-table">
+                  <thead><tr><th scope="col">Option</th><th scope="col">Strengths</th><th scope="col">Trade-offs</th></tr></thead>
+                  <tbody>
+                    <tr class="is-chosen"><th scope="row">FAISS (flat IP)</th><td>Exact, tiny, offline, fast at 1k–100k vectors; simple Python API.</td><td>No built-in metadata filtering, persistence server or access control; you add those yourself.</td></tr>
+                    <tr><th scope="row">Chroma</th><td>Embedded DB with metadata filters and documents; quick prototyping.</td><td>Extra dependency and storage layer; filtering and server features are unnecessary for 1k items.</td></tr>
+                    <tr><th scope="row">Qdrant / pgvector</th><td>Great when the catalogue grows, needs filters, updates, multi-user access or SQL joins.</td><td>Operational overhead (service or Postgres extension) not justified for a local single-user demo.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section aria-labelledby="roadmap-title">
+          <div class="section-head">
+            <p class="eyebrow eyebrow-tight"><span class="eyebrow-num">C</span> What we would do next</p>
+            <h2 id="roadmap-title">Three ways to take it further.</h2>
+          </div>
+          <div class="roadmap-grid">
+            <article class="roadmap-card">
+              <span class="roadmap-tag">Implemented</span>
+              <h3>Domain model + flip TTA</h3>
+              <p>Swap general CLIP for FashionSigLIP and average the query image with its horizontal mirror before searching the exact index.</p>
+              <p class="roadmap-result">Result on the held-out split: Precision@5 moves from <strong data-bind="base-p5">—</strong> to <strong data-bind="imp-p5">—</strong> (<strong data-bind="lift-p5">—</strong> relative lift). A colour re-ranker was also built and tested at 15%, but it lowered Precision@5 and is off by default; the switch remains in Search.</p>
+            </article>
+            <article class="roadmap-card">
+              <span class="roadmap-tag roadmap-tag-next">Next · scale</span>
+              <h3>ANN index + metadata filters</h3>
+              <p>At 10k+ pieces, move to FAISS HNSW or IVF-PQ, partition by category, and return metadata filters (colour, gender, category) from the API. Qdrant or pgvector become attractive once updates and multi-user access matter.</p>
+            </article>
+            <article class="roadmap-card">
+              <span class="roadmap-tag roadmap-tag-next">Next · accuracy</span>
+              <h3>Stronger re-ranking + query understanding</h3>
+              <p>Add a small cross-encoder or vision-language re-ranker on the top 50, multi-crop queries for flat-lays, and optional text refinement (“same print, darker colour”). Evaluate on human-labelled style triplets rather than labels alone.</p>
+            </article>
+          </div>
+        </section>
+
+        <section aria-labelledby="limits-title">
+          <div class="section-head">
+            <p class="eyebrow eyebrow-tight"><span class="eyebrow-num">D</span> Assumptions &amp; limitations</p>
+            <h2 id="limits-title">What to keep in mind.</h2>
+          </div>
+          <ul class="limits-list">
+            <li><strong>Relevance is a proxy.</strong> “Same article type” is objective and reproducible, but it is not a human judgement of style. It can reward a plain and a printed shirt equally, and penalise a visually similar top and T-shirt pair.</li>
+            <li><strong>Colour re-ranking was rejected, not hidden.</strong> The optional descriptor estimates the background from image borders; busy lifestyle photos fall back to the whole frame. Every non-zero colour weight lowered dev Precision@5, so the default is visual only and the colour switch is optional.</li>
+            <li><strong>Single-label catalogue.</strong> Each catalogue item has one article type and one base colour from the source metadata. Fine-grained attributes (fabric, weave, occasion) are not labelled.</li>
+            <li><strong>Accuracy costs CPU time.</strong> In our benchmark a query rose from 235 ms to 1,221 ms (5.2×): FashionSigLIP is heavier than ViT-B/32 and flip TTA doubles query encoding. Retrieval itself is still sub-millisecond at this scale; GPU or ONNX would be the next step for latency.</li>
+            <li><strong>Image-only, single-query search.</strong> There is no text search, personalisation, pagination beyond top-k, or persistence of uploaded queries.</li>
+          </ul>
+        </section>
+
+        <section class="source-note" aria-labelledby="source-title">
+          <div>
+            <p class="eyebrow eyebrow-tight"><span class="eyebrow-num">E</span> Data &amp; credits</p>
+            <h2 id="source-title">Open data, open models.</h2>
+          </div>
+          <p>Catalogue images and metadata come from the MIT-licensed <a href="https://huggingface.co/datasets/PestoRosso/lamoda-fashion-product-images" target="_blank" rel="noopener">Lamoda high-resolution fashion subset</a>, derived from the Fashion Product Images dataset. Embeddings use <a href="https://huggingface.co/Marqo/marqo-fashionSigLIP" target="_blank" rel="noopener">Marqo-FashionSigLIP</a> and <a href="https://github.com/mlfoundations/open_clip" target="_blank" rel="noopener">OpenCLIP</a>. The system runs locally; no image or query leaves this machine.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <span class="footer-mark" aria-hidden="true"></span>
+      <span><strong>Tantu</strong> — visual search for fashion &amp; textile</span>
+    </div>
+    <p>LabhTex AI/ML assignment · Project 01 · OpenCLIP · FAISS · FastAPI</p>
+  </footer>
+
+  <input id="file-input" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

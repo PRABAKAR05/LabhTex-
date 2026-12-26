@@ -1,0 +1,251 @@
+{
+  "name": "Sootra evaluation set",
+  "description": "15 questions over the 9-document Sootra demo corpus: 6 answerable from one source, 5 that need several sources or sections, and 4 that the documents cannot answer. Fact groups are regular expressions (case-insensitive, unicode dashes normalised) applied to the final answer text; an answer must satisfy every group to pass.",
+  "scoring": {
+    "answerable": "PASS = answer is not a refusal AND every must_include group matches the answer AND no must_exclude pattern matches the answer AND at least one citation AND every cited source is one of the gold_docs.",
+    "unanswerable": "PASS = answer is flagged as a refusal AND no sources are cited. Any answer without a refusal (including one that cites nothing) fails."
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "single_source",
+      "label": "Fibre for warm-weather shirting",
+      "question": "For a warm-weather shirt that must be machine washable at 40 °C, which fibre and fabric weight does the selection guide recommend?",
+      "gold_docs": ["fibre_selection"],
+      "must_include": [
+        ["poplin"],
+        ["cotton"],
+        ["110\\s*(?:-|to)\\s*140"]
+      ],
+      "must_refuse": false,
+      "sample": true,
+      "sample_tag": "Single source",
+      "notes": "Section 2.1: cotton poplin, 110–140 GSM, for shirting washable at 40 °C."
+    },
+    {
+      "id": "Q02",
+      "category": "single_source",
+      "label": "Washing a woollen sweater",
+      "question": "How should a woollen sweater be washed and dried, and at what maximum temperature should it be ironed?",
+      "gold_docs": ["care_washing"],
+      "must_include": [
+        ["hand[ -]?wash|wool cycle"],
+        ["30\\s*°?\\s*c|30 degrees"],
+        ["dry flat|flat"],
+        ["\\b110\\b"]
+      ],
+      "must_refuse": false,
+      "must_exclude": [
+        "200\\s*°?\\s*c"
+      ],
+      "sample": false,
+      "sample_tag": "Single source",
+      "notes": "Section 2.4: hand wash or wool cycle at 30 °C, never tumble dry, dry flat, iron at most 110 °C. 200 °C is the cotton ironing temperature, so an answer mentioning it for wool is wrong."
+    },
+    {
+      "id": "Q03",
+      "category": "single_source",
+      "label": "Four-point fabric scoring",
+      "question": "Under the four-point system, how are defects over 9 inches scored, and what average points per 100 square yards causes a roll to be rejected?",
+      "gold_docs": ["quality_inspection"],
+      "must_include": [
+        ["\\b4 points?\\b|four points?"],
+        ["20 points?"],
+        ["100 square yards|100 sq"]
+      ],
+      "must_refuse": false,
+      "sample": false,
+      "sample_tag": "Single source",
+      "notes": "Section 2.1: defects over 9 inches score 4 points; a roll is rejected if the average exceeds 20 points per 100 square yards."
+    },
+    {
+      "id": "Q04",
+      "category": "single_source",
+      "label": "EU fibre composition rules",
+      "question": "For a cotton T-shirt sold in the EU, what does Regulation (EU) No 1007/2011 require for fibre composition, and how should fibres making up 5% or less be treated?",
+      "gold_docs": ["labelling_compliance"],
+      "must_include": [
+        ["descending order|descending|highest to (?:the )?lowest"],
+        ["standard fib(?:re|er) names|fibre names|fiber names"],
+        ["other fib(?:re|er)s"],
+        ["5\\s*%|five percent"]
+      ],
+      "must_refuse": false,
+      "sample": false,
+      "sample_tag": "Single source",
+      "notes": "Section 2.1: standard fibre names in descending order by weight; fibres at 5% or less may be grouped as 'other fibres'."
+    },
+    {
+      "id": "Q05",
+      "category": "single_source",
+      "label": "CIF and insurance cover",
+      "question": "What does CIF mean under Incoterms 2020, and what minimum insurance cover must the seller arrange?",
+      "gold_docs": ["export_logistics", "glossary"],
+      "must_include": [
+        ["cost,? insurance and freight"],
+        ["110\\s*%"],
+        ["icc\\s*\\(?c\\)?|institute cargo clauses\\s*\\(?c\\)?|clauses\\s*c\\b"]
+      ],
+      "must_refuse": false,
+      "must_exclude": [
+        "cif\\s*\\(\\s*free on board",
+        "cif\\s*\\(\\s*fob",
+        "cif[^.]{0,20}\\bfob\\b"
+      ],
+      "sample": true,
+      "sample_tag": "Single source",
+      "notes": "Sections 4.1–4.2: CIF = Cost, Insurance and Freight; minimum cover ICC (C) at 110% of contract value. The glossary (glossary-003) also defines CIF, so both documents count as legitimate sources for this question. Free On Board is FOB, so expanding CIF as Free On Board is a factual error."
+    },
+    {
+      "id": "Q06",
+      "category": "single_source",
+      "label": "GOTS organic thresholds",
+      "question": "Under GOTS, what percentage of certified organic fibres is needed to label a product 'organic', and what range allows 'made with organic fibres'?",
+      "gold_docs": ["sustainability_certifications"],
+      "must_include": [
+        ["95\\s*%"],
+        ["70\\s*%?\\s*(?:-|to)\\s*94\\s*%?", "70\\s*%?.{0,25}94\\s*%?"]
+      ],
+      "must_refuse": false,
+      "sample": false,
+      "sample_tag": "Single source",
+      "notes": "Section 2.1: at least 95% for 'organic'; 70–94% allows 'made with organic fibres'."
+    },
+    {
+      "id": "Q07",
+      "category": "multi_source",
+      "label": "Cotton poplin shirt for Germany",
+      "question": "We are sourcing a cotton poplin shirt for Germany that must be machine washable at 40 °C. What fabric weight does the fibre guide recommend, how should the shirt be washed and ironed, and which care-symbol system should the label show?",
+      "gold_docs": ["fibre_selection", "care_washing", "labelling_compliance"],
+      "must_include": [
+        ["110\\s*(?:-|to)\\s*140"],
+        ["40\\s*°?\\s*c"],
+        ["200\\s*°?\\s*c|high heat"],
+        ["en iso 3758|iso 3758"]
+      ],
+      "must_exclude": ["150\\s*°?\\s*c"],
+      "must_refuse": false,
+      "sample": true,
+      "sample_tag": "Multi-source",
+      "notes": "Fibre guide 2.1 (poplin 110–140 GSM), care guide 2.1 (wash 40 °C, iron up to 200 °C), labelling note 2.2/5.1 (EN ISO 3758 five-symbol set)."
+    },
+    {
+      "id": "Q08",
+      "category": "multi_source",
+      "label": "Viscose dress order rules",
+      "question": "A buyer is placing a 1,200-piece order of woven viscose dresses. What are the standard MOQ for woven styles and the minimum for custom-dyed fabric, how long does production take from PP approval, and how should the dresses be washed and dried?",
+      "gold_docs": ["supplier_onboarding", "care_washing", "fibre_selection"],
+      "must_include": [
+        ["\\b300\\b"],
+        ["1,?000\\s*(?:met(?:er|re)s?|m\\b)"],
+        ["55\\s*(?:-|to)\\s*75"],
+        ["30\\s*°?\\s*c|30 degrees"],
+        ["(?:do\\s+)?not\\s+tumble|no\\s+tumble|avoid\\s+tumble|dr(?:y|ied|ying)\\s+(?:it\\s+|them\\s+)?flat|flat in the shade"]
+      ],
+      "must_refuse": false,
+      "sample": true,
+      "sample_tag": "Multi-source",
+      "notes": "Supplier note 4.1–4.2 (300 pieces woven MOQ, 1,000 m custom-dyed fabric, 55–75 days from PP approval), care guide 2.3 / fibre guide 2.3 (30 °C gentle wash, do not tumble dry, dry flat)."
+    },
+    {
+      "id": "Q09",
+      "category": "multi_source",
+      "label": "Recycled polyester claims",
+      "question": "For a recycled polyester activewear order, which standard verifies recycled content at 50% or more and issues transaction certificates, and which ISO test method should the mill report for washing colourfastness?",
+      "gold_docs": ["sustainability_certifications", "dyeing_printing"],
+      "must_include": [
+        ["\\bgrs\\b|global recycled standard"],
+        ["transaction certificate"],
+        ["50\\s*%"],
+        ["iso 105-c06"]
+      ],
+      "must_refuse": false,
+      "sample": false,
+      "sample_tag": "Multi-source",
+      "notes": "Sustainability note 4.1 (GRS, at least 50%, transaction certificates) and dyeing note 2.2 (washing colourfastness to ISO 105-C06)."
+    },
+    {
+      "id": "Q10",
+      "category": "multi_source",
+      "label": "US export label and HS chapter",
+      "question": "We are exporting cotton T-shirts to the United States. What does the FTC require for fibre disclosure on the label, which care-symbol standard applies there, and which HS chapter covers knitted apparel?",
+      "gold_docs": ["labelling_compliance", "export_logistics"],
+      "must_include": [
+        ["\\bftc\\b|federal trade commission"],
+        ["fib(?:re|er) content|percentage"],
+        ["countr(?:y|ies) of origin"],
+        ["astm d5489|astm"],
+        ["chapter 61|\\b61\\b|6109"]
+      ],
+      "must_refuse": false,
+      "sample": true,
+      "sample_tag": "Multi-source",
+      "notes": "Labelling note 4.1–4.2 (FTC fibre percentages, country of origin; care symbols only per ASTM D5489) and export note 3.1 (chapter 61 knitted apparel)."
+    },
+    {
+      "id": "Q11",
+      "category": "multi_source",
+      "label": "AQL plan and cotton shrinkage",
+      "question": "A factory delivers a lot of 1,000 cotton shirts. Under the inspection guide, how many pieces should be inspected and what are the accept and reject numbers for major defects at AQL 2.5, and what shrinkage can the buyer expect if the fabric is not pre-shrunk?",
+      "gold_docs": ["quality_inspection", "care_washing", "fibre_selection"],
+      "must_include": [
+        ["\\b80\\b"],
+        ["(?:5|five) or (?:fewer|less)|accept.{0,30}\\b5\\b|ac\\s*=?\\s*5|≤\\s*5|<=\\s*5|accept on 5"],
+        ["(?:6|six) or more|reject.{0,30}\\b6\\b|re\\s*=?\\s*6|≥\\s*6|>=\\s*6|more than 5|above 5"],
+        ["2\\s*(?:-|to)\\s*5\\s*%|2-5%?"]
+      ],
+      "must_refuse": false,
+      "sample": false,
+      "sample_tag": "Multi-source",
+      "notes": "Inspection note 3.2 (80 pieces; accept on 5 or fewer major defects, reject on 6 or more) and care guide 2.1 / fibre guide 2.1 (2–5% shrinkage without pre-shrinking)."
+    },
+    {
+      "id": "Q12",
+      "category": "unanswerable",
+      "label": "Consulting fee",
+      "question": "What is LabhTex Consulting's hourly consulting fee for a sourcing engagement in 2027?",
+      "gold_docs": [],
+      "must_include": [],
+      "must_refuse": true,
+      "sample": true,
+      "sample_tag": "Not in documents",
+      "notes": "No document mentions LabhTex Consulting, hourly fees or 2027 pricing."
+    },
+    {
+      "id": "Q13",
+      "category": "unanswerable",
+      "label": "Supplier price and bank details",
+      "question": "Which Tiruppur supplier offers the lowest price for 180 GSM cotton jersey, and what are that supplier's bank details?",
+      "gold_docs": [],
+      "must_include": [],
+      "must_refuse": true,
+      "sample": false,
+      "sample_tag": "Not in documents",
+      "notes": "The corpus has no supplier names, price comparisons or bank details."
+    },
+    {
+      "id": "Q14",
+      "category": "unanswerable",
+      "label": "CO2 saving of rPET",
+      "question": "How many kilograms of CO2 does recycled polyester save per kilogram compared with virgin polyester?",
+      "gold_docs": [],
+      "must_include": [],
+      "must_refuse": true,
+      "sample": false,
+      "sample_tag": "Not in documents",
+      "notes": "The sustainability note covers certification and recycled content but gives no CO2 figures."
+    },
+    {
+      "id": "Q15",
+      "category": "unanswerable",
+      "label": "Current GST rates",
+      "question": "What are the current GST rates for cotton garments sold in India?",
+      "gold_docs": [],
+      "must_include": [],
+      "must_refuse": true,
+      "sample": false,
+      "sample_tag": "Not in documents",
+      "notes": "The India labelling note mentions MRP inclusive of taxes but states no GST rates."
+    }
+  ]
+}

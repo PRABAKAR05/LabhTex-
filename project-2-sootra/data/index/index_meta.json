@@ -1,0 +1,39 @@
+{
+  "built_utc": "2026-12-25T17:54:00Z",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "documents": 9,
+  "modes": {
+    "baseline": {
+      "index": "baseline",
+      "chunking": "fixed-size windows",
+      "chunks": 61,
+      "docs_with_chunks": 9,
+      "dim": 384,
+      "chunk_words_avg": 110.9,
+      "chunk_words_min": 51,
+      "chunk_words_max": 132,
+      "chunks_with_section": 0,
+      "chunks_with_page": 61,
+      "chunks_files": "baseline_chunks.json",
+      "embeddings_file": "baseline_emb.npy",
+      "faiss_file": "baseline.faiss",
+      "store": "faiss.IndexFlatIP (exact cosine over L2-normalised MiniLM embeddings)"
+    },
+    "improved": {
+      "index": "improved",
+      "chunking": "section-aware passages",
+      "chunks": 105,
+      "docs_with_chunks": 9,
+      "dim": 384,
+      "chunk_words_avg": 50.5,
+      "chunk_words_min": 9,
+      "chunk_words_max": 102,
+      "chunks_with_section": 105,
+      "chunks_with_page": 105,
+      "chunks_files": "improved_chunks.json",
+      "embeddings_file": "improved_emb.npy",
+      "faiss_file": "improved.faiss",
+      "store": "faiss.IndexFlatIP (exact cosine over L2-normalised MiniLM embeddings)"
+    }
+  }
+}

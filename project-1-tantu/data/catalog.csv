@@ -1,0 +1,1001 @@
+id,filename,title,gender,master_category,sub_category,article_type,base_color,season,usage,original_width,original_height,stored_width,stored_height,benchmark_split,source
+1607,1607.jpg,Reebok Men trackpant- male Track Pants,Men,Apparel,Bottomwear,Track Pants,Blue,Fall,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+1608,1608.jpg,Reebok Track Pants Jet Black,Men,Apparel,Bottomwear,Track Pants,Blue,Fall,Sports,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+1609,1609.jpg,Reebok Women Boat-Neck Wildberry Sweatshirt,Women,Apparel,Topwear,Sweatshirts,Pink,Fall,Sports,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+1653,1653.jpg,Reebok Men's Ventilator Ubiq Shoe,Men,Footwear,Shoes,Sports Shoes,Brown,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+1662,1662.jpg,Nike Men Blue Windrunner Jacket,Men,Apparel,Topwear,Jackets,Navy Blue,Fall,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+1862,1862.jpg,Inkfruit Mens Urban Warfare T-shirt,Men,Apparel,Topwear,Tshirts,Grey,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+2078,2078.jpg,ADIDAS Women Fitted Black T-shirt,Women,Apparel,Topwear,Tshirts,Black,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+2226,2226.jpg,ADIDAS Women Black Tracksuit,Women,Apparel,Bottomwear,Track Pants,Black,Fall,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+2243,2243.jpg,ADIDAS Men Stripe Polo White Polo T-shirt,Men,Apparel,Topwear,Tshirts,White,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+2286,2286.jpg,Nike Men Black Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Black,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+2477,2477.jpg,Nike Men's LunarFly Blue Shoe,Men,Footwear,Shoes,Sports Shoes,Blue,Fall,Sports,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+2483,2483.jpg,Puma Women Spagetti Dahlia Purple Top,Women,Apparel,Topwear,Tops,Purple,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+2484,2484.jpg,Puma Women Spagetti White Top,Women,Apparel,Topwear,Tshirts,White,Fall,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+2616,2616.jpg,Carlton London Women Gold Wedge Sandal,Women,Footwear,Shoes,Flats,Gold,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+2627,2627.jpg,Carlton London Women Wedge Silver Sandal,Women,Footwear,Shoes,Flats,Silver,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+2629,2629.jpg,Carlton London Women Four Strapped Black Sandal,Women,Footwear,Shoes,Flats,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+2674,2674.jpg,Inkfruit Men's State Trance Black T-shirt,Men,Apparel,Topwear,Tshirts,Black,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+2687,2687.jpg,Inkfruit Women's Love Wood Orange T-shirt,Women,Apparel,Topwear,Tshirts,Orange,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+2689,2689.jpg,Inkfruit Women Happy Dolphin Purple T-shirt,Women,Apparel,Topwear,Tshirts,Purple,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+2828,2828.jpg,Lee Cooper Men's LC Casual Denim Blue Shoe,Men,Footwear,Shoes,Casual Shoes,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+2843,2843.jpg,Mr.Men Men's Mr.Mischief Pink T-shirt,Men,Apparel,Topwear,Tshirts,Pink,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+2844,2844.jpg,Mr.Men Men's Mr.Busy Navy T-shirt,Men,Apparel,Topwear,Tshirts,Navy Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+3103,3103.jpg,Probase Men's Wtf Blue T-Shirt,Men,Apparel,Topwear,Tshirts,Navy Blue,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+3161,3161.jpg,Nike Men's Air Citius MSL White Grey Shoe,Men,Footwear,Shoes,Sports Shoes,White,Summer,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+3300,3300.jpg,Asics Men's Gel Cushioning Black Yellow Shoe,Men,Footwear,Shoes,Sports Shoes,Black,Spring,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+3336,3336.jpg,ADIDAS Men's Mumbai Indians Rage Blue T-shirt,Men,Apparel,Topwear,Tshirts,Blue,Fall,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+3354,3354.jpg,Myntra Men's I Give 100 Percent Work White T-shirt,Men,Apparel,Topwear,Tshirts,White,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+3365,3365.jpg,Myntra Men's Brain Black T-shirt,Men,Apparel,Topwear,Tshirts,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+3391,3391.jpg,Murcia Women White With Stitch Bag,Women,Accessories,Bags,Handbags,White,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+3502,3502.jpg,ADIDAS Women's Black T-shirt,Women,Apparel,Topwear,Tshirts,Black,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+3556,3556.jpg,Skechers Men Dark Brown Lifestyle Shoe,Men,Footwear,Shoes,Casual Shoes,Brown,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+3560,3560.jpg,Skechers Men Off White Lifestyle Casual Shoe,Men,Footwear,Shoes,Casual Shoes,White,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+3739,3739.jpg,ADIDAS Men Delhi Daredevil Blue Cap,Men,Accessories,Headwear,Caps,Blue,Fall,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+3752,3752.jpg,Status Quo Men's Music Revolution Green T-shirt,Men,Apparel,Topwear,Tshirts,Green,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+3907,3907.jpg,Urban Yoga Women's Fitted Yoga Cream Track Pant,Women,Apparel,Bottomwear,Track Pants,Cream,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+3931,3931.jpg,Jealous 21 Women's Black Butterfly T-shirt,Women,Apparel,Topwear,Tshirts,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+3936,3936.jpg,Jealous 21 Women's Black Miss T-shirt,Women,Apparel,Topwear,Tshirts,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+3953,3953.jpg,Jealous 21 Women's Red Peace T-shirt,Women,Apparel,Topwear,Tshirts,Red,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+3963,3963.jpg,Jealous 21 Women Black V Neck Party Top,Women,Apparel,Topwear,Tops,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+4114,4114.jpg,Fila Men Obsidian Black Sandal,Men,Footwear,Sandal,Sandals,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+4125,4125.jpg,Lotto Men Kochi Tuskers Authentic Orange Jersey,Men,Apparel,Topwear,Tshirts,Orange,Summer,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+4149,4149.jpg,Nike Women Free White Pink Shoe,Women,Footwear,Shoes,Sports Shoes,White,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+4343,4343.jpg,Fila Men Leonard Red Shoes,Men,Footwear,Shoes,Casual Shoes,Red,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+4375,4375.jpg,Marvel Comics Men's Comic Poses Navy T-shirt,Men,Apparel,Topwear,Tshirts,Navy Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+4386,4386.jpg,Wrangler Cowboy Photo T-shirt,Men,Apparel,Topwear,Tshirts,Grey,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+4512,4512.jpg,Lotto Women Osaka Grey Violet Shoe,Women,Footwear,Shoes,Sports Shoes,Grey,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+4548,4548.jpg,Nike Women Sweet AC Black Shoe,Women,Footwear,Shoes,Sports Shoes,Black,Summer,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+4579,4579.jpg,Nike Women Zoo Blue Shoe,Women,Footwear,Shoes,Sports Shoes,Blue,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+4584,4584.jpg,Wildcraft Unisex Red Backpack,Unisex,Accessories,Bags,Backpacks,Red,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+4720,4720.jpg,Disney Kids Girl's Fun In The Fair Yellow Teen Kidswear,Girls,Apparel,Topwear,Tshirts,Yellow,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+4774,4774.jpg,ADIDAS Women 3S Pink Track Pants,Women,Apparel,Bottomwear,Track Pants,Pink,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+4787,4787.jpg,ADIDAS Men's Bas Esx Black Short,Men,Apparel,Bottomwear,Shorts,Black,Summer,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+4789,4789.jpg,ADIDAS Men's Demon Grey T-shirt,Men,Apparel,Topwear,Tshirts,Grey,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+4910,4910.jpg,Levis Kids Girl's Dionne Pink Teens Kidswear,Women,Apparel,Topwear,Tops,Pink,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+4917,4917.jpg,Gini and Jony Girl's Vollie Pink Kidswear,Women,Apparel,Topwear,Tops,Pink,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+4926,4926.jpg,Gini and Jony Girl's Valencia Green Blue Infant Kidswear,Women,Apparel,Topwear,Tops,Green,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+4943,4943.jpg,Gini and Jony Boy's Kaleb White Brown Kidswear,Men,Apparel,Topwear,Shirts,White,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+4944,4944.jpg,Gini and Jony Boy's Kaleb White Brown Infant Kidswear,Men,Apparel,Topwear,Shirts,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+4972,4972.jpg,Gini and Jony Boy's Kangaroo Green White Kidswear,Men,Apparel,Topwear,Shirts,Green,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+4974,4974.jpg,Gini and Jony Boy's Kangaroo Yellow Infant Kidswear,Men,Apparel,Topwear,Shirts,Yellow,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+4988,4988.jpg,Gini and Jony Girl's Vanya White Polka Dot Kidswear,Women,Apparel,Dress,Dresses,White,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+5004,5004.jpg,Gini and Jony Girl's Delma Blue Kidswear,Women,Apparel,Bottomwear,Skirts,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+5095,5095.jpg,Wrangler Men's Greensboro Raw Edge Blue T-shirt,Men,Apparel,Topwear,Tshirts,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+5451,5451.jpg,Nike Men's Tempo Blue Short,Men,Apparel,Bottomwear,Shorts,Blue,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+5456,5456.jpg,Nike Men's Basic Woven Med Blue Short,Men,Apparel,Bottomwear,Shorts,Navy Blue,Summer,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+5458,5458.jpg,Nike Men Training Knit Navy Blue Track Pant,Men,Apparel,Bottomwear,Track Pants,Navy Blue,Summer,Sports,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+5467,5467.jpg,Nike Men's Elite Black Shoe,Men,Footwear,Shoes,Sports Shoes,Black,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+5494,5494.jpg,Mr.Men Men's Charcoal Polo T-shirt,Men,Apparel,Topwear,Tshirts,Grey,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+5699,5699.jpg,Skechers Men's Striking Black Shoe,Men,Footwear,Shoes,Casual Shoes,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+5800,5800.jpg,ADIDAS Men's Chat Black T-shirt,Men,Apparel,Topwear,Tshirts,Black,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+5853,5853.jpg,ADIDAS Women Blue Handbag,Women,Accessories,Bags,Handbags,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+6012,6012.jpg,Highlander Men White Casual Checked Slim Fit Shirt,Men,Apparel,Topwear,Shirts,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+6015,6015.jpg,Highlander Men Small Black Checked Shirt,Men,Apparel,Topwear,Shirts,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+6023,6023.jpg,UCB Men's Johny Collar With Two Tone Green T-shirt,Men,Apparel,Topwear,Tshirts,Green,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+6041,6041.jpg,UCB Men's Polo Neck With Lion Logo Navy Blue T-shirt,Men,Apparel,Topwear,Tshirts,Navy Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+6046,6046.jpg,UCB Men Logo Chest Green Shirt,Men,Apparel,Topwear,Shirts,Green,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+6216,6216.jpg,Lee Men's Printed Black T-shirt,Men,Apparel,Topwear,Tshirts,Black,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+6242,6242.jpg,Lee Women's Rihana Purple T-shirt,Women,Apparel,Topwear,Tshirts,Purple,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+6245,6245.jpg,UCB Men's Contrast Logo Grey T-shirt,Men,Apparel,Topwear,Tshirts,Grey,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+6280,6280.jpg,UCB Men's Making Light Pink T-shirt,Men,Apparel,Topwear,Tshirts,Pink,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+6289,6289.jpg,Classic Polo Classic Polo Swiss Brown Tee T-Shirt,Men,Apparel,Topwear,Tshirts,Brown,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+6413,6413.jpg,Lotto Unisex Canvas Pink Shoe,Unisex,Footwear,Shoes,Casual Shoes,Pink,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+6422,6422.jpg,Lotto Unisex Canvas Black Grey Shoe,Unisex,Footwear,Shoes,Casual Shoes,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+6440,6440.jpg,Lotto Men's Calcetto Black Brown Shoe,Men,Footwear,Shoes,Casual Shoes,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+6471,6471.jpg,ADIDAS Women's Polo Grey T-shirt,Women,Apparel,Topwear,Tshirts,Grey,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+6478,6478.jpg,ADIDAS Men Top Grey Jacket,Men,Apparel,Topwear,Jackets,Grey,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+6485,6485.jpg,ADIDAS Men's Grey Strip T-shirt,Men,Apparel,Topwear,Tshirts,Grey,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+6617,6617.jpg,Spykar Men Black and white Check Shirt,Men,Apparel,Topwear,Shirts,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+6644,6644.jpg,Nike Women Transform III IN White Shoe,Women,Footwear,Shoes,Sports Shoes,White,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+6672,6672.jpg,Nike Women Dunk Skinny White Red Shoe,Women,Footwear,Shoes,Casual Shoes,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+6681,6681.jpg,Nike Women's Izanami White Blue Shoe,Women,Footwear,Shoes,Sports Shoes,White,Summer,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+6688,6688.jpg,UCB Women's V Neck Black T-shirt,Women,Apparel,Topwear,Tshirts,Black,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+6873,6873.jpg,Forever New Women's Top Black Dress,Women,Apparel,Dress,Dresses,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+6874,6874.jpg,Forever New Women Pink Sleeveless Dress,Women,Apparel,Dress,Dresses,Pink,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+6875,6875.jpg,Forever New Women's Gold Sleeveless Black Dress,Women,Apparel,Dress,Dresses,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+6880,6880.jpg,Forever New Women Long Black Jacket,Women,Apparel,Topwear,Jackets,Black,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+6881,6881.jpg,Forever New Women Sleeveless Peach Top,Women,Apparel,Topwear,Tops,Peach,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+6887,6887.jpg,Forever New Women Indigo Wash Blue Jacket,Women,Apparel,Topwear,Jackets,Blue,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+6889,6889.jpg,Forever New Women Stone Cream Jacket,Women,Apparel,Topwear,Jackets,Cream,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7105,7105.jpg,Wildcraft Unisex Green Backpack,Unisex,Accessories,Bags,Backpacks,Green,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7134,7134.jpg,Urban Yoga Men Bottom Navy Yoga Pants,Men,Apparel,Bottomwear,Track Pants,Navy Blue,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+7150,7150.jpg,Scullers For Her Women's Wow Knit Black Purple Top,Women,Apparel,Topwear,Tops,Black,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+7158,7158.jpg,Scullers Men  Green Check Shirt,Men,Apparel,Topwear,Shirts,Green,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7167,7167.jpg,Scullers Men Scul Purple White Shirt,Men,Apparel,Topwear,Shirts,Purple,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+7169,7169.jpg,Scullers Men Scul Navy Blue Shirt,Men,Apparel,Topwear,Shirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7193,7193.jpg,Jealous 21 Women Black Jegging,Women,Apparel,Bottomwear,Jeans,Black,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+7301,7301.jpg,UCB Women Stripe Short Sleeve Blue White Top,Women,Apparel,Topwear,Tops,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7306,7306.jpg,UCB Women's Sleeveless Off White Dress,Women,Apparel,Dress,Dresses,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+7352,7352.jpg,Tantra Men's Whatever Purple T-shirt,Men,Apparel,Topwear,Tshirts,Purple,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7355,7355.jpg,Tantra Men's Black Sabbath Navy T-shirt,Men,Apparel,Topwear,Tshirts,Navy Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+7362,7362.jpg,UCB Women's Graphic Print Sequins Blue Top,Women,Apparel,Topwear,Tops,Blue,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+7390,7390.jpg,Red Tape Men Brown Shoes,Men,Footwear,Shoes,Formal Shoes,Brown,Winter,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+7399,7399.jpg,Red Tape Men's Black Formal Shoe,Men,Footwear,Shoes,Formal Shoes,Black,Winter,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7503,7503.jpg,Nike Men's As Icon Blue T-shirt,Men,Apparel,Topwear,Tshirts,Blue,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7532,7532.jpg,Nike Men's Encourage Blue T-shirt,Men,Apparel,Topwear,Tshirts,Blue,Summer,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+7557,7557.jpg,Nike Men's Tempo 5 Green Short,Men,Apparel,Bottomwear,Shorts,Green,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7568,7568.jpg,Nike Men's Black Polo T-shirt,Men,Apparel,Topwear,Tshirts,Black,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7595,7595.jpg,Nike Women Ten Blue White Shoe,Women,Footwear,Shoes,Sports Shoes,Blue,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7700,7700.jpg,Jealous 21 Women's All Girls Dying Jealousy Pink Top,Women,Apparel,Topwear,Tops,Pink,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+7706,7706.jpg,Jealous 21 Women's She's Got Attitude Black Top,Women,Apparel,Topwear,Tops,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7707,7707.jpg,Jealous 21 Women's Abbie Black Jegging,Women,Apparel,Bottomwear,Jeans,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7709,7709.jpg,Jealous 21 Women's Aaren Black Jegging,Women,Apparel,Bottomwear,Jeans,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7736,7736.jpg,Puma Men Ferrari Lifestyle Red Cap,Men,Accessories,Headwear,Caps,Red,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+7739,7739.jpg,Puma Unisex Stripe Cat Steel Grey Cap,Unisex,Accessories,Headwear,Caps,Grey,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7754,7754.jpg,Fila Men's Agony Black Red Shoe,Men,Footwear,Shoes,Casual Shoes,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7796,7796.jpg,Proline Men Grey Polo T-shirt,Men,Apparel,Topwear,Tshirts,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7901,7901.jpg,Proline Men's Printed Chalk Cream Brown T-shirt,Men,Apparel,Topwear,Tshirts,Cream,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+7908,7908.jpg,Proline Men Cream & Purple Striped Polo T-shirt,Men,Apparel,Topwear,Tshirts,Cream,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+7939,7939.jpg,Puma Men's Graphic Optic Black Silver T-shirt,Men,Apparel,Topwear,Tshirts,Black,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7952,7952.jpg,Puma Men's Knit Polo Black  Polo T-shirt,Men,Apparel,Topwear,Tshirts,Black,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+7990,7990.jpg,Fila Men's Round Neck Navy Blue T-shirt,Men,Apparel,Topwear,Tshirts,Navy Blue,Fall,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+8126,8126.jpg,Fastrack Men Non Leather Brown Belts,Men,Accessories,Belts,Belts,Brown,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8143,8143.jpg,Fastrack Women Bikers Analog Steel Black Watch,Women,Accessories,Watches,Watches,Black,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+8144,8144.jpg,Fastrack Women Economy Analog Red Black Watch,Women,Accessories,Watches,Watches,Red,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+8175,8175.jpg,Catwalk Women Casual Brown Flats,Women,Footwear,Shoes,Heels,Brown,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+8181,8181.jpg,Locomotive Men Check Ladislav Purple Shirts,Men,Apparel,Topwear,Shirts,Purple,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8188,8188.jpg,Locomotive Men Solid Poplin Laidley Purple Shirts,Men,Apparel,Topwear,Shirts,Purple,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8313,8313.jpg,Fastrack Women Nylon Black Handbag,Women,Accessories,Bags,Handbags,Black,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+8322,8322.jpg,Doodle Boy's Route 66 Biker Blue Teen Kidswear,Boys,Apparel,Topwear,Tshirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8325,8325.jpg,Doodle Boy's Athletic 77 Dept Yellow Teen Kidswear,Boys,Apparel,Topwear,Tshirts,Yellow,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8349,8349.jpg,Doodle Boy's I love Driving Green Kidswear,Boys,Apparel,Topwear,Tshirts,Green,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8382,8382.jpg,Doodle Girl's Raw Edges Light Blue Kidswear,Girls,Apparel,Topwear,Tshirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8516,8516.jpg,Nike Unisex Ultimatum Max Black Backpacks,Unisex,Accessories,Bags,Backpacks,Black,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8518,8518.jpg,Nike Women Nike Purple Tote Purple Bags,Women,Accessories,Bags,Handbags,Purple,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+8527,8527.jpg,Nike Men Nike air embark Black Sandals,Men,Footwear,Sandal,Sandals,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8529,8529.jpg,Nike Men Nike Lunarfly+  2 Navy Blue Sports Shoes,Men,Footwear,Shoes,Sports Shoes,Navy Blue,Summer,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+8574,8574.jpg,Crocs Dora Boots Pink Sandals,Women,Footwear,Sandal,Sandals,Pink,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+8587,8587.jpg,Scullers Men Red Check Shirt,Men,Apparel,Topwear,Shirts,Red,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8589,8589.jpg,Scullers Men Scul Blue Shirts,Men,Apparel,Topwear,Shirts,Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+8712,8712.jpg,Fastrack Unisex Black Sunglasses,Unisex,Accessories,Eyewear,Sunglasses,Black,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8741,8741.jpg,Indigo Nation Men Checks Shirt Navy Blue Shirts,Men,Apparel,Topwear,Shirts,Navy Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8748,8748.jpg,Indigo Nation Men Plain Orange Shirts,Men,Apparel,Topwear,Shirts,Orange,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8777,8777.jpg,Indigo Nation Men Price catch Blue Shirts,Men,Apparel,Topwear,Shirts,Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+8783,8783.jpg,Indigo Nation Men Bling PC Red Shirt,Men,Apparel,Topwear,Shirts,Red,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8784,8784.jpg,Fastrack Unisex Brown Sunglasses,Unisex,Accessories,Eyewear,Sunglasses,Brown,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8785,8785.jpg,Lotto Women Cathy Pink Jacket,Women,Apparel,Topwear,Jackets,Pink,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8914,8914.jpg,Puma Men Future Cat Remix SF White Sports Shoes,Men,Footwear,Shoes,Sports Shoes,White,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8925,8925.jpg,Puma Men High Shine Black Belt,Men,Accessories,Belts,Belts,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+8947,8947.jpg,Indigo Nation Men ID Printed Grey Trousers,Men,Apparel,Bottomwear,Trousers,Grey,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+8949,8949.jpg,Indigo Nation Men ID Printed Grey Trousers,Men,Apparel,Bottomwear,Trousers,Grey,Fall,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+8971,8971.jpg,Puma Men Drift Cat III CF Black Sports Shoes,Men,Footwear,Shoes,Sports Shoes,Black,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+8976,8976.jpg,Puma Men SL Tech Lo SF White Sports Shoes,Men,Footwear,Shoes,Sports Shoes,White,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9001,9001.jpg,Puma Men El rey Riddim 50s OC Grey Casual Shoes,Men,Footwear,Shoes,Casual Shoes,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9009,9009.jpg,Murcia Women Snake Print Bag Brown Handbags,Women,Accessories,Bags,Handbags,Brown,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9036,9036.jpg,Buckaroo Men Flores Black Formal Shoes,Men,Footwear,Shoes,Formal Shoes,Black,Winter,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+9054,9054.jpg,ADIDAS Women Duramo 3 White Sports Shoes,Women,Footwear,Shoes,Sports Shoes,White,Fall,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+9062,9062.jpg,Mark Taylor Men Pink Striped Shirt,Men,Apparel,Topwear,Shirts,Pink,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9065,9065.jpg,Mark Taylor Men Blue Striped Shirt,Men,Apparel,Topwear,Shirts,Blue,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9203,9203.jpg,Puma Men Axis XT Black Shoes,Men,Footwear,Shoes,Sports Shoes,Black,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9233,9233.jpg,Mark Taylor Men Blue Striped Shirt,Men,Apparel,Topwear,Shirts,Blue,Fall,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+9250,9250.jpg,Mark Taylor Men Red Striped Shirt,Men,Apparel,Topwear,Shirts,Red,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9259,9259.jpg,Mark Taylor Men Blue Striped Shirt,Men,Apparel,Topwear,Shirts,Blue,Fall,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+9266,9266.jpg,Scullers Men Scul Blue Shirts,Men,Apparel,Topwear,Shirts,Navy Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9268,9268.jpg,Scullers Men White Check Shirt,Men,Apparel,Topwear,Shirts,White,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9408,9408.jpg,Fastrack Women Sunglasses,Women,Accessories,Eyewear,Sunglasses,Blue,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+9452,9452.jpg,John Miller Men Stripes White Red Shirts,Men,Apparel,Topwear,Shirts,Red,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9464,9464.jpg,John Miller Men  White Shirt,Men,Apparel,Topwear,Shirts,White,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9497,9497.jpg,Decathlon Men Arpenaz Black Sandals,Men,Footwear,Sandal,Sandals,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9602,9602.jpg,Scullers Men Scul White & Red Shirt,Men,Apparel,Topwear,Shirts,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9605,9605.jpg,Scullers Men Scul Green White Shirts,Men,Apparel,Topwear,Shirts,Green,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+9633,9633.jpg,Indigo Nation Men Price catch Blue White Shirts,Men,Apparel,Topwear,Shirts,White,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9651,9651.jpg,Indigo Nation Men Checks Green Shirts,Men,Apparel,Topwear,Shirts,Green,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9656,9656.jpg,Indigo Nation Men Bling Technification Red Black Shirts,Men,Apparel,Topwear,Shirts,Maroon,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+9669,9669.jpg,Indigo Nation Men Checks Blue Shirts,Men,Apparel,Topwear,Shirts,Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+9694,9694.jpg,Classic Polo Men Vulcan White Polo Tshirts,Men,Apparel,Topwear,Tshirts,White,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+9835,9835.jpg,Little Miss Women Printed Grey T-shirt,Women,Apparel,Topwear,Tshirts,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9857,9857.jpg,Status Quo Men Green Polo Tshirts,Men,Apparel,Topwear,Tshirts,Green,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9866,9866.jpg,Status Quo Men Pink Polo Tshirts,Men,Apparel,Topwear,Tshirts,Pink,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+9892,9892.jpg,Indian Terrain Men Laffer Off-White Trousers,Men,Apparel,Bottomwear,Trousers,White,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10000,10000.jpg,Palm Tree Girls Sp Jace Sko White Skirts,Women,Apparel,Bottomwear,Skirts,White,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10007,10007.jpg,Nike Women As Trophy Swo White T-Shirts,Women,Apparel,Topwear,Tshirts,White,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10009,10009.jpg,Nike Men Town Round Red Neck T-Shirts,Men,Apparel,Topwear,Tshirts,Red,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10062,10062.jpg,Puma Men Puma runhard tee Grey Tshirts,Men,Apparel,Topwear,Tshirts,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10065,10065.jpg,Puma Men ducati logo tee Yellow Tshirts,Men,Apparel,Topwear,Tshirts,Yellow,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+10099,10099.jpg,Fastrack Men Analogue Grey Watches,Men,Accessories,Watches,Watches,Grey,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10257,10257.jpg,John Miller Men Solid Type Black Trousers,Men,Apparel,Bottomwear,Trousers,Black,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10259,10259.jpg,John Miller Men Reglur Black Trousers,Men,Apparel,Bottomwear,Trousers,Black,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10261,10261.jpg,John Miller Men Slim Brown Trousers,Men,Apparel,Bottomwear,Trousers,Brown,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10294,10294.jpg,Clarks Men Feeling Good Leather Brown Formal Shoes,Men,Footwear,Shoes,Formal Shoes,Brown,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10295,10295.jpg,Clarks Men Brown Leather Casual Shoes,Men,Footwear,Shoes,Casual Shoes,Brown,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10401,10401.jpg,Jealous 21 Women Uaine Purple Tops,Women,Apparel,Topwear,Tops,Purple,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+10406,10406.jpg,United Colors of Benetton Women Solid Grey Dresses,Women,Apparel,Dress,Dresses,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10408,10408.jpg,United Colors of Benetton Women Solid Black Tops,Women,Apparel,Topwear,Tops,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10430,10430.jpg,Flying Machine Men Ydc Blue Shirts,Men,Apparel,Topwear,Shirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10437,10437.jpg,Flying Machine Men HS Green Shirts,Men,Apparel,Topwear,Shirts,Green,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10439,10439.jpg,Flying Machine Men Walnut Brown Tshirts,Men,Apparel,Topwear,Tshirts,Brown,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10464,10464.jpg,Flying Machine Men Mauvemist Pink Tshirts,Men,Apparel,Topwear,Tshirts,Pink,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+10490,10490.jpg,Flying Machine Men HS Blue Shirts,Men,Apparel,Topwear,Shirts,Navy Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10602,10602.jpg,Nike Men Football Soccer Red Jerseys,Men,Apparel,Topwear,Tshirts,Red,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10633,10633.jpg,Carlton London Men Formal Brown Formal Shoes,Men,Footwear,Shoes,Formal Shoes,Brown,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10634,10634.jpg,Carlton London Men Black Oxford Wingtip Brogues,Men,Footwear,Shoes,Formal Shoes,Black,Winter,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10656,10656.jpg,Doodle Girl Little frock Pink Tops,Women,Apparel,Topwear,Tops,Pink,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+10658,10658.jpg,Doodle Girl Little frock White Tops,Women,Apparel,Topwear,Tops,White,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10660,10660.jpg,Doodle Girl Hot shorts ice wash Blue Shorts,Women,Apparel,Bottomwear,Shorts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10669,10669.jpg,Doodle Boy Road Trip Grey Tshirts,Men,Apparel,Topwear,Tshirts,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10832,10832.jpg,Wrangler Men American Music Folk Green T-Shirts,Men,Apparel,Topwear,Tshirts,Green,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+10859,10859.jpg,Wrangler Men Furious Rides Navy Blue T-Shirts,Men,Apparel,Topwear,Tshirts,Navy Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11110,11110.jpg,Indigo Nation Men Check White Shirts,Men,Apparel,Topwear,Shirts,White,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11126,11126.jpg,Urban Yoga Women Solid Blue Track Pants,Women,Apparel,Bottomwear,Track Pants,Blue,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11128,11128.jpg,Urban Yoga Men Solid Beige Track Pants,Men,Apparel,Bottomwear,Track Pants,Beige,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11143,11143.jpg,Scullers Men Price Catch Black Shirts,Men,Apparel,Topwear,Shirts,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11172,11172.jpg,Scullers Men Stripes Red Sweaters,Men,Apparel,Topwear,Sweaters,Red,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11174,11174.jpg,Scullers Men Stripes Green Sweaters,Men,Apparel,Topwear,Sweaters,Green,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+11175,11175.jpg,Scullers Men Stripes White Sweaters,Men,Apparel,Topwear,Sweaters,White,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11188,11188.jpg,Carrera Men Dial steel finish strap Silver Watches,Men,Accessories,Watches,Watches,Silver,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+11340,11340.jpg,Lee Men Blue Chicago Fit Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+11346,11346.jpg,Lee Men Blue Zed Fit Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Spring,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11347,11347.jpg,Lee Men Elvira Rinse Blue Chicago Fit Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11349,11349.jpg,Lee Men Blue Chicago Fit Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11378,11378.jpg,United Colors of Benetton Men Summer White Shirts,Men,Apparel,Topwear,Shirts,White,Fall,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+11385,11385.jpg,United Colors Of Benetton Women Light Winter Black Sweatshirts,Women,Apparel,Topwear,Sweatshirts,Black,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+11510,11510.jpg,Catwalk Women Lifestyle Beige Flats,Women,Footwear,Shoes,Heels,Beige,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+11511,11511.jpg,Catwalk Women Lifestyle Gold Toned Ballerinas,Women,Footwear,Shoes,Flats,Gold,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11520,11520.jpg,United Colors of Benetton Women Denim Black Jeans,Women,Apparel,Bottomwear,Jeans,Black,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+11529,11529.jpg,United Colors Of Benetton Men Heavy Winter Grey Sweaters,Men,Apparel,Topwear,Sweaters,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11542,11542.jpg,W Women Printed  Beige Kurtas,Women,Apparel,Topwear,Kurtas,Beige,Summer,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+11545,11545.jpg,W Women Printed Green Kurtas,Women,Apparel,Topwear,Kurtas,Green,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+11573,11573.jpg,W Women Printed Green Kurtas,Women,Apparel,Topwear,Kurtas,Green,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11574,11574.jpg,W Women Printed Grey Kurtas,Women,Apparel,Topwear,Kurtas,Grey,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11580,11580.jpg,W Women Printed White Kurtas,Women,Apparel,Topwear,Kurtas,White,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11587,11587.jpg,W Women Printed White Kurtis,Women,Apparel,Topwear,Kurtis,White,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11589,11589.jpg,W Women Printed Red Kurta,Women,Apparel,Topwear,Kurtas,Red,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+11722,11722.jpg,Lee Men Check Red Shirts,Men,Apparel,Topwear,Shirts,Red,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11724,11724.jpg,Lee Women Check Red Shirts,Women,Apparel,Topwear,Shirts,Red,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11770,11770.jpg,Lee Men Printed Blue Tshirts,Men,Apparel,Topwear,Tshirts,Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+11783,11783.jpg,Lee Men Printed Grey Tshirts,Men,Apparel,Topwear,Tshirts,Grey,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11922,11922.jpg,Franco Leone Men Formal Black Formal Shoes,Men,Footwear,Shoes,Formal Shoes,Black,Summer,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+11947,11947.jpg,Ganuchi Men Casual Olive Sandals,Men,Footwear,Sandal,Sandals,Olive,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+11971,11971.jpg,Fila Men Glow White Sports Shoes,Men,Footwear,Shoes,Sports Shoes,White,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12101,12101.jpg,W Women Printed Pink Kurtas,Women,Apparel,Topwear,Kurtas,Pink,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12106,12106.jpg,W Women Printed White Kurtis,Women,Apparel,Topwear,Kurtis,White,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12108,12108.jpg,W Women Printed Pink Kurtis,Women,Apparel,Topwear,Kurtis,Blue,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12137,12137.jpg,Aurelia Women Solid Navy Blue Kurtas,Women,Apparel,Topwear,Kurtas,Navy Blue,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12139,12139.jpg,Aurelia Women Solid Purple Kurtas,Women,Apparel,Topwear,Kurtas,Purple,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12152,12152.jpg,Aurelia Women Printed Purple Kurti,Women,Apparel,Topwear,Kurtis,Purple,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12155,12155.jpg,Aurelia Women Solid Beige Leggings,Women,Apparel,Bottomwear,Leggings,Beige,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12163,12163.jpg,Aurelia Women Solid Purple Leggings,Women,Apparel,Bottomwear,Leggings,Purple,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12197,12197.jpg,Basics Men Orange Polo T-shirt,Men,Apparel,Topwear,Tshirts,Orange,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12198,12198.jpg,Basics Men Solid Purple Tshirts,Men,Apparel,Topwear,Tshirts,Purple,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+12305,12305.jpg,Genesis Men Check Navy Blue Shirts,Men,Apparel,Topwear,Shirts,Navy Blue,Fall,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+12333,12333.jpg,Spykar Women Ep Jeans Blue Jeans,Women,Apparel,Bottomwear,Jeans,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12358,12358.jpg,Reid & Taylor Men Solid Cream Shirts,Men,Apparel,Topwear,Shirts,Cream,Fall,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+12360,12360.jpg,Reid & Taylor Men Solid Black Shirts,Men,Apparel,Topwear,Shirts,Black,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12367,12367.jpg,Reid & Taylor Men White Shirt,Men,Apparel,Topwear,Shirts,White,Fall,Formal,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+12369,12369.jpg,Reid & Taylor Men Check Purple Shirts,Men,Apparel,Topwear,Shirts,Purple,Fall,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+12500,12500.jpg,United Colors of Benetton Men Short Black Shirts,Men,Apparel,Topwear,Shirts,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12531,12531.jpg,Puma Women Solid Pink Sweatshirts,Women,Apparel,Topwear,Sweatshirts,Pink,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12536,12536.jpg,Puma Women Solid Black Sweatshirts,Women,Apparel,Topwear,Sweatshirts,Black,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+12538,12538.jpg,Puma Men Solid Blue Track Pants,Men,Apparel,Bottomwear,Track Pants,Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+12759,12759.jpg,Spykar Women Washed Blue Jeans,Women,Apparel,Bottomwear,Jeans,Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+12950,12950.jpg,Basics Men White Slim Fit Checked Shirt,Men,Apparel,Topwear,Shirts,White,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+12960,12960.jpg,ADIDAS Men Sports White Sports Shoes,Men,Footwear,Shoes,Sports Shoes,White,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13018,13018.jpg,Inc 5 Women Casual Black Flats,Women,Footwear,Shoes,Heels,Black,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13089,13089.jpg,ADIDAS Men Lfc Auth Hood Grey Sweatshirts,Men,Apparel,Topwear,Sweatshirts,Grey,Fall,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+13215,13215.jpg,ASICS Men Gel Enduro 7 Running Silver Sports Shoes,Men,Footwear,Shoes,Sports Shoes,Grey,Spring,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13223,13223.jpg,Palm Tree Kids Boys Washed Blue Shorts,Men,Apparel,Bottomwear,Shorts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13224,13224.jpg,Palm Tree Kids Boys Printed Blue Sweatshirts,Men,Apparel,Topwear,Sweatshirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13241,13241.jpg,Palm Tree Kids Boys Solid White Jackets,Men,Apparel,Topwear,Jackets,White,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+13247,13247.jpg,Palm Tree Kids Boy Washed Blue Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Fall,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+13248,13248.jpg,Palm Tree Kids Boy Solid Brown Trousers,Men,Apparel,Bottomwear,Trousers,Brown,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+13270,13270.jpg,Palm Tree Kids Girls Printed White Tops,Women,Apparel,Topwear,Tops,White,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13283,13283.jpg,Gini and Jony Kids Boys Check Blue Shirts,Men,Apparel,Topwear,Shirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13284,13284.jpg,Gini and Jony Kids Boys Solid Black Shorts,Men,Apparel,Bottomwear,Shorts,Black,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+13411,13411.jpg,United Colors of Benetton Men Stripes Pink Shirts,Men,Apparel,Topwear,Shirts,Pink,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13419,13419.jpg,United Colors of Benetton Men Solid Pink Polo T-shirts,Men,Apparel,Topwear,Tshirts,Pink,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+13443,13443.jpg,United Colors of Benetton Women Solid White Tops,Women,Apparel,Topwear,Tops,White,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13472,13472.jpg,United Colors of Benetton Women Solid White Dress,Women,Apparel,Dress,Dresses,White,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+13640,13640.jpg,Carlton London Women Purple Flat Shoes,Women,Footwear,Shoes,Flats,Purple,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+13671,13671.jpg,Levis Kids Blue Solid Jean,Unisex,Apparel,Bottomwear,Jeans,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13682,13682.jpg,ADIDAS Women Duramo 3 Sports Shoes,Women,Footwear,Shoes,Sports Shoes,Silver,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13812,13812.jpg,Proline Navy Striped Sweater,Men,Apparel,Topwear,Sweaters,Navy Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13815,13815.jpg,Proline Pack of 3 Printed T-shirts,Men,Apparel,Topwear,Tshirts,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13824,13824.jpg,Proline Men White & Maroon Colourblocked Beanie,Men,Accessories,Headwear,Caps,Maroon,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13849,13849.jpg,Indigo Nation Men Check White Shirts,Men,Apparel,Topwear,Shirts,White,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13870,13870.jpg,Scullers Men Stripes Beige Shirts,Men,Apparel,Topwear,Shirts,Beige,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+13877,13877.jpg,Scullers Men Solid Maroon Shirts,Men,Apparel,Topwear,Shirts,Maroon,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13882,13882.jpg,Scullers Men Check Purple Shirts,Men,Apparel,Topwear,Shirts,Purple,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+13883,13883.jpg,Scullers Men Check Purple Shirts,Men,Apparel,Topwear,Shirts,Purple,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+14001,14001.jpg,Nike Men Solid Navy Blue Jerseys,Men,Apparel,Topwear,Tshirts,Navy Blue,Fall,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+14039,14039.jpg,Flying Machine Men Check Green Shirts,Men,Apparel,Topwear,Shirts,Green,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+14052,14052.jpg,Flying Machine Men Solid White Shirts,Men,Apparel,Topwear,Shirts,White,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14063,14063.jpg,Flying Machine Men Solid Blue Polo Tshirts,Men,Apparel,Topwear,Tshirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14064,14064.jpg,Flying Machine Men Pack of 2 Stripes Red Blue Tshirts,Men,Apparel,Topwear,Tshirts,Red,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14090,14090.jpg,Flying Machine Men Stripes Blue Polo Tshirts,Men,Apparel,Topwear,Tshirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14096,14096.jpg,Flying Machine Men Stripes Blue Tshirts,Men,Apparel,Topwear,Tshirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14293,14293.jpg,Classic Polo Men Stripes Blue Tshirts,Men,Apparel,Topwear,Tshirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14294,14294.jpg,Classic Polo Men Stripes Black Tshirts,Men,Apparel,Topwear,Tshirts,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14409,14409.jpg,Enroute Women Casual White Heels,Women,Footwear,Shoes,Heels,White,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14462,14462.jpg,Enroute Women Casual Gold Peep Toes,Women,Footwear,Shoes,Heels,Gold,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+14496,14496.jpg,Flying Machine Men Casual Grey Casual Shoes,Men,Footwear,Shoes,Casual Shoes,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14498,14498.jpg,Flying Machine Men Casual Black Casual Shoes,Men,Footwear,Shoes,Casual Shoes,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14650,14650.jpg,Probase Men Face Print Blue Tshirts,Men,Apparel,Topwear,Tshirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14657,14657.jpg,Probase Men Solid DK.Grey Trousers,Men,Apparel,Bottomwear,Trousers,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14659,14659.jpg,Probase Men Solid LT.Khaki Trousers,Men,Apparel,Bottomwear,Trousers,Khaki,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+14695,14695.jpg,Basics Men Black Trousers,Men,Apparel,Bottomwear,Trousers,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14833,14833.jpg,United Colors of Benetton Men Solid Brown Belts,Men,Accessories,Belts,Belts,Brown,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+14856,14856.jpg,United Colors of Benetton Women Solid Beige Wallets,Women,Accessories,Wallets,Wallets,Beige,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15111,15111.jpg,Arrow Men Stripes Coffee Brown Trousers,Men,Apparel,Bottomwear,Trousers,Coffee Brown,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15116,15116.jpg,Arrow Men TR Finish Grey Trousers,Men,Apparel,Bottomwear,Trousers,Grey,Fall,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+15118,15118.jpg,Arrow Men Stripes Black Trousers,Men,Apparel,Bottomwear,Trousers,Black,Fall,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+15120,15120.jpg,Arrow Men Wooltouch Charcoal Trousers,Men,Apparel,Bottomwear,Trousers,Charcoal,Fall,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+15127,15127.jpg,Arrow Sport Men Solid  Brown Trousers,Men,Apparel,Bottomwear,Trousers,Brown,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15129,15129.jpg,Arrow Sport Men Solid DK.Grey Trousers,Men,Apparel,Bottomwear,Trousers,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15174,15174.jpg,Arrow Men Yellow Polo T-shirt,Men,Apparel,Topwear,Tshirts,Yellow,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15187,15187.jpg,Arrow Sport Men Solid White Polo Tshirts,Men,Apparel,Topwear,Tshirts,White,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+15189,15189.jpg,Arrow Sport Men Solid Green Polo Tshirts,Men,Apparel,Topwear,Tshirts,Green,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15323,15323.jpg,Nike Men Solid Grey Jacket,Men,Apparel,Topwear,Jackets,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15324,15324.jpg,Nike Men Printed White Sweatshirts,Men,Apparel,Topwear,Sweatshirts,White,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15341,15341.jpg,Nike Women Solid Pink Shorts,Women,Apparel,Bottomwear,Shorts,Pink,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15348,15348.jpg,Nike Men Special Edition 3 Star Polo Black Tshirts,Men,Apparel,Topwear,Tshirts,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15370,15370.jpg,Urban Yoga Women Solid Pink Sweatshirts,Women,Apparel,Topwear,Sweatshirts,Pink,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15526,15526.jpg,Rockport Women Jeanie Oneband Brown Flats,Women,Footwear,Shoes,Heels,Brown,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15575,15575.jpg,Chhota Bheem Kids Boys Best Friends Group TShirt,Boys,Apparel,Topwear,Tshirts,Yellow,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+15586,15586.jpg,Proline Men Green Printed Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Green,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15713,15713.jpg,Nike Men Air Relentless Black Sports Shoes,Men,Footwear,Shoes,Sports Shoes,Black,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15714,15714.jpg,Nike Men Free Run+ 2 Black Sports Shoes,Men,Footwear,Shoes,Sports Shoes,Black,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15722,15722.jpg,Nike Men Lunarswift+ 3 Shield Grey Sports Shoes,Men,Footwear,Shoes,Sports Shoes,Grey,Fall,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+15740,15740.jpg,Nike Women Air Relentless Grey Sports Shoes,Women,Footwear,Shoes,Sports Shoes,Grey,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15749,15749.jpg,Highlander Men Solid Navy Blue Trousers,Men,Apparel,Bottomwear,Trousers,Navy Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15923,15923.jpg,ADIDAS Unisex ADP1810 Black Backpack,Unisex,Accessories,Bags,Backpacks,Black,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+15941,15941.jpg,Turtle Men Leather Black Belts,Men,Accessories,Belts,Belts,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+15970,15970.jpg,Turtle Check Men Navy Blue Shirt,Men,Apparel,Topwear,Shirts,Navy Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+15977,15977.jpg,Turtle Solid Men Red Shirt,Men,Apparel,Topwear,Shirts,Red,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+16100,16100.jpg,M tv Women My Fab Eyewear Maroon Sunglasses,Women,Accessories,Eyewear,Sunglasses,Maroon,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16109,16109.jpg,M tv Men My Fab Eyewear Brown Sunglasses,Men,Accessories,Eyewear,Sunglasses,Brown,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16136,16136.jpg,Tokyo Talkies Women Printed Blue Top,Women,Apparel,Topwear,Tops,Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+16138,16138.jpg,Tokyo Talkies Women Printed Grey Top,Women,Apparel,Topwear,Tshirts,Grey,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+16153,16153.jpg,Enroute Men Leather Black Formal Shoes,Men,Footwear,Shoes,Formal Shoes,Black,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16196,16196.jpg,Puma Men Heroes Red Jackets,Men,Apparel,Topwear,Jackets,Red,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16350,16350.jpg,Peter England Men Stripes Cream Shirt,Men,Apparel,Topwear,Shirts,Cream,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16357,16357.jpg,Peter England Men Stripes Blue Shirt,Men,Apparel,Topwear,Shirts,Blue,Fall,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+16368,16368.jpg,Peter England Men Stripes Charcoal Trouser,Men,Apparel,Bottomwear,Trousers,Charcoal,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16392,16392.jpg,Levis Men Check Red Shirts,Men,Apparel,Topwear,Shirts,Red,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16506,16506.jpg,Locomotive Men Washed Blue Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16507,16507.jpg,Locomotive Men Washed Blue Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+16508,16508.jpg,Locomotive Men Washed Blue Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16538,16538.jpg,Basics Men White Slim Fit Checked Shirt,Men,Apparel,Topwear,Shirts,White,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+16539,16539.jpg,Basics Men White Slim Fit Striped Shirt,Men,Apparel,Topwear,Shirts,White,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16552,16552.jpg,Basics Men Grey Printed Polo T-shirt,Men,Apparel,Topwear,Tshirts,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16794,16794.jpg,Highlander Men Stripes Navy Blue Shirt,Men,Apparel,Topwear,Shirts,Navy Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+16903,16903.jpg,Status Quo Men Solid Dark Grey Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Grey,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+16932,16932.jpg,Spykar Men Off White Polo Tshirt,Men,Apparel,Topwear,Tshirts,Off White,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16950,16950.jpg,Image Men Sunglasses,Men,Accessories,Eyewear,Sunglasses,Brown,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+16957,16957.jpg,Image Men Sunglasses,Men,Accessories,Eyewear,Sunglasses,Black,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+16959,16959.jpg,Image Women Classic Eyewear Brown Sunglasses,Women,Accessories,Eyewear,Sunglasses,Brown,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16960,16960.jpg,Image Men Classic Eyewear Black Sunglasses,Men,Accessories,Eyewear,Sunglasses,Black,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16966,16966.jpg,Reebok Men Sprintfit Lite Black Sports Shoe,Men,Footwear,Shoes,Sports Shoes,Black,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+16994,16994.jpg,Rocia Women Casual Black Heels,Women,Footwear,Shoes,Flats,Black,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+17213,17213.jpg,United Colors of Benetton Women Funky Eyewear Purple Sunglasses,Women,Accessories,Eyewear,Sunglasses,Purple,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+17271,17271.jpg,U.S. Polo Assn. Men Stripes DK.Grey Polo Tshirt,Men,Apparel,Topwear,Tshirts,Grey,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+17276,17276.jpg,U.S. Polo Assn. Men Printed Mustard Tshirt,Men,Apparel,Topwear,Tshirts,Mustard,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+17282,17282.jpg,U.S. Polo Assn. Men Printed Black Tshirt,Men,Apparel,Topwear,Tshirts,Black,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+17283,17283.jpg,U.S. Polo Assn. Men Stripes Brown Polo Tshirt,Men,Apparel,Topwear,Tshirts,Brown,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+17285,17285.jpg,U.S. Polo Assn. Men Solid Black  polo Tshirt,Men,Apparel,Topwear,Tshirts,Black,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+17427,17427.jpg,CASIO G-Shock Men White Analogue & Digital Watch G274,Men,Accessories,Watches,Watches,White,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+17429,17429.jpg,CASIO G-Shock Men Black Digital Watch G-7710-1DR G223,Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+17612,17612.jpg,Doodle Cute Girls  Grey Tshirt,Girls,Apparel,Topwear,Tshirts,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+17615,17615.jpg,Doodle Boys living Upto White Tshirt,Boys,Apparel,Topwear,Tshirts,White,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+17623,17623.jpg,ADIDAS Men Solid Grey Track Pant,Men,Apparel,Bottomwear,Track Pants,Grey,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+17624,17624.jpg,ADIDAS Men Solid Navy Blue Track Pant,Men,Apparel,Bottomwear,Track Pants,Navy Blue,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+17683,17683.jpg,Catwalk Women Ballerina Black Casual Shoe,Women,Footwear,Shoes,Casual Shoes,Black,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+17814,17814.jpg,Lee Cooper Men  Black Casual Shoe,Men,Footwear,Shoes,Casual Shoes,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+17847,17847.jpg,Nike Men Air Impetus II White Sports Shoe,Men,Footwear,Shoes,Sports Shoes,White,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+18005,18005.jpg,Puma Men Long Logo Black Bermuda,Men,Apparel,Bottomwear,Shorts,Black,Summer,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+18032,18032.jpg,Lino Perros Women Solid Beige Handbag,Women,Accessories,Bags,Handbags,Beige,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+18051,18051.jpg,Lino Perros Women Solid Black Wallet,Women,Accessories,Wallets,Wallets,Black,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+18200,18200.jpg,Jealous 21 Women Stripes Red Sweater,Women,Apparel,Topwear,Sweaters,Red,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+18201,18201.jpg,Nike Men Casual Olive Jacket,Men,Apparel,Topwear,Jackets,Olive,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+18206,18206.jpg,Manchester United Men Solid Black Cap,Men,Accessories,Headwear,Caps,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+18230,18230.jpg,Manchester United Men Printed White Tshirt,Men,Apparel,Topwear,Tshirts,White,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+18255,18255.jpg,Aneri Women Multi Coloured Kurta,Women,Apparel,Topwear,Kurtas,Off White,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+18290,18290.jpg,Aneri Women Shabarana Orange Kurta,Women,Apparel,Topwear,Kurtas,Orange,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+18297,18297.jpg,Aneri Women Kaalki Multi Coloured Kurta,Women,Apparel,Topwear,Kurtas,Multi,Fall,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+18432,18432.jpg,Vital Gear Unisex Pink Daypack Backpack,Unisex,Accessories,Bags,Backpacks,Pink,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+18631,18631.jpg,Puma Men GP Speed Navy Blue Tshirts,Men,Apparel,Topwear,Tshirts,Navy Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+18636,18636.jpg,Puma Men V.11 Speed  White Tshirts,Men,Apparel,Topwear,Tshirts,White,Fall,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+18665,18665.jpg,Fila Men Syncro White Shoes,Men,Footwear,Shoes,Casual Shoes,White,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+18863,18863.jpg,Puma Men Heritage Red Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Red,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+18864,18864.jpg,Puma Men Sports Division Black Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+18897,18897.jpg,Arrow Woman Solid Green Dress,Women,Apparel,Dress,Dresses,Green,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+18899,18899.jpg,Arrow Woman Igor Maroon Top,Women,Apparel,Topwear,Tops,Maroon,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19114,19114.jpg,Campbell Men Pack of 3 T-Shirts,Men,Apparel,Topwear,Tshirts,White,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+19141,19141.jpg,Lotto Men Revorb Black Sandals,Men,Footwear,Sandal,Sandals,Black,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+19146,19146.jpg,United Colors of Benetton Men Solid Grey Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Grey,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19170,19170.jpg,United Colors of Benetton Men Printed Olive TShirt,Men,Apparel,Topwear,Tshirts,Olive,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19177,19177.jpg,United Colors Of Benetton Men Navy Blue Shirt,Men,Apparel,Topwear,Shirts,Navy Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19183,19183.jpg,United Colors of Benetton Men Check Grey Shirt,Men,Apparel,Topwear,Shirts,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19184,19184.jpg,United Colors Of Benetton Men Red Check Shirt,Men,Apparel,Topwear,Shirts,Red,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19319,19319.jpg,Nike Unisex Casual Grey Backpack,Unisex,Accessories,Bags,Backpacks,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19326,19326.jpg,Myntra Men Solid Blue Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19327,19327.jpg,Myntra Men Solid Blue Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Navy Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19342,19342.jpg,United Colors of Benetton Women Solid Black Jacket,Women,Apparel,Topwear,Jackets,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19522,19522.jpg,United Colors of Benetton Men Check Navy Blue Sweater,Men,Apparel,Topwear,Sweaters,Navy Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19525,19525.jpg,United Colors of Benetton Men Check Grey Sweater,Men,Apparel,Topwear,Sweaters,Grey,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+19540,19540.jpg,United Colors of Benetton Men Solid Blue Sweater,Men,Apparel,Topwear,Sweaters,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19547,19547.jpg,United Colors of Benetton Men Solid Blue Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19549,19549.jpg,United Colors of Benetton Men Solid Grey Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Grey,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+19571,19571.jpg,United Colors of Benetton Men Printed Black TShirt,Men,Apparel,Topwear,Tshirts,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19576,19576.jpg,United Colors of Benetton Women White Top,Women,Apparel,Topwear,Tops,White,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+19578,19578.jpg,United Colors of Benetton Women Solid Purple Top,Women,Apparel,Topwear,Tops,Purple,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+19717,19717.jpg,United Colors of Benetton Men Check Blue Shirt,Men,Apparel,Topwear,Shirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19743,19743.jpg,United colors of benetton Women Blue Cap,Women,Accessories,Headwear,Caps,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19744,19744.jpg,ADIDAS Originals Men Solid Green Jacket,Men,Apparel,Topwear,Jackets,Green,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+19788,19788.jpg,U.S. Polo Assn. Men Solid Green Tshirt,Men,Apparel,Topwear,Tshirts,Green,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+19918,19918.jpg,Wildcraft Unisex Black Backpack,Unisex,Accessories,Bags,Backpacks,Black,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+19973,19973.jpg,United Colors of Benetton Men Solid Grey Cap,Men,Accessories,Headwear,Caps,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19974,19974.jpg,United Colors of Benetton Women Yellow T-shirt,Women,Apparel,Topwear,Tshirts,Yellow,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19987,19987.jpg,United Colors of Benetton Women Solid Blue Top,Women,Apparel,Topwear,Tops,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+19989,19989.jpg,United Colors of Benetton Women Printed White T-shirt,Women,Apparel,Topwear,Tshirts,White,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+20001,20001.jpg,United Colors of Benetton Men Printed Green T-shirt,Men,Apparel,Topwear,Tshirts,Green,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+20008,20008.jpg,United Colors of Benetton Men Printed Orange TShirt,Men,Apparel,Topwear,Tshirts,Orange,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+20202,20202.jpg,Wrangler Men Glow Grey Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+20205,20205.jpg,Wrangler Men Flock Print Grey Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+20233,20233.jpg,Wrangler Women Felt Grey Sweater,Women,Apparel,Topwear,Sweaters,Red,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+20496,20496.jpg,Baggit Women Samson Cobra Pink Wallet,Women,Accessories,Wallets,Wallets,Pink,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+20668,20668.jpg,Classic Polo Men Striped Maroon Tshirt,Men,Apparel,Topwear,Tshirts,Maroon,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+20856,20856.jpg,United Colors of Benetton Men Casual Black Shoes,Men,Footwear,Shoes,Casual Shoes,Black,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+20858,20858.jpg,United Colors of Benetton Women Casual Olive Sunglasses,Women,Accessories,Eyewear,Sunglasses,Olive,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+20869,20869.jpg,Fila Men Camper Brown Sandals,Men,Footwear,Sandal,Sandals,Brown,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+20894,20894.jpg,Basics Men Red Casual Shoes,Men,Footwear,Shoes,Casual Shoes,Red,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+21111,21111.jpg,s.Oliver Women Check Purple Top,Women,Apparel,Topwear,Tops,Purple,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+21116,21116.jpg,s.Oliver Women Faded Lilac Top,Women,Apparel,Topwear,Tops,Lavender,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+21118,21118.jpg,s.Oliver Men Check Olive Shirt,Men,Apparel,Topwear,Shirts,Olive,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+21120,21120.jpg,s.Oliver Men Solid Purple Sweater,Men,Apparel,Topwear,Sweaters,Purple,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+21127,21127.jpg,s.Oliver Women Printed Navy Blue Top,Women,Apparel,Topwear,Tops,Navy Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+21145,21145.jpg,s.Oliver Women Printed Black Shirt,Women,Apparel,Topwear,Shirts,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+21173,21173.jpg,s.Oliver Women Grey Shirt,Women,Apparel,Topwear,Shirts,Grey,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+21189,21189.jpg,Quiksilver Unisex Blue Backpack,Unisex,Accessories,Bags,Backpacks,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+21312,21312.jpg,Celine Dion Women Brown Frame Sunglasses,Women,Accessories,Eyewear,Sunglasses,Brown,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+21315,21315.jpg,Celine Dion Women Black Frame Sunglasses,Women,Accessories,Eyewear,Sunglasses,Black,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+21323,21323.jpg,Louis Philippe Men Sunglasses LP045-C5,Men,Accessories,Eyewear,Sunglasses,Black,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+21379,21379.jpg,Manchester United Men Solid Black Track Pants,Men,Apparel,Bottomwear,Track Pants,Black,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+21385,21385.jpg,Manchester United Men Solid Navy Blue Track Pants,Men,Apparel,Bottomwear,Track Pants,Navy Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+21510,21510.jpg,Kiara Women Graphiti White Handbag,Women,Accessories,Bags,Handbags,White,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+21519,21519.jpg,Kiara Women Glossy White Handbag,Women,Accessories,Bags,Handbags,White,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+21526,21526.jpg,Kiara Women Glossy Red Handbag,Women,Accessories,Bags,Handbags,Red,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+21528,21528.jpg,Kiara Women Sequins Copper Handbag,Women,Accessories,Bags,Handbags,Copper,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+21544,21544.jpg,Kiara Women Small Pocket Blue Handbag,Women,Accessories,Bags,Handbags,Blue,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+21713,21713.jpg,Fossil Men Blue Dial Chronograph Watch CH2752,Men,Accessories,Watches,Watches,Blue,Winter,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+21725,21725.jpg,ADIDAS Men Navy Blue Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Navy Blue,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+21740,21740.jpg,Vans Unisex Authentic Lo Pro Brown Casual Shoes,Unisex,Footwear,Shoes,Casual Shoes,Brown,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+21923,21923.jpg,BIBA Women Printed Black Kurta,Women,Apparel,Topwear,Kurtas,Black,Fall,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+21940,21940.jpg,Murcia Women Casual Brown Handbag,Women,Accessories,Bags,Handbags,Brown,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+21946,21946.jpg,Murcia Women Casual Black Handbag,Women,Accessories,Bags,Handbags,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+21977,21977.jpg,Murcia Women Casual Brown Handbag,Women,Accessories,Bags,Handbags,Brown,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+22162,22162.jpg,Timberland Men Black Casual Shoes,Men,Footwear,Shoes,Casual Shoes,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+22196,22196.jpg,Timberland Men Black Casual Shoes,Men,Footwear,Shoes,Casual Shoes,Black,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+22198,22198.jpg,Timberland Men Black Casual Shoes,Men,Footwear,Shoes,Casual Shoes,Black,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+22304,22304.jpg,Inc. 5 Women Casual Beige Heels,Women,Footwear,Shoes,Heels,Beige,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+22350,22350.jpg,John Players Men Check Blue Shirt,Men,Apparel,Topwear,Shirts,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+22359,22359.jpg,John Players Men Check Blue Shirt,Men,Apparel,Topwear,Shirts,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+22369,22369.jpg,Highlander Men Solid Navy Blue Trouser,Men,Apparel,Bottomwear,Trousers,Navy Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+22392,22392.jpg,ADIDAS Women Whalf Striper White Top,Women,Apparel,Topwear,Tops,White,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+22539,22539.jpg,Inc.5  Women Grey Flats,Women,Footwear,Shoes,Heels,Brown,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+22563,22563.jpg,Lino Perros Brown Women Casual Sling Bag,Women,Accessories,Bags,Handbags,Brown,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+22564,22564.jpg,Lino Perros Black Women Casual Sling Bag,Women,Accessories,Bags,Handbags,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+22590,22590.jpg,Nike Men Solid Grey Shorts,Men,Apparel,Bottomwear,Shorts,Grey,Fall,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+22599,22599.jpg,Nike Women Yellow T-shirt,Women,Apparel,Topwear,Tshirts,Yellow,Fall,Sports,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+22751,22751.jpg,BIBA Women Printed White Kurta,Women,Apparel,Topwear,Kurtas,White,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+22756,22756.jpg,BIBA Women Solid Red Kurta,Women,Apparel,Topwear,Kurtas,Red,Fall,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+22767,22767.jpg,BIBA Women Solid Green Kurta,Women,Apparel,Topwear,Kurtas,Green,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+22769,22769.jpg,BIBA Women Printed Maroon Kurta,Women,Apparel,Topwear,Kurtas,Maroon,Fall,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+22935,22935.jpg,Fastrack Women Red Casual Watch,Women,Accessories,Watches,Watches,Red,Winter,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+23028,23028.jpg,Arrow Men Blue Striped Shirt,Men,Apparel,Topwear,Shirts,Blue,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+23043,23043.jpg,Arrow Woman Blue Jeggings,Women,Apparel,Bottomwear,Leggings,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+23044,23044.jpg,Arrow Woman Brown Jeggings,Women,Apparel,Bottomwear,Leggings,Brown,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+23072,23072.jpg,Arrow Men Navy Blue Solid Trousers,Men,Apparel,Bottomwear,Trousers,Navy Blue,Winter,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+23088,23088.jpg,Arrow Sport Men Dk.Grey Brown Trousers,Men,Apparel,Bottomwear,Trousers,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+23089,23089.jpg,Arrow Men Beige Trousers,Men,Apparel,Bottomwear,Trousers,Beige,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+23213,23213.jpg,Aneri Women Gauri White Kurta,Women,Apparel,Topwear,Kurtas,White,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+23222,23222.jpg,Aneri Women Freya Red Kurta,Women,Apparel,Topwear,Kurtas,Red,Fall,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+23240,23240.jpg,Aneri Women Ashna Blue Kurta,Women,Apparel,Topwear,Kurtas,Blue,Fall,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+23247,23247.jpg,Arrow Men Formal Black Shoe,Men,Footwear,Shoes,Formal Shoes,Black,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+23249,23249.jpg,Arrow Men Formal Black Shoes,Men,Footwear,Shoes,Formal Shoes,Black,Fall,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+23489,23489.jpg,FILA Men Forza 11 Black Sports Shoes,Men,Footwear,Shoes,Sports Shoes,Black,Fall,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+23624,23624.jpg,Doodle Kids Girls White I love Shopping Top,Girls,Apparel,Topwear,Tops,White,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+23670,23670.jpg,Spykar Men Green Printed T-shirts,Men,Apparel,Topwear,Tshirts,Green,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+23847,23847.jpg,ADIDAS Men White Duramo 3 Sports Shoes,Men,Footwear,Shoes,Sports Shoes,White,Fall,Sports,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+23871,23871.jpg,ADIDAS Men Grey Striped T-shirt,Men,Apparel,Topwear,Tshirts,Grey,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+23876,23876.jpg,ADIDAS Men Blue Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+24036,24036.jpg,Locomotive Men Printed Red T-shirt,Men,Apparel,Topwear,Tshirts,Red,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+24054,24054.jpg,Locomotive Men Printed Blue T-shirt,Men,Apparel,Topwear,Tshirts,Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+24062,24062.jpg,Locomotive Men Navy Blue Printed T-shirt,Men,Apparel,Topwear,Tshirts,Navy Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+24065,24065.jpg,Locomotive Men Checked Green Shirt,Men,Apparel,Topwear,Shirts,Green,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+24091,24091.jpg,Manchester United Men Navy Blue Striped T-shirt,Men,Apparel,Topwear,Tshirts,Navy Blue,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+24204,24204.jpg,Deni Yo Men Skinny Fit Blue Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+24257,24257.jpg,Numero Uno Men Navy Blue Casual Shoes,Men,Footwear,Shoes,Casual Shoes,Navy Blue,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+24406,24406.jpg,Vishudh Women Red Printed Kurta,Women,Apparel,Topwear,Kurtas,Red,Summer,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+24497,24497.jpg,Mother Earth Women Black Printed Kurta,Women,Apparel,Topwear,Kurtas,Black,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+24499,24499.jpg,Mother Earth Women Green Printed Kurta,Women,Apparel,Topwear,Kurtas,Green,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+24602,24602.jpg,BIba Women Blue Printed Kurta,Women,Apparel,Topwear,Kurtas,Blue,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+24892,24892.jpg,United Colors of Benetton Men Black T-shirt,Men,Apparel,Topwear,Tshirts,Black,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+25175,25175.jpg,Lino Perros Women Red and Grey Handbag,Women,Accessories,Bags,Handbags,Red,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+25181,25181.jpg,Lino Perros Women Leatherite Brown Handbag,Women,Accessories,Bags,Handbags,Brown,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+25186,25186.jpg,Lino Perros Women Leatherette Brown Handbag,Women,Accessories,Bags,Handbags,Brown,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+25188,25188.jpg,Lino Perros Women Leatherite Brown Handbag,Women,Accessories,Bags,Handbags,Brown,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+25520,25520.jpg,Doodle Kids Girls City Chic White Top,Girls,Apparel,Topwear,Tops,White,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+25527,25527.jpg,Wrangler Women Stella Green Shirt,Women,Apparel,Topwear,Shirts,Green,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+25528,25528.jpg,Wrangler Women Salena Navy Blue Check Shirt,Women,Apparel,Topwear,Shirts,Navy Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+25529,25529.jpg,Wrangler Men Griffith White Shirt,Men,Apparel,Topwear,Shirts,White,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+25542,25542.jpg,Wrangler Women Striper Tank Yellow Top,Women,Apparel,Topwear,Tops,Yellow,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+25574,25574.jpg,FILA Men Trempet Black & White Sports Shoes,Men,Footwear,Shoes,Sports Shoes,Black,Summer,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+25712,25712.jpg,ADIDAS Unisex Blue Cap,Unisex,Accessories,Headwear,Caps,Blue,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+25715,25715.jpg,ADIDAS Unisex Blue Cap,Unisex,Accessories,Headwear,Caps,Blue,Summer,Sports,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+25724,25724.jpg,Wrangler Men Leather Brown Belt,Men,Accessories,Belts,Belts,Brown,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+25741,25741.jpg,Wrangler Women Leather Brown Wallet,Women,Accessories,Wallets,Wallets,Brown,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+25913,25913.jpg,Femella Women Blue Leggings,Women,Apparel,Bottomwear,Leggings,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+25914,25914.jpg,Femella Women Olive Leggings,Women,Apparel,Bottomwear,Leggings,Olive,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+25922,25922.jpg,Femella Women Navy Blue T-shirt,Women,Apparel,Topwear,Tshirts,Navy Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+25925,25925.jpg,Femella Women Purple T-Shirt,Women,Apparel,Topwear,Tshirts,Purple,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+25970,25970.jpg,Femella Women White Top,Women,Apparel,Topwear,Tops,White,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+25971,25971.jpg,Femella Women Black Dress,Women,Apparel,Dress,Dresses,Black,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+26106,26106.jpg,John Miller Men Striped Purple Shirt,Men,Apparel,Topwear,Shirts,Purple,Summer,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+26139,26139.jpg,John Miller Men Grey Trousers,Men,Apparel,Bottomwear,Trousers,Grey,Summer,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+26152,26152.jpg,John Miller Men Striped Grey Trousers,Men,Apparel,Bottomwear,Trousers,Grey,Summer,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+26155,26155.jpg,John Miller Men Striped Grey Trousers,Men,Apparel,Bottomwear,Trousers,Grey,Summer,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+26163,26163.jpg,John Miller Men Dark Grey Trousers,Men,Apparel,Bottomwear,Trousers,Grey,Summer,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+26164,26164.jpg,John Miller Men Striped Grey Trousers,Men,Apparel,Bottomwear,Trousers,Grey,Summer,Formal,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+26360,26360.jpg,Arrow Woman Grey T-shirt,Women,Apparel,Topwear,Tshirts,Grey,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+26367,26367.jpg,Arrow Woman Lavender Shirt,Women,Apparel,Topwear,Shirts,Lavender,Summer,,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+26369,26369.jpg,Arrow Woman Blue Shirt,Women,Apparel,Topwear,Shirts,Blue,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+26553,26553.jpg,ID Men Blue Shoes,Men,Footwear,Shoes,Casual Shoes,Blue,Fall,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+26554,26554.jpg,ID Men Blue Shoes,Men,Footwear,Shoes,Casual Shoes,Blue,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+26562,26562.jpg,Lee Cooper Men Brown Shoes,Men,Footwear,Shoes,Casual Shoes,Brown,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+26704,26704.jpg,Nike Men White T-Lite 9 SL Shoes,Men,Footwear,Shoes,Sports Shoes,White,Fall,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+26792,26792.jpg,Arrow Men Blue Striped Slim Fit Shirt,Men,Apparel,Topwear,Shirts,Blue,Summer,Formal,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+26902,26902.jpg,Jealous 21 Women Printed Lavender Top,Women,Apparel,Topwear,Tops,Lavender,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+26905,26905.jpg,Jealous 21 Women Off White Top,Women,Apparel,Topwear,Tops,Off White,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+26934,26934.jpg,Jealous 21 Women Black Dress,Women,Apparel,Dress,Dresses,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+26956,26956.jpg,Jealous 21 Women Black Top,Women,Apparel,Topwear,Tops,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+26958,26958.jpg,Jealous 21 Women Teal Shirt,Women,Apparel,Topwear,Shirts,Teal,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+26967,26967.jpg,Jealous 21 Women Check Navy Blue Top,Women,Apparel,Topwear,Tops,Navy Blue,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+26993,26993.jpg,Jealous 21 Women Washed Blue Jeans,Women,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+26994,26994.jpg,Jealous 21 Women Black Jeans,Women,Apparel,Bottomwear,Jeans,Black,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+27016,27016.jpg,Jealous 21 Women Washed Blue Jeans,Women,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+27018,27018.jpg,Jealous 21 Women Washed Blue Jeans,Women,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+27020,27020.jpg,Jealous 21 Women Navy Blue Jeans,Women,Apparel,Bottomwear,Jeans,Navy Blue,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+27027,27027.jpg,Jealous 21 Women Blue Shorts,Women,Apparel,Bottomwear,Shorts,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+27087,27087.jpg,Aneri Women Egyptian Black Kurta,Women,Apparel,Topwear,Kurtas,Black,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+27215,27215.jpg,Doodle Kids Boy Striped Blue Shorts,Men,Apparel,Bottomwear,Shorts,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+27223,27223.jpg,Doodle Kids Girl Printed Blue Dress,Women,Apparel,Dress,Dresses,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+27224,27224.jpg,Doodle Kids Girl Printed White Dress,Women,Apparel,Dress,Dresses,White,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+27270,27270.jpg,Mother Earth Women Printed Maroon Kurta,Women,Apparel,Topwear,Kurtas,Maroon,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+27277,27277.jpg,Mother Earth Women Blue Kurta,Women,Apparel,Topwear,Kurtas,Green,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+27283,27283.jpg,Mother Earth Women Magenta Kurta,Women,Apparel,Topwear,Kurtas,Magenta,Fall,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+27284,27284.jpg,Mother Earth Women Dark Brown Kurta,Women,Apparel,Topwear,Kurtas,Brown,Fall,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+27426,27426.jpg,Jockey Women Grey Melange Shorts,Women,Apparel,Bottomwear,Shorts,Grey Melange,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+27614,27614.jpg,Scullers Men Beige Trousers,Men,Apparel,Bottomwear,Trousers,Beige,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+27622,27622.jpg,Scullers Men Grey Trousers,Men,Apparel,Bottomwear,Trousers,Grey,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+27624,27624.jpg,Scullers Men Cream Shorts,Men,Apparel,Bottomwear,Shorts,Cream,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+27625,27625.jpg,Scullers Men Grey Shorts,Men,Apparel,Bottomwear,Shorts,Grey,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+27871,27871.jpg,Scullers For Her Striped White Shirt,Women,Apparel,Topwear,Shirts,White,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+27877,27877.jpg,Scullers For Her Women Printed Navy Blue Shirt,Women,Apparel,Topwear,Shirts,Navy Blue,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+27879,27879.jpg,Scullers For Her Women Blue Top,Women,Apparel,Topwear,Tops,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+27884,27884.jpg,Scullers For Her Blue Shirt,Women,Apparel,Topwear,Shirts,Blue,Summer,Formal,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+27885,27885.jpg,Scullers For Her Blue Shirt,Women,Apparel,Topwear,Shirts,Blue,Summer,Formal,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+28209,28209.jpg,Ray-Ban Men High Street Black Sunglasses,Men,Accessories,Eyewear,Sunglasses,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+28298,28298.jpg,Fastrack Men Sunglasses,Men,Accessories,Eyewear,Sunglasses,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+28451,28451.jpg,Urban Yoga Women Black Track Pants,Women,Apparel,Bottomwear,Track Pants,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+28456,28456.jpg,Urban Yoga Women Blue Skirt With Leggings,Women,Apparel,Bottomwear,Skirts,Blue,Summer,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+28460,28460.jpg,Urban Yoga Women Pink Shorts,Women,Apparel,Bottomwear,Shorts,Pink,Summer,Sports,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+28495,28495.jpg,Urban Yoga Men Black Track Pants,Men,Apparel,Bottomwear,Track Pants,Black,Summer,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+28630,28630.jpg,Nike Men Pintuck Grey Track Pants,Men,Apparel,Bottomwear,Track Pants,Grey,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+28637,28637.jpg,Nike Men Air Relentless Black Sports Shoes,Men,Footwear,Shoes,Sports Shoes,Black,Summer,Sports,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+28653,28653.jpg,Nike Men Air Max Quarter Black Sports Shoes,Men,Footwear,Shoes,Sports Shoes,Black,Summer,Sports,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+28699,28699.jpg,W Women Printed  Light Pink Kurta,Women,Apparel,Topwear,Kurtas,Pink,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+28806,28806.jpg,Denizen Men Check Black Shirt,Men,Apparel,Topwear,Shirts,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+28836,28836.jpg,BIBA Women Printed Multi Coloured Kurta,Women,Apparel,Topwear,Kurtas,Multi,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+28854,28854.jpg,Proline Men Mauve T-shirt,Men,Apparel,Topwear,Tshirts,Lavender,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+29122,29122.jpg,Puma Unisex Cat Logo Black Cap,Unisex,Accessories,Headwear,Caps,Black,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+29171,29171.jpg,United Colors of Benetton Kids Girls Washed Blue Skirt,Girls,Apparel,Bottomwear,Skirts,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+29176,29176.jpg,United Colors of Benetton Boys Khaki Shorts,Boys,Apparel,Bottomwear,Shorts,Khaki,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+29178,29178.jpg,United Colors of Benetton Women Washed Blue Jeans,Women,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+29321,29321.jpg,ADIDAS Men Black Jersey,Men,Apparel,Topwear,Tshirts,Black,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+29523,29523.jpg,Playboy Women White Dial Watch,Women,Accessories,Watches,Watches,White,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+29548,29548.jpg,Classic Polo Men Printed Navy Blue T-shirt,Men,Apparel,Topwear,Tshirts,Navy Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+29570,29570.jpg,Vans Men Classic Slip-On Purple & Black Shoes,Men,Footwear,Shoes,Casual Shoes,Purple,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+29773,29773.jpg,Wrangler Men Green Striped Shirt,Men,Apparel,Topwear,Shirts,Green,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+29774,29774.jpg,Wrangler Men Purple Striped Shirt,Men,Apparel,Topwear,Shirts,Purple,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+29780,29780.jpg,Basics Men Black Trousers,Men,Apparel,Bottomwear,Trousers,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+29781,29781.jpg,Basics Men Steel Charcoal Trousers,Men,Apparel,Bottomwear,Trousers,Charcoal,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+29787,29787.jpg,Basics Men White T-shirt,Men,Apparel,Topwear,Tshirts,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+29789,29789.jpg,Basics Men Pack of 3 T-shirt,Men,Apparel,Topwear,Tshirts,Pink,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+29910,29910.jpg,Police Men Black Dial Watch PL12170JSB,Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+29928,29928.jpg,Police Men Black Dial Watch PL12889JVSB,Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+29943,29943.jpg,Police Men Black Dual Dial Watch PL13076JPCL-04,Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+29944,29944.jpg,Police Men Black Dial Watch PL13088JS-02,Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+29988,29988.jpg,Aspen Women Mother Of Pearl Dial Watch AP1193,Women,Accessories,Watches,Watches,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+30063,30063.jpg,Ed Hardy Men Grey Watch,Men,Accessories,Watches,Watches,Grey,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+30205,30205.jpg,Nike Women Track Tote Pink Handbag,Women,Accessories,Bags,Handbags,Pink,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+30258,30258.jpg,Red Tape Men Brown Shoes,Men,Footwear,Shoes,Casual Shoes,Brown,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+30260,30260.jpg,Red Tape Men Black Shoes,Men,Footwear,Shoes,Formal Shoes,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+30267,30267.jpg,Speedo Men Sheet Sunglasses,Men,Accessories,Eyewear,Sunglasses,Brown,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+30269,30269.jpg,Speedo Men Sheet Sunglasses,Men,Accessories,Eyewear,Sunglasses,Brown,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+30453,30453.jpg,Deni Yo Men White Jeans,Men,Apparel,Bottomwear,Jeans,White,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+30603,30603.jpg,Nike Boys Basketball Red Shorts,Boys,Apparel,Bottomwear,Shorts,Maroon,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+30604,30604.jpg,Nike Men Classic Jersey Black Track Pants,Men,Apparel,Bottomwear,Track Pants,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+30692,30692.jpg,Catwalk Women Brown Heels,Women,Footwear,Shoes,Heels,Brown,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+30833,30833.jpg,Fabindia Women Beige Kurta,Women,Apparel,Topwear,Kurtas,Beige,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+30834,30834.jpg,Fabindia Women Blue Kurta,Women,Apparel,Topwear,Kurtas,Blue,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+30851,30851.jpg,Fabindia Women Printed Green Kurta,Women,Apparel,Topwear,Kurtas,Green,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+30856,30856.jpg,Fabindia Women Green Bijli Print Khadi Kurta,Women,Apparel,Topwear,Kurtas,Green,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+30858,30858.jpg,Fabindia Women Striped Black Kurta,Women,Apparel,Topwear,Kurtas,Black,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+30860,30860.jpg,Fabindia Women Printed Maroon Kurta,Women,Apparel,Topwear,Kurtas,Maroon,Summer,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+30869,30869.jpg,Fabindia Women Printed Beige Kurta,Women,Apparel,Topwear,Kurtas,Beige,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+31111,31111.jpg,Gini and Jony Boys Solid Black Jeans,Boys,Apparel,Bottomwear,Jeans,Black,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+31116,31116.jpg,Gini and Jony Boys Grey Shorts,Boys,Apparel,Bottomwear,Shorts,Grey,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+31117,31117.jpg,Gini and Jony Girls White Top,Girls,Apparel,Topwear,Tops,White,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+31118,31118.jpg,Gini and Jony Girls Red Top,Girls,Apparel,Topwear,Tops,Red,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+31127,31127.jpg,Gini and Jony Girls Black Dress,Girls,Apparel,Dress,Dresses,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+31128,31128.jpg,Gini and Jony Girls Printed Teal Dress,Girls,Apparel,Dress,Dresses,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+31129,31129.jpg,Giny and Jony Girls Printed White & Pink Dress,Girls,Apparel,Dress,Dresses,Magenta,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+31174,31174.jpg,Gini and Jony Girls Red Top,Girls,Apparel,Topwear,Tops,Red,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+31180,31180.jpg,Gini and Jony Kids Leggings,Girls,Apparel,Bottomwear,Leggings,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+31312,31312.jpg,W Women Peach Kurta,Women,Apparel,Topwear,Kurtas,Peach,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+31323,31323.jpg,Aurelia Women Printed Red Kurta,Women,Apparel,Topwear,Kurtas,White,Summer,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+31325,31325.jpg,Aurelia Women Printed Purple Kurta,Women,Apparel,Topwear,Kurtas,Purple,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+31581,31581.jpg,Mark Taylor Men Printed Blue T-shirt,Men,Apparel,Topwear,Tshirts,Blue,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+31785,31785.jpg,Lee Women Katie Navy Blue Top,Women,Apparel,Topwear,Tops,Navy Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+31912,31912.jpg,Fabindia Women Green Sling Bag,Women,Accessories,Bags,Handbags,Green,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+31946,31946.jpg,Nike Men Avid Grey Shoes,Men,Footwear,Shoes,Casual Shoes,Grey,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+32198,32198.jpg,Fabindia Men Printed Grey Kurta,Men,Apparel,Topwear,Kurtas,Grey,Summer,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+32357,32357.jpg,Q&Q Men Black Dial Watch,Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+32368,32368.jpg,Q&Q Men Black Dial Watch,Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+32501,32501.jpg,Scullers Men Black Shirt,Men,Apparel,Topwear,Shirts,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+32552,32552.jpg,Playboy Men Black Shoes,Men,Footwear,Shoes,Casual Shoes,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+32563,32563.jpg,ONLY Women directoire blue Trousers,Women,Apparel,Bottomwear,Trousers,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+32564,32564.jpg,ONLY Women Orange Trousers,Women,Apparel,Bottomwear,Trousers,Orange,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+32590,32590.jpg,ONLY Women Brown Shorts,Women,Apparel,Bottomwear,Shorts,Brown,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+32597,32597.jpg,ONLY Women Black Top,Women,Apparel,Topwear,Tops,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+32759,32759.jpg,Indigo Nation Men Striped Purple Shirt,Men,Apparel,Topwear,Shirts,Purple,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+32767,32767.jpg,John Miller Men Striped White Shirt,Men,Apparel,Topwear,Shirts,White,Summer,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+32903,32903.jpg,Allen Solly Women Red Shorts,Women,Apparel,Bottomwear,Shorts,Red,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+32950,32950.jpg,ADIDAS Neo Unisex Court Sequence Black Shoes,Unisex,Footwear,Shoes,Casual Shoes,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+33016,33016.jpg,Mother Earth Women Striped Black & Maroon Kurta,Women,Apparel,Topwear,Kurtas,Black,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+33017,33017.jpg,Mother Earth Women Striped Green Kurta,Women,Apparel,Topwear,Kurtas,Green,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+33019,33019.jpg,Mother Earth Women Printed Yellow Kurta,Women,Apparel,Topwear,Kurtas,Yellow,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+33026,33026.jpg,Mother Earth Women Pink Kurta,Women,Apparel,Topwear,Kurtas,Pink,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+33028,33028.jpg,Mother Earth Women Printed Blue Kurta,Women,Apparel,Topwear,Kurtas,Blue,Summer,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+33029,33029.jpg,Mother Earth Women Printed Off White Kurti,Women,Apparel,Topwear,Kurtis,Off White,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+33043,33043.jpg,Mother Earth Women Printed Blue Kurta,Women,Apparel,Topwear,Kurtas,Blue,Summer,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+33044,33044.jpg,Mother Earth Women Printed Blue Kurta,Women,Apparel,Topwear,Kurtas,Blue,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+33075,33075.jpg,U.S.Polo Assn. Men Blue & Orange Striped T-shirt,Men,Apparel,Topwear,Tshirts,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+33213,33213.jpg,Sepia Women Printed Magenta Top,Women,Apparel,Topwear,Tops,Magenta,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+33224,33224.jpg,Sepia Women Striped Black Top,Women,Apparel,Topwear,Tops,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+33225,33225.jpg,Sepia Women Pink Dress,Women,Apparel,Dress,Dresses,Pink,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+33240,33240.jpg,Arrow Men Blue Striped Shirt,Men,Apparel,Topwear,Shirts,Blue,Summer,Formal,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+33249,33249.jpg,Arrow Men Blue Striped Shirt,Men,Apparel,Topwear,Shirts,White,Summer,Formal,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+33271,33271.jpg,Gini and Jony Girls Red Skirt,Girls,Apparel,Bottomwear,Skirts,Red,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+33278,33278.jpg,Gini and Jony Boys Washed Blue Jeans,Boys,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+33285,33285.jpg,Arrow Sport Men Striped Blue Polo T-shirt,Men,Apparel,Topwear,Tshirts,Blue,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+33442,33442.jpg,Baggit Women Rade Doko Teal Handbag,Women,Accessories,Bags,Handbags,Teal,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+33472,33472.jpg,Baggit Women Chapati Jassy Bronze Belt,Women,Accessories,Belts,Belts,Bronze,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+33474,33474.jpg,Baggit Women Chotu Dum Blue Belt,Women,Accessories,Belts,Belts,Blue,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+33815,33815.jpg,Van Heusen Men Classic Pleated Black Trousers,Men,Apparel,Bottomwear,Trousers,Black,Summer,Formal,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+33822,33822.jpg,Puma Men Axis White & Grey Sports Shoes,Men,Footwear,Shoes,Sports Shoes,White,Summer,Sports,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+33847,33847.jpg,Puma Men Future Cat White Shoes,Men,Footwear,Shoes,Casual Shoes,White,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+33876,33876.jpg,Citizen Men Black Dial Chronograph Watch,Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+34000,34000.jpg,Femella Women Black Top,Women,Apparel,Topwear,Tops,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+34001,34001.jpg,Femella Women Brown Top,Women,Apparel,Topwear,Tops,Brown,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+34007,34007.jpg,Gini and Jony Girls Pink Top,Girls,Apparel,Topwear,Tops,Pink,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+34009,34009.jpg,Gini and Jony Girls Black Top,Girls,Apparel,Topwear,Tops,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+34062,34062.jpg,Gini and Jony Girls Printed Pink Dress,Girls,Apparel,Dress,Dresses,Pink,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+34065,34065.jpg,Gini and Jony Girls Black Dress,Girls,Apparel,Dress,Dresses,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+34091,34091.jpg,Doodle Girls Printed Grey Top,Girls,Apparel,Topwear,Tops,Grey,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+34203,34203.jpg,Proline Men Charcoal Grey Track Pants,Men,Apparel,Bottomwear,Track Pants,Charcoal,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+34204,34204.jpg,Proline Men Navy Track Pants,Men,Apparel,Bottomwear,Track Pants,Navy Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+34235,34235.jpg,Proline Men Cream-Coloured Polo T-Shirt,Men,Apparel,Topwear,Tshirts,Cream,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+34250,34250.jpg,Proline Charcoal Grey Shorts,Men,Apparel,Bottomwear,Shorts,Charcoal,Summer,Sports,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+34408,34408.jpg,Myntra Men Black Printed T-shirt,Men,Apparel,Topwear,Tshirts,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+34430,34430.jpg,Myntra Women Face Blue T-shirt,Women,Apparel,Topwear,Tshirts,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+34463,34463.jpg,ADIDAS Unisex Black Backpack,Unisex,Accessories,Bags,Backpacks,Black,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+34651,34651.jpg,Fila Women Top Fuel Black Sports Shoes,Women,Footwear,Shoes,Sports Shoes,Black,Fall,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+34693,34693.jpg,Allen Solly Kids Girls Poplin Pink Shorts,Girls,Apparel,Bottomwear,Shorts,Pink,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+34803,34803.jpg,Flying Machine Men Woven Green Belt,Men,Accessories,Belts,Belts,Green,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+34832,34832.jpg,ADIDAS Men Sukoi White Sports Shoes,Men,Footwear,Shoes,Sports Shoes,White,Summer,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+34861,34861.jpg,Vans Men Era Grey Shoes,Men,Footwear,Shoes,Casual Shoes,Grey,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+35186,35186.jpg,Wildcraft Unisex Grey & Black Backpack,Unisex,Accessories,Bags,Backpacks,Grey,Spring,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+35378,35378.jpg,Senorita Women Green Flats,Women,Footwear,Shoes,Heels,Green,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+35529,35529.jpg,Enroute Teens Orange Sandals,Girls,Footwear,Sandal,Sandals,Orange,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+35545,35545.jpg,Enroute Teens Brown Sandals,Girls,Footwear,Sandal,Sandals,Brown,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+35783,35783.jpg,Enroute Women Turquoise Blue Flats,Women,Footwear,Shoes,Heels,Turquoise Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+35785,35785.jpg,Enroute Women Coral Shoes,Women,Footwear,Shoes,Flats,Orange,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+35985,35985.jpg,Flying Machine Women Poppy Red T-shirt,Women,Apparel,Topwear,Tshirts,Red,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+36500,36500.jpg,Folklore Women Brown Kurta,Women,Apparel,Topwear,Kurtas,Brown,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+36509,36509.jpg,United Colors of Benetton Women Brown Handbag,Women,Accessories,Bags,Handbags,Brown,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+36732,36732.jpg,Spykar Women Liana Blue Jeans,Women,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+36750,36750.jpg,Little Miss Girls Chatterbox Navy Blue Dress,Girls,Apparel,Dress,Dresses,Navy Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+36766,36766.jpg,Maxima Men Black Watch,Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+36768,36768.jpg,Maxima Men Gold Dial Watch,Men,Accessories,Watches,Watches,Gold,Winter,Formal,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+36903,36903.jpg,Fossil Men Brown Dial Chronograph Watch FS4673,Men,Accessories,Watches,Watches,Brown,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+36993,36993.jpg,Lino Perros Women Black Handbag,Women,Accessories,Bags,Handbags,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+37223,37223.jpg,United Colors of Benetton Women Blue Top,Women,Apparel,Topwear,Tops,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+37246,37246.jpg,United Colors of Benetton Men Charcoal Shoes,Men,Footwear,Shoes,Casual Shoes,Charcoal,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+37489,37489.jpg,Esprit Women Black Watch,Women,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+37676,37676.jpg,American Tourister Unisex Black Backpack,Unisex,Accessories,Bags,Backpacks,Black,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+37682,37682.jpg,American Tourister Unisex Black Backpack,Unisex,Accessories,Bags,Backpacks,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+38469,38469.jpg,Baggit Women Magenta Voltage Sapera Wallet,Women,Accessories,Wallets,Wallets,Magenta,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+38493,38493.jpg,Gini and Jony Boys Core Blue T-shirt,Boys,Apparel,Topwear,Tshirts,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+38494,38494.jpg,Gini and Jony Boys United Green T-shirt,Boys,Apparel,Topwear,Tshirts,Green,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+38601,38601.jpg,Nike Men Printed Red T-shirt,Men,Apparel,Topwear,Tshirts,Red,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+38607,38607.jpg,Nike Men Yellow Just Do It T-shirt,Men,Apparel,Topwear,Tshirts,Yellow,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+38630,38630.jpg,Nike Women Purple Polo T-shirt,Women,Apparel,Topwear,Tshirts,Purple,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+38652,38652.jpg,Nike Women Double Team Lite Black Shoes,Women,Footwear,Shoes,Casual Shoes,Black,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+38655,38655.jpg,Nike Men Air Impetus II White Sports Shoes,Men,Footwear,Shoes,Sports Shoes,White,Summer,Sports,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+38663,38663.jpg,Nike Men Downshifter Black Sports Shoes,Men,Footwear,Shoes,Sports Shoes,Black,Summer,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+38836,38836.jpg,Latin Quarters Women Blue Dress,Women,Apparel,Dress,Dresses,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+38838,38838.jpg,Latin Quarters Women Pink & Black Printed Dress,Women,Apparel,Dress,Dresses,Pink,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+39113,39113.jpg,Angry Birds Men Red Printed T-shirt,Men,Apparel,Topwear,Tshirts,Red,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+39122,39122.jpg,Aneri Women Blue Leggings,Women,Apparel,Bottomwear,Leggings,Blue,Fall,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+39125,39125.jpg,Aneri Women Purple Leggings,Women,Apparel,Bottomwear,Leggings,Purple,Fall,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+39149,39149.jpg,Aneri Women Red Kurtas,Women,Apparel,Topwear,Kurtas,Red,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+39171,39171.jpg,Aneri Women Pink & White Kurta,Women,Apparel,Topwear,Kurtas,Pink,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+39176,39176.jpg,Aneri Women Purple Kurta,Women,Apparel,Topwear,Kurtas,Purple,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+39177,39177.jpg,Aneri Women Purple Printed Kurta,Women,Apparel,Topwear,Kurtas,Purple,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+39178,39178.jpg,Aneri Women Blue & Brown Printed Kurta,Women,Apparel,Topwear,Kurtas,Blue,Summer,Ethnic,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+39182,39182.jpg,Aneri Women Magenta & Black Kurta,Women,Apparel,Topwear,Kurtas,Magenta,Summer,Ethnic,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+39319,39319.jpg,Gini and Jony Boys Beige Shorts,Boys,Apparel,Bottomwear,Shorts,Beige,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+39326,39326.jpg,Gini and Jony Girls Black Leggings,Girls,Apparel,Bottomwear,Leggings,Black,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+39328,39328.jpg,Gini and Jony Girls Green Shorts,Girls,Apparel,Bottomwear,Shorts,Green,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+39345,39345.jpg,Mr. Men Blue T-shirt,Men,Apparel,Topwear,Tshirts,Blue,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+39375,39375.jpg,Helix Women Silver Dial Watch,Women,Accessories,Watches,Watches,Silver,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+39386,39386.jpg,Peter England Men Party Blue Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+39388,39388.jpg,Peter England Men Black Jeans,Men,Apparel,Bottomwear,Jeans,Black,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+39512,39512.jpg,Peter England Unisex Black Backpack,Unisex,Accessories,Bags,Backpacks,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+39577,39577.jpg,Catwalk Women Pink Flats,Women,Footwear,Shoes,Heels,Pink,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+39579,39579.jpg,Catwalk Women Multi Colour Flats,Women,Footwear,Shoes,Heels,Multi,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+39716,39716.jpg,Arrow Woman Women Blue Dress,Women,Apparel,Dress,Dresses,Blue,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+39718,39718.jpg,Arrow Woman Beige Top,Women,Apparel,Topwear,Tops,Beige,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+39721,39721.jpg,Arrow Woman Grey Printed Top,Women,Apparel,Topwear,Tops,Grey,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+39729,39729.jpg,Arrow Woman Olive Top,Women,Apparel,Topwear,Tops,Olive,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+39974,39974.jpg,Gas Men Brown Lear Shoes,Men,Footwear,Shoes,Casual Shoes,Brown,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+39986,39986.jpg,Gas Men Mila Navy Blue Shoes,Men,Footwear,Shoes,Casual Shoes,Navy Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+40126,40126.jpg,Gini and Jony Boys Boxer White Shorts,Boys,Apparel,Bottomwear,Shorts,White,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+40128,40128.jpg,Gini and Jony Girls Roseatte Orange Top,Girls,Apparel,Topwear,Tops,Orange,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+40143,40143.jpg,Gini and Jony Girls Pretty Blossom Blue Top,Girls,Apparel,Topwear,Tops,Blue,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+40144,40144.jpg,Gini and Jony Girls Pretty Blossom Pink Top,Girls,Apparel,Topwear,Tops,Pink,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+40172,40172.jpg,Fastrack Men UV protected Sporty Wrap Sunglasses,Men,Accessories,Eyewear,Sunglasses,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+40175,40175.jpg,Fastrack Men Revo Coated Sporty Wrap Sunglasses,Men,Accessories,Eyewear,Sunglasses,Grey,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+40181,40181.jpg,Fastrack Men Revo Coated Sporty Wrap Sunglasses,Men,Accessories,Eyewear,Sunglasses,Grey,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+40186,40186.jpg,Mumbai Slang Women Pink & Black Kurti,Women,Apparel,Topwear,Kurtis,Black,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+40371,40371.jpg,Tokyo Talkies Women Navy Slim Fit Jeans,Women,Apparel,Bottomwear,Jeans,Navy Blue,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+40376,40376.jpg,Tokyo Talkies Women Yellow Top,Women,Apparel,Topwear,Tops,Yellow,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+40382,40382.jpg,Tokyo Talkies Women Pink Top,Women,Apparel,Topwear,Tops,Pink,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+40385,40385.jpg,Tokyo Talkies Women Yellow Top,Women,Apparel,Topwear,Tops,Yellow,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+40511,40511.jpg,Titan Men White Dial Watch,Men,Accessories,Watches,Watches,White,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+40573,40573.jpg,W Women Cream Kurta,Women,Apparel,Topwear,Kurtas,Cream,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+40574,40574.jpg,W Women White Kurta,Women,Apparel,Topwear,Kurtas,White,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+40580,40580.jpg,W Women White Top,Women,Apparel,Topwear,Tops,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+40587,40587.jpg,Aurelia Women Brown Kurta,Women,Apparel,Topwear,Kurtas,Brown,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+40589,40589.jpg,Aurelia Women Printed White Kurta,Women,Apparel,Topwear,Kurtas,White,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+40922,40922.jpg,Gini and Jony Boys Rodeo Blue Jacket,Boys,Apparel,Topwear,Jackets,Blue,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+40925,40925.jpg,Gini and Jony Boys Comics Blue Jeans,Boys,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+40947,40947.jpg,Gini and Jony Boys Core Red T-shirt,Boys,Apparel,Topwear,Tshirts,Red,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+40982,40982.jpg,Gini and Jony Boys Core White T-shirt,Boys,Apparel,Topwear,Tshirts,White,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+40983,40983.jpg,Gini and Jony Boys United White T-shirt,Boys,Apparel,Topwear,Tshirts,White,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+41000,41000.jpg,Gini and Jony Girls Woven Blue Shorts,Girls,Apparel,Bottomwear,Shorts,Blue,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+41007,41007.jpg,Gini and Jony Girls Woven Navy Blue Shorts,Girls,Apparel,Bottomwear,Shorts,Navy Blue,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+41098,41098.jpg,Allen Solly Woman Cream Top,Women,Apparel,Topwear,Tops,Cream,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+41260,41260.jpg,Arrow Men Brown Wallet,Men,Accessories,Wallets,Wallets,Brown,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+41268,41268.jpg,Arrow Men Black Wallet,Men,Accessories,Wallets,Wallets,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+41401,41401.jpg,Wrangler Women White Smocked Top,Women,Apparel,Topwear,Tops,White,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+41406,41406.jpg,Wrangler Women Pink T-shirt,Women,Apparel,Topwear,Tshirts,Pink,Summer,Casual,1800,2400,540,720,dev,PestoRosso/lamoda-fashion-product-images
+41436,41436.jpg,Lee Cooper Men Black & White Sports Shoes,Men,Footwear,Shoes,Sports Shoes,White,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+41437,41437.jpg,Lee Cooper Men White Sports Shoes,Men,Footwear,Shoes,Sports Shoes,White,Fall,Sports,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+41455,41455.jpg,Lee Cooper Men Grey Sandals,Men,Footwear,Sandal,Sandals,Grey,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+41605,41605.jpg,Basics Men Grey Shirt,Men,Apparel,Topwear,Shirts,Grey,Fall,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+42011,42011.jpg,Estd. 1977 Men Grey Sandals,Men,Footwear,Sandal,Sandals,Grey,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+42016,42016.jpg,ADIDAS Men Silver Phaedra Shoes,Men,Footwear,Shoes,Sports Shoes,Silver,Summer,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+42020,42020.jpg,ADIDAS Men Brown Mudslide Shoes,Men,Footwear,Shoes,Casual Shoes,Brown,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+42027,42027.jpg,ADIDAS Women Sukoi Black Sports Shoes,Women,Footwear,Shoes,Sports Shoes,Black,Fall,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+42087,42087.jpg,ADIDAS Men White Aztek Shoes,Men,Footwear,Shoes,Sports Shoes,White,Summer,Sports,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+42215,42215.jpg,Sepia Women Teal Top,Women,Apparel,Topwear,Tops,Green,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+42223,42223.jpg,Sepia Women Blue Striped Top,Women,Apparel,Topwear,Tops,Blue,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+42270,42270.jpg,Vans Unisex Black & Grey Classic Shoes,Unisex,Footwear,Shoes,Casual Shoes,Black,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+42426,42426.jpg,Aurelia Women Sea Green Kurta,Women,Apparel,Topwear,Kurtas,Sea Green,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+42428,42428.jpg,Aurelia Women Brown & Orange Kurta,Women,Apparel,Topwear,Kurtas,Brown,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+42640,42640.jpg,W Women Red Dress,Women,Apparel,Topwear,Kurtas,Red,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+42647,42647.jpg,Alma Women Purple Printed Kurta,Women,Apparel,Topwear,Kurtas,Purple,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+42649,42649.jpg,Alma Women Black Kurta,Women,Apparel,Topwear,Kurtas,Black,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+42671,42671.jpg,Alma Women Green Kurta,Women,Apparel,Topwear,Kurtas,Green,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+42676,42676.jpg,Alma Women Black Kurta,Women,Apparel,Topwear,Kurtas,Black,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+42685,42685.jpg,Alma Women White Printed Kurta,Women,Apparel,Topwear,Kurtas,White,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+42846,42846.jpg,French Connection Women Multi Stripe Hand Bag,Women,Accessories,Bags,Handbags,Multi,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+43197,43197.jpg,Fastrack Women Grey Dial Watch,Women,Accessories,Watches,Watches,Grey,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+43302,43302.jpg,United Colors of Benetton Women Purple Dress,Women,Apparel,Dress,Dresses,Purple,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+43305,43305.jpg,United Colors of Benetton Women Pink Shirt,Women,Apparel,Topwear,Shirts,Pink,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+43394,43394.jpg,Lino Perros Men Brown Wallet,Men,Accessories,Wallets,Wallets,Brown,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+43508,43508.jpg,French Connection Women Navy Blue Striped Dress,Women,Apparel,Dress,Dresses,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+43509,43509.jpg,French Connection Women Grey Melange Dress,Women,Apparel,Dress,Dresses,Grey Melange,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+43536,43536.jpg,French Connection Women Peach Top,Women,Apparel,Topwear,Tops,Peach,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+43537,43537.jpg,French Connection Women Green Top,Women,Apparel,Topwear,Tops,Green,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+43538,43538.jpg,French Connection Women Blue Top,Women,Apparel,Topwear,Tops,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+43565,43565.jpg,Puma Unisex Black Echo Backpack,Unisex,Accessories,Bags,Backpacks,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+43933,43933.jpg,Catwalk Women Black Heels,Women,Footwear,Shoes,Heels,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+43960,43960.jpg,Indigo Nation Men Grey Striped Shirt,Men,Apparel,Topwear,Shirts,Grey,Summer,Formal,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+44315,44315.jpg,Indian Terrain Men Blue Trousers,Men,Apparel,Bottomwear,Trousers,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+44521,44521.jpg,Coolers Men Black Sandals,Men,Footwear,Sandal,Sandals,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+44528,44528.jpg,Coolers Men Black Sandals,Men,Footwear,Sandal,Sandals,Black,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+44581,44581.jpg,Lee Rinse Navy Blue Slim Fit Jeans,Men,Apparel,Bottomwear,Jeans,Navy Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+44586,44586.jpg,Lee Men Tino Blue Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+44588,44588.jpg,Scullers Men White & Navy Blue Check Shirt,Men,Apparel,Topwear,Shirts,White,Summer,Casual,1800,2400,540,720,test,PestoRosso/lamoda-fashion-product-images
+44747,44747.jpg,Globalite Men Black Sparta Shoes,Men,Footwear,Shoes,Casual Shoes,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+44749,44749.jpg,Globalite Men Grey Tracker Shoes,Men,Footwear,Shoes,Casual Shoes,Grey,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+44771,44771.jpg,Globalite Men Navy Blue Skid Shoes,Men,Footwear,Shoes,Casual Shoes,Grey,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+44778,44778.jpg,Lotto Men Grey Skateboard Shoes,Men,Footwear,Shoes,Casual Shoes,Grey,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+44782,44782.jpg,Lotto Men White Los Angeles II Sports Shoes,Men,Footwear,Shoes,Sports Shoes,White,Summer,Sports,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+44912,44912.jpg,Puma Men Black Track Pants,Men,Apparel,Bottomwear,Track Pants,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+44915,44915.jpg,Puma Men Blue T-shirt,Men,Apparel,Topwear,Tshirts,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+44923,44923.jpg,Jack & Jones Men Blue Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+44924,44924.jpg,Jack & Jones Men Blue Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+44979,44979.jpg,Maxima Attivo Men Steel-Toned Dial Watch 15933LMGB,Men,Accessories,Watches,Watches,Silver,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+45202,45202.jpg,Casio Enticer Men Black Marine Sports Watch MTD-1069D-1AVDF(A657),Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+45269,45269.jpg,CASIO Youth Series Digital Men Black Small Dial Digital Watch W-210-1CVDF I065,Men,Accessories,Watches,Watches,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+45834,45834.jpg,Vishudh Women Red Kurta,Women,Apparel,Topwear,Kurtas,Red,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+45856,45856.jpg,Vishudh Women Brown Kurta,Women,Apparel,Topwear,Kurtas,Brown,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+45861,45861.jpg,Vishudh Women Maroon Kurta,Women,Apparel,Topwear,Kurtas,Maroon,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+45893,45893.jpg,Maxima Ssteele Men Black Dial Watch,Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+46010,46010.jpg,Fabindia Maroon Printed Saree,Women,Apparel,Saree,Sarees,Maroon,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+46019,46019.jpg,Fabindia Women White Printed Kurta,Women,Apparel,Topwear,Kurtas,White,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+46021,46021.jpg,Fabindia Women Orange Kurti,Women,Apparel,Topwear,Kurtis,Orange,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+46075,46075.jpg,Lino Perros Men Black Leather Belt,Men,Accessories,Belts,Belts,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+46248,46248.jpg,Fusion Beats Women Teal Top,Women,Apparel,Topwear,Tops,Teal,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+46271,46271.jpg,109F Blue A-Line Dress,Women,Apparel,Dress,Dresses,Blue,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+46277,46277.jpg,109F Red & White A-Line Dress,Women,Apparel,Dress,Dresses,Red,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+46285,46285.jpg,109F Women Multi Coloured Dress,Women,Apparel,Dress,Dresses,Multi,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+46411,46411.jpg,ADIDAS Men Black Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+46427,46427.jpg,Timex Men Black Dial Watch,Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+46442,46442.jpg,Timex Men Silver Dial Watch,Men,Accessories,Watches,Watches,Silver,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+46487,46487.jpg,Timex Men Sliver Dial Chronograph Watch,Men,Accessories,Watches,Watches,Silver,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+46489,46489.jpg,Timex Men Blue Dial Watch,Men,Accessories,Watches,Watches,Blue,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+46612,46612.jpg,Catwalk Women Brown Wedges,Women,Footwear,Shoes,Heels,Brown,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+46813,46813.jpg,Gini and Jony Girls Pink Skirt,Girls,Apparel,Bottomwear,Skirts,Pink,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+46814,46814.jpg,Gini and Jony Girls Pink Skirt,Girls,Apparel,Bottomwear,Skirts,Pink,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+46846,46846.jpg,Barbie Purple Girls Slippers,Girls,Footwear,Sandal,Sandals,Purple,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+47109,47109.jpg,Marvel Boys White Shoes,Boys,Footwear,Shoes,Casual Shoes,White,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+47138,47138.jpg,Be For Bag Women Combo pack Tote Bags,Women,Accessories,Bags,Handbags,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+47191,47191.jpg,Franco Leone Men Black Formal Shoes,Men,Footwear,Shoes,Formal Shoes,Black,Summer,Formal,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+47350,47350.jpg,Baggit Women Green Bag,Women,Accessories,Bags,Handbags,Green,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+47366,47366.jpg,Baggit Women Blue Bag,Women,Accessories,Bags,Handbags,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+47395,47395.jpg,Baggit Women Green Handbag,Women,Accessories,Bags,Handbags,Green,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+47539,47539.jpg,Portia Women White Flats,Women,Footwear,Shoes,Flats,White,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+47552,47552.jpg,Portia Women Brown Heels,Women,Footwear,Shoes,Heels,Brown,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+47590,47590.jpg,Portia Women Green Sandals,Women,Footwear,Shoes,Heels,Green,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+47995,47995.jpg,Helix Men Black Watch,Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+48184,48184.jpg,Fossil Women Brown Handbag,Women,Accessories,Bags,Handbags,Brown,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+48327,48327.jpg,Pitaraa Women Green Sling Bag,Women,Accessories,Bags,Handbags,Green,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+48373,48373.jpg,French Connection Men White & Purple Check Shirt,Men,Apparel,Topwear,Shirts,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+48387,48387.jpg,French Connection Men Blue Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+48513,48513.jpg,French Connection Women Black Top,Women,Apparel,Topwear,Tops,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+48525,48525.jpg,French Connection Women White & Blue  Striped Dress,Women,Apparel,Dress,Dresses,White,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+49067,49067.jpg,Lino Perros Women Olive Handbag,Women,Accessories,Bags,Handbags,Olive,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+49069,49069.jpg,Lino Perros Women Pink Handbag,Women,Accessories,Bags,Handbags,Pink,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+49435,49435.jpg,Vans Men Blue Shoes,Men,Footwear,Shoes,Casual Shoes,Blue,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+49492,49492.jpg,Vans Men Maroon & Grey Era Shoes,Men,Footwear,Shoes,Casual Shoes,Maroon,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+49607,49607.jpg,Catwalk Women Brown Heeled Shoes,Women,Footwear,Shoes,Heels,Brown,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+49631,49631.jpg,Mineral Cream Dress,Women,Apparel,Dress,Dresses,Cream,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+49636,49636.jpg,Mineral Blue & White Skirt,Women,Apparel,Bottomwear,Skirts,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+49653,49653.jpg,Mineral Women Green Top,Women,Apparel,Topwear,Tops,Green,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+49654,49654.jpg,Mineral Women Grey Skirt,Women,Apparel,Bottomwear,Skirts,Grey,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+49664,49664.jpg,United Colors of Benetton Men Sunglass,Men,Accessories,Eyewear,Sunglasses,Brown,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+50172,50172.jpg,Rocia Women Multi- Coloured Shoes,Women,Footwear,Shoes,Flats,Green,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+50175,50175.jpg,Rocia Women Black & Brown Flats,Women,Footwear,Shoes,Flats,Black,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+50322,50322.jpg,Aurelia Women Black Kurta,Women,Apparel,Topwear,Kurtas,Black,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+50325,50325.jpg,Aurelia Women Navy Blue Kurta,Women,Apparel,Topwear,Kurtas,Navy Blue,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+50340,50340.jpg,Aurelia Women Brown Printed Kurti,Women,Apparel,Topwear,Kurtis,Brown,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+50349,50349.jpg,Aurelia Women Red Kurta,Women,Apparel,Topwear,Kurtas,Red,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+50723,50723.jpg,Doodle Girls Blue Printed Dress,Girls,Apparel,Dress,Dresses,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+50724,50724.jpg,Doodle Girls Blue Washed Dress,Girls,Apparel,Dress,Dresses,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+50777,50777.jpg,Clarks Men Dino Limit Brown Formal Shoes,Men,Footwear,Shoes,Formal Shoes,Brown,Summer,Formal,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+50784,50784.jpg,Clarks Women Cream Coloured Onslow Beat Leather Wedges,Women,Footwear,Shoes,Heels,Cream,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+50947,50947.jpg,Lee Womens Blue Jeggings,Women,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+50949,50949.jpg,Lee Women Navy Blue Roxy Fit Jeans,Women,Apparel,Bottomwear,Jeans,Navy Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+51232,51232.jpg,Satya Paul Women Green Printed Kaftan,Women,Apparel,Topwear,Kurtas,Green,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+51401,51401.jpg,Myntra Men Blue and Yellow Check Shirt,Men,Apparel,Topwear,Shirts,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+51406,51406.jpg,Myntra Men Yellow Striped Shirt,Men,Apparel,Topwear,Shirts,Yellow,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+51408,51408.jpg,Myntra Men Blue and White Check Shirt,Men,Apparel,Topwear,Shirts,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+51430,51430.jpg,Myntra Men Navy Blue & Orange Check Shirt,Men,Apparel,Topwear,Shirts,White,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+51437,51437.jpg,Myntra Women Multi Coloured Printed Top,Women,Apparel,Topwear,Tops,Peach,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+51439,51439.jpg,Myntra Women Grey Top,Women,Apparel,Topwear,Tops,Grey,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+51452,51452.jpg,Tonga Women White & Pink Top,Women,Apparel,Topwear,Tops,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+51602,51602.jpg,Wrangler Women Blue Molly Jeans,Women,Apparel,Bottomwear,Jeans,Blue,Fall,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+51605,51605.jpg,Kraus Jeans Women Black Trousers,Women,Apparel,Bottomwear,Trousers,Black,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+51633,51633.jpg,Fossil Women White Dial Chronograph Watch ES2790,Women,Accessories,Watches,Watches,White,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+51658,51658.jpg,Fossil Women Copper Chronograph Watch CH2589,Women,Accessories,Watches,Watches,Copper,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+51669,51669.jpg,Louis Philippe Men Grey Sunglasses,Men,Accessories,Eyewear,Sunglasses,Silver,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+52089,52089.jpg,Myntra Women Black T-shirt,Women,Apparel,Topwear,Tshirts,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+52622,52622.jpg,Mod-acc Women Purple Handbag,Women,Accessories,Bags,Handbags,Purple,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+52671,52671.jpg,Morellato Men Navy Blue Watch,Men,Accessories,Watches,Watches,Navy Blue,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+52877,52877.jpg,FNF Multi Coloured Sari,Women,Apparel,Saree,Sarees,White,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+52879,52879.jpg,FNF Magenta Printed Sari,Women,Apparel,Saree,Sarees,Magenta,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+52883,52883.jpg,FNF Printed Blue Sari,Women,Apparel,Saree,Sarees,Blue,Fall,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+52884,52884.jpg,FNF Orange Printed Sari,Women,Apparel,Saree,Sarees,Orange,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+53139,53139.jpg,Catwalk Women Blue & White Sandals,Women,Footwear,Shoes,Heels,Blue,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+53152,53152.jpg,Mark Taylor Men Brown Shirt,Men,Apparel,Topwear,Shirts,Brown,Summer,Formal,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+53360,53360.jpg,Puma Woman Pink Big Cat Wallet,Women,Accessories,Wallets,Wallets,Pink,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+53367,53367.jpg,Puma Unisex Pink Backpack,Unisex,Accessories,Bags,Backpacks,Pink,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+53393,53393.jpg,Alma Women Printed Beige Kurta,Women,Apparel,Topwear,Kurtas,Beige,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+53394,53394.jpg,Alma Women Blue and Sea Green Printed Kurta,Women,Apparel,Topwear,Kurtas,Blue,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+53750,53750.jpg,ADIDAS Women Dark Grey Track Pant,Women,Apparel,Bottomwear,Track Pants,Grey,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+53751,53751.jpg,ADIDAS Women Mauve Track Pant,Women,Apparel,Bottomwear,Track Pants,Mauve,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+53766,53766.jpg,Puma Men White and Navy Blue T-shirt,Men,Apparel,Topwear,Tshirts,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+53902,53902.jpg,Kiara Women Brown Handbag,Women,Accessories,Bags,Handbags,Brown,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+53905,53905.jpg,Kiara Women Beige Handbag,Women,Accessories,Bags,Handbags,Beige,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+54129,54129.jpg,Rocia Women Beige Flats,Women,Footwear,Shoes,Heels,Beige,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+54383,54383.jpg,Baggit Women Green Wallet,Women,Accessories,Wallets,Wallets,Green,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+54519,54519.jpg,F Sports Men Navy Blue Vito Shoes,Men,Footwear,Shoes,Casual Shoes,Navy Blue,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+54572,54572.jpg,Sushilas Women Multi Coloured Kurta,Women,Apparel,Topwear,Kurtas,Pink,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+54580,54580.jpg,Sushilas Women Printed Red Kurta,Women,Apparel,Topwear,Kurtas,Red,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+54581,54581.jpg,Sushilas Women Printed Green Kurta,Women,Apparel,Topwear,Kurtas,Green,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+54586,54586.jpg,Sushilas Women Printed Green Kurta,Women,Apparel,Topwear,Kurtas,Green,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+54725,54725.jpg,Shree Women Coral Coloured Printed Kurta,Women,Apparel,Topwear,Kurtas,Pink,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+54913,54913.jpg,Do u speak green Men Printed Beige Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Beige,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+54915,54915.jpg,Do u speak Cream Men T-shirt,Men,Apparel,Topwear,Tshirts,Cream,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+54924,54924.jpg,Do U Speak Green Men Blue Shorts,Men,Apparel,Bottomwear,Shorts,Blue,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+54948,54948.jpg,Do u speak green Men Grey Sweatshirt,Men,Apparel,Topwear,Sweatshirts,Grey Melange,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+56646,56646.jpg,Mumbai Slang Women White Kurti,Women,Apparel,Topwear,Kurtis,White,Fall,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+56677,56677.jpg,Maxima Men White Dial Watch,Men,Accessories,Watches,Watches,White,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+56678,56678.jpg,Maxima Men Black Dial Watch,Men,Accessories,Watches,Watches,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+56679,56679.jpg,Portia Women Brown Sandals,Women,Footwear,Shoes,Heels,Brown,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+56684,56684.jpg,Fabindia Beige & Maroon Mull Printed Saree,Women,Apparel,Saree,Sarees,Beige,Fall,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+56812,56812.jpg,Aneri Women Multi Coloured Kurti,Women,Apparel,Topwear,Kurtis,Multi,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+56813,56813.jpg,Aneri Women Multi Coloured Kurti,Women,Apparel,Topwear,Kurtis,Multi,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+56814,56814.jpg,Aneri Women Multi Coloured Kurti,Women,Apparel,Topwear,Kurtis,Multi,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+56822,56822.jpg,John Players Men Beige Shorts,Men,Apparel,Bottomwear,Trousers,Beige,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+56847,56847.jpg,John Players Men Blue Jeans,Men,Apparel,Bottomwear,Jeans,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+56849,56849.jpg,John Players Men Navy Regular Fit Jeans,Men,Apparel,Bottomwear,Jeans,Navy Blue,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+56878,56878.jpg,HM Women Silver Heels,Women,Footwear,Shoes,Heels,Silver,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+56885,56885.jpg,HM Women Red Heels,Women,Footwear,Shoes,Heels,Red,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57100,57100.jpg,Elle Women Dark Pink Top,Women,Apparel,Topwear,Tops,Pink,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57108,57108.jpg,Elle Women White Top,Women,Apparel,Topwear,Tops,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57136,57136.jpg,Elle Women Black Trousers,Women,Apparel,Bottomwear,Trousers,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57137,57137.jpg,Elle Women Khaki Trousers,Women,Apparel,Bottomwear,Trousers,Khaki,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57138,57138.jpg,Elle Women Brown Trousers,Women,Apparel,Bottomwear,Trousers,Brown,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+57153,57153.jpg,Elle Women Peach T-shirt,Women,Apparel,Topwear,Tshirts,Peach,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57154,57154.jpg,Elle Women Grey Melange T-shirt,Women,Apparel,Topwear,Tshirts,Grey Melange,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57165,57165.jpg,Elle Women Magenta Clash Top,Women,Apparel,Topwear,Tops,Magenta,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+57305,57305.jpg,Rocia Women Black Heels,Women,Footwear,Shoes,Heels,Black,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57530,57530.jpg,Provogue Men Black Casual Shoes,Men,Footwear,Shoes,Casual Shoes,Black,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57539,57539.jpg,Flying Machine Men Olive Belt,Men,Accessories,Belts,Belts,Olive,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57932,57932.jpg,French Connection Men White T-shirt,Men,Apparel,Topwear,Tshirts,White,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57935,57935.jpg,Clarks Men Black Leather Closed Sandals,Men,Footwear,Sandal,Sandals,Black,Spring,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57950,57950.jpg,Clarks Men Brown Formal Shoes,Men,Footwear,Shoes,Formal Shoes,Brown,Spring,Formal,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57957,57957.jpg,Prafful Multi Coloured Sari,Women,Apparel,Saree,Sarees,Multi,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57959,57959.jpg,Prafful Turquoise Blue Printed Sari,Women,Apparel,Saree,Sarees,Turquoise Blue,Fall,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+57961,57961.jpg,Prafful Women Black & Grren Sari,Women,Apparel,Saree,Sarees,Black,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57966,57966.jpg,Prafful Multi Coloured Sari,Women,Apparel,Saree,Sarees,Multi,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+57968,57968.jpg,Prafful Rust Sari,Women,Apparel,Saree,Sarees,Rust,Fall,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+57995,57995.jpg,Latin Quarters Women & White Black Dress,Women,Apparel,Dress,Dresses,Black,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+58177,58177.jpg,Rocky S Women Brown Handbag,Women,Accessories,Bags,Handbags,Brown,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+58179,58179.jpg,Rocky S Women Blue Handbag,Women,Accessories,Bags,Handbags,Blue,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+58183,58183.jpg,Rocky S Women White Handbag,Women,Accessories,Bags,Handbags,White,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+58540,58540.jpg,Miami Blues Men Sunglasses,Men,Accessories,Eyewear,Sunglasses,Grey,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+58547,58547.jpg,Miami Blues Women Sunglasses,Women,Accessories,Eyewear,Sunglasses,Black,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+58571,58571.jpg,Puma Men Black Shorts,Men,Apparel,Bottomwear,Shorts,Black,Summer,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+58719,58719.jpg,ALayna Women Off White  Kurta,Women,Apparel,Topwear,Kurtas,Off White,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+58726,58726.jpg,Puma Men Grey T-shirt,Men,Apparel,Topwear,Tshirts,Grey,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+58729,58729.jpg,Puma Women Blue T-shirt,Women,Apparel,Topwear,Tshirts,Blue,Summer,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+59056,59056.jpg,Carlton London Women Blue & Cream Shoes,Women,Footwear,Shoes,Casual Shoes,Blue,Winter,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+59058,59058.jpg,Global Desi Women Black Kurti,Women,Apparel,Topwear,Kurtis,Black,Summer,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+59060,59060.jpg,Global Desi Women Multi Coloured Kurta,Women,Apparel,Topwear,Kurtas,Red,Summer,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59254,59254.jpg,Titan Men White Dial Watch,Men,Accessories,Watches,Watches,White,Winter,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59297,59297.jpg,U.S. Polo Assn. Men White & Navy Blue Shirt,Men,Apparel,Topwear,Shirts,White,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59299,59299.jpg,U.S. Polo Assn. Men Striped Blue Shirt,Men,Apparel,Topwear,Shirts,Blue,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59403,59403.jpg,Tokyo Talkies Women White T-shirt,Women,Apparel,Topwear,Tshirts,White,Fall,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+59404,59404.jpg,Tokyo Talkies Women Blue Top,Women,Apparel,Topwear,Tops,Blue,Fall,Casual,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+59435,59435.jpg,Arrow Men Black Formal Shoes,Men,Footwear,Shoes,Formal Shoes,Black,Summer,Formal,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59600,59600.jpg,FNF Rust Wedding Collection Sari,Women,Apparel,Saree,Sarees,Rust,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59607,59607.jpg,FNF Pink & Grey Wedding Collection Sari,Women,Apparel,Saree,Sarees,Grey,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59609,59609.jpg,FNF Khaki Collection for Wedding Sari,Women,Apparel,Saree,Sarees,Khaki,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59630,59630.jpg,FNF Orange Wedding Collection Sari,Women,Apparel,Saree,Sarees,Orange,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59631,59631.jpg,FNF Red & Gold Collection for Wedding Sari,Women,Apparel,Saree,Sarees,Red,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59636,59636.jpg,FNF Sea Green Collection For Wedding Sari,Women,Apparel,Saree,Sarees,Sea Green,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59638,59638.jpg,FNF Green Wedding Collection Sari,Women,Apparel,Saree,Sarees,Green,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59653,59653.jpg,FNF Green & Pink Evening Wear Sari,Women,Apparel,Saree,Sarees,Green,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59654,59654.jpg,FNF Purple Evening Wear Sari,Women,Apparel,Saree,Sarees,Purple,Fall,Ethnic,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59662,59662.jpg,FNF Multi Colour Evening Wear Sari,Women,Apparel,Saree,Sarees,Multi,Fall,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+59665,59665.jpg,FNF Pink & Yellow Printed Evening Wear Sari,Women,Apparel,Saree,Sarees,Yellow,Fall,Ethnic,1080,1440,540,720,dev,PestoRosso/lamoda-fashion-product-images
+59891,59891.jpg,Femella Women Multi Coloured Shirt,Women,Apparel,Topwear,Shirts,Multi,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images
+59897,59897.jpg,Femella Women Yellow Dress,Women,Apparel,Dress,Dresses,Yellow,Fall,Casual,1080,1440,540,720,test,PestoRosso/lamoda-fashion-product-images

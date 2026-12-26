@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Raw dataset shards (large; scripts/prepare_dataset.py re-downloads them)
+data/raw/
+data/build.log
+data/contact_sheet.jpg
+data/sample_check.jpg
+data/color_check.jpg
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

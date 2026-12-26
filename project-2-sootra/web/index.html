@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sootra · Textile knowledge assistant</title>
+  <meta name="description" content="Sootra is a small, inspectable RAG assistant over a nine-document textile handbook: hybrid retrieval, a hosted Groq LLM, inline citations and a fail-closed refusal guardrail.">
+  <meta name="theme-color" content="#143d35">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#chat" aria-label="Sootra home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38"><rect width="40" height="40" rx="11" fill="#143d35"/><path d="M10.5 14.5c4.2-3.2 14.8-3.2 19 0M10.5 20c4.2-3.2 14.8-3.2 19 0M10.5 25.5c4.2-3.2 14.8-3.2 19 0" stroke="#f4f0e6" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M20 8.5v23" stroke="#e7a33c" stroke-width="2.4" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Sootra</span>
+          <span class="brand-tag">Textile knowledge assistant</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <button type="button" class="nav-link is-active" data-view="chat" aria-current="page">Chat</button>
+        <button type="button" class="nav-link" data-view="evaluation">Evaluation</button>
+        <button type="button" class="nav-link" data-view="method">Method</button>
+      </nav>
+
+      <div class="header-status" id="header-status" title="Groq API generation, local MiniLM embeddings">
+        <span class="status-dot" id="status-dot"></span>
+        <span class="header-status-text" id="header-provider">Connecting…</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================ CHAT -->
+    <section class="view is-active" id="view-chat" data-view-panel="chat" aria-label="Chat">
+      <div class="chat-layout">
+        <div class="chat-column">
+          <div class="chat-toolbar">
+            <div class="mode-switch" role="group" aria-label="Answering pipeline">
+              <button type="button" class="mode-btn is-active" data-mode="improved" aria-pressed="true"><span class="mode-pip"></span>Improved pipeline</button>
+              <button type="button" class="mode-btn" data-mode="baseline" aria-pressed="false"><span class="mode-pip"></span>Baseline</button>
+            </div>
+            <p class="mode-note" id="mode-note">Section passages · FAISS + BM25 (RRF) · citation guardrail</p>
+            <button type="button" class="ghost-btn" id="new-chat-btn" title="Clear the conversation">
+              <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>
+              New conversation
+            </button>
+          </div>
+
+          <div class="conversation" id="conversation" aria-live="polite"></div>
+
+          <form class="composer" id="composer" autocomplete="off">
+            <div class="composer-row">
+              <label class="sr-only" for="question-input">Ask a question about the textile handbook</label>
+              <textarea id="question-input" rows="1" maxlength="500" placeholder="Ask the handbook — e.g. What insurance cover does CIF require?" spellcheck="false"></textarea>
+              <button type="submit" class="send-btn" id="send-btn">
+                <span>Ask</span>
+                <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+              </button>
+            </div>
+            <div class="composer-meta">
+              <span id="composer-hint">Enter to send · Shift+Enter for a new line · each question is answered independently</span>
+              <span id="char-count" hidden>0 / 500</span>
+            </div>
+          </form>
+        </div>
+
+        <aside class="chat-aside" aria-label="Knowledge base and session">
+          <section class="aside-card">
+            <div class="aside-head">
+              <h2 class="aside-title">Knowledge base</h2>
+              <span class="aside-badge" id="kb-doc-count">9 docs</span>
+            </div>
+            <p class="aside-sub" id="kb-summary">7 PDF · 2 TXT · loading passages…</p>
+            <ul class="doc-list" id="doc-list" aria-label="Documents in the corpus"></ul>
+          </section>
+
+          <section class="aside-card">
+            <h2 class="aside-title">What changes between modes</h2>
+            <div class="compare-mini">
+              <div class="compare-mini-row is-baseline">
+                <span class="mini-label">Baseline</span>
+                <p>Fixed 700-character chunks → dense top-4 → plain prompt. The raw model answer is returned with no citation check.</p>
+              </div>
+              <div class="compare-mini-row is-improved">
+                <span class="mini-label">Improved</span>
+                <p>Section passages → FAISS + BM25 fused with RRF (top-6) → example-driven prompt → labels validated, unsupported drafts refused.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="aside-card aside-card-dark">
+            <h2 class="aside-title">Grounded, or it says so</h2>
+            <p>Every answer is generated from the nine documents on this page. If the retrieved passages do not support an answer, Sootra replies:</p>
+            <p class="aside-quote">“The available documents do not contain enough information to answer this question.”</p>
+          </section>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================== EVALUATION -->
+    <section class="view" id="view-evaluation" data-view-panel="evaluation" aria-label="Evaluation">
+      <div class="page-wrap" id="evaluation-content">
+        <div class="loading-block">Loading evaluation report…</div>
+      </div>
+    </section>
+
+    <!-- ========================================================== METHOD -->
+    <section class="view" id="view-method" data-view-panel="method" aria-label="Method">
+      <div class="page-wrap method-page">
+        <header class="page-hero">
+          <p class="eyebrow">Method</p>
+          <h1 class="page-title">A small RAG system you can read <em>end to end.</em></h1>
+          <p class="page-lede">One small embedding model, one exact vector index, an in-house BM25 index, a hosted Groq chat model and a guardrail that would rather refuse than answer without a source. No local language model is loaded. Every metric on this page is read from <code>reports/evaluation.json</code>.</p>
+        </header>
+
+        <section class="method-section" aria-labelledby="arch-title">
+          <div class="section-head">
+            <span class="section-index">01</span>
+            <div>
+              <h2 id="arch-title">Architecture at a glance</h2>
+              <p>Two offline steps build the index once; four online steps answer each question. The baseline and the improved pipeline share the embedder and the Groq model — they differ in how text is chunked, retrieved, prompted and checked.</p>
+            </div>
+          </div>
+
+          <div class="flow-board" role="img" aria-label="Flowchart: nine documents are extracted, cleaned, chunked and embedded into FAISS and BM25 indexes; a question is embedded, retrieved, put into a prompt, answered by the Groq-hosted LLM, checked by the guardrail and returned with sources.">
+            <div class="flow-legend">
+              <span><i class="legend-dot is-offline"></i>Indexing · offline, run once</span>
+              <span><i class="legend-dot is-online"></i>Answering · per question</span>
+            </div>
+            <ol class="flow-steps">
+              <li class="flow-step is-offline">
+                <span class="step-num">1</span>
+                <span class="step-kicker">Corpus</span>
+                <strong>9 documents</strong>
+                <small>7 PDF · 2 TXT<br>35,100 source characters</small>
+              </li>
+              <li class="flow-step is-offline">
+                <span class="step-num">2</span>
+                <span class="step-kicker">Extract</span>
+                <strong>Parse &amp; clean</strong>
+                <small>pypdf text, heading regex, bullets and page boilerplate removed</small>
+              </li>
+              <li class="flow-step is-offline">
+                <span class="step-num">3</span>
+                <span class="step-kicker">Chunk</span>
+                <strong>Two chunkings</strong>
+                <small><b>Baseline:</b> 700-char windows, 100 overlap<br><b>Improved:</b> heading sections, ~80 words</small>
+              </li>
+              <li class="flow-step is-offline">
+                <span class="step-num">4</span>
+                <span class="step-kicker">Index</span>
+                <strong>FAISS + BM25</strong>
+                <small>MiniLM 384-d, L2 normalised → IndexFlatIP · BM25 over title + section + text</small>
+              </li>
+              <li class="flow-step is-online">
+                <span class="step-num">5</span>
+                <span class="step-kicker">Retrieve</span>
+                <strong>Dense + lexical</strong>
+                <small><b>Baseline:</b> dense top-4<br><b>Improved:</b> dense top-12 + BM25 top-12 → RRF (k=60) → top-6</small>
+              </li>
+              <li class="flow-step is-online">
+                <span class="step-num">6</span>
+                <span class="step-kicker">Prompt</span>
+                <strong>Grounded prompt</strong>
+                <small>Passages with title / section; example-driven labels [S1]…[S6] and a canonical refusal sentence</small>
+              </li>
+              <li class="flow-step is-online">
+                <span class="step-num">7</span>
+                <span class="step-kicker">Generate</span>
+                <strong>Groq · gpt-oss-120b</strong>
+                <small>Hosted API, temperature 0, low reasoning effort, 140-token answer budget · configurable via <code>SOOTRA_GROQ_MODEL</code></small>
+              </li>
+              <li class="flow-step is-online">
+                <span class="step-num">8</span>
+                <span class="step-kicker">Verify</span>
+                <strong>Guardrail → answer</strong>
+                <small>Refusal check · labels validated · attribution fallback · fail-closed refusal. UI shows answer, sources and retrieved passages.</small>
+              </li>
+            </ol>
+            <div class="flow-split">
+              <div class="flow-branch is-baseline">
+                <span class="branch-tag">Baseline lane</span>
+                <p>Fixed chunks → FAISS dense top-4 → short prompt → <strong>raw model output</strong>. No citation validation and no refusal guardrail: the model may answer correctly yet cite with non-standard brackets or not at all, or refuse in its own words.</p>
+              </div>
+              <div class="flow-branch is-improved">
+                <span class="branch-tag">Improved lane</span>
+                <p>Section chunks → hybrid RRF top-6 → example-driven prompt → <strong>fail-closed guardrail</strong>: model refusal or unsupported draft becomes the canonical insufficiency message; every returned answer carries validated sources.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="method-section" aria-labelledby="components-title">
+          <div class="section-head">
+            <span class="section-index">02</span>
+            <div>
+              <h2 id="components-title">Technology choices</h2>
+              <p>Embeddings and retrieval run on a CPU-only laptop; answer generation calls Groq’s hosted API with a free API key, so no local language model is downloaded or loaded. Existing libraries and pre-trained models are used wherever they fit; the pieces that needed to be explainable were written in-house.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th scope="col">Layer</th><th scope="col">Choice</th><th scope="col">Why</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Document ingestion</strong></td><td>pypdf text extraction + a small heading/boilerplate parser; Markdown headings for TXT</td><td>Keeps every fact traceable to a document, page and section. Page headers and the numbered heading style are handled explicitly.</td></tr>
+                <tr><td><strong>Chunking</strong></td><td>Baseline: 700-character windows, 100 overlap. Improved: one passage per heading section, sentences packed to ~80 words (max 105), embedded as <em>Title — Section › Sub-section</em> + text</td><td>Fixed windows slice through topics and carry no structure; section passages keep a question about “wool care” inside the wool section and let retrieval cite a heading.</td></tr>
+                <tr><td><strong>Embeddings</strong></td><td><code>sentence-transformers/all-MiniLM-L6-v2</code>, 384-d, mean pooling + L2 normalisation through <code>transformers</code></td><td>Small, fast on CPU, well understood for semantic search; normalised vectors let inner product be exact cosine similarity.</td></tr>
+                <tr><td><strong>Vector database</strong></td><td>FAISS <code>IndexFlatIP</code>, persisted per mode (<code>*.faiss</code>, <code>*_emb.npy</code>, <code>*_chunks.json</code>)</td><td>With 61–105 passages an exact index is tiny and lossless; no approximate-recall surprises. FAISS is the standard local vector store.</td></tr>
+                <tr><td><strong>Keyword search</strong></td><td>In-house BM25 (<code>k1=1.5</code>, <code>b=0.75</code>, Unicode tokens, stopwords) over title + section path + text</td><td>Exact tokens such as <em>EN ISO 3758</em>, <em>1,000 metres</em> or <em>ICC (C)</em> matter in textiles; BM25 catches them even when embeddings blur them. No extra dependency.</td></tr>
+                <tr><td><strong>Fusion</strong></td><td>Reciprocal Rank Fusion over dense top-12 and BM25 top-12 → top-6</td><td>RRF combines rankings without tuning score scales; 12 candidates each is wide enough without flooding the model’s context.</td></tr>
+                <tr><td><strong>Reranker</strong></td><td><code>cross-encoder/ms-marco-MiniLM-L-6-v2</code> — measured in the ablation, <strong>not shipped</strong></td><td>It improved MRR on single-part questions but buried one fact on multi-part questions; the evaluation showed hybrid RRF alone had higher full-fact recall.</td></tr>
+                <tr><td><strong>LLM</strong></td><td><code>openai/gpt-oss-120b</code> on Groq’s free tier (OpenAI-compatible REST, temperature 0, low reasoning effort); Gemini / OpenAI optional via <code>SOOTRA_LLM_PROVIDER</code></td><td>Groq removes the local model download and CPU wait: answers arrive in about 1–2 s and follow the citation prompt reliably. The provider is recorded in every response so answers can be audited.</td></tr>
+                <tr><td><strong>Guardrails</strong></td><td>Model refusal detection → label validation → content-word attribution fallback → fail-closed canonical refusal</td><td>The model can still forget labels or cite the wrong passage; instead of trusting raw text, Sootra validates explicit labels, attributes uncited drafts to retrieved passages with strong lexical overlap, or refuses.</td></tr>
+                <tr><td><strong>Interface</strong></td><td>FastAPI + an offline vanilla HTML/CSS/JS single-page app (no build step, local fonts)</td><td>The demo is easy to run and inspect: inline citation chips scroll to source cards, and every answer can expand its retrieved passages, scores and timings.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="method-section" aria-labelledby="improvements-title">
+          <div class="section-head">
+            <span class="section-index">03</span>
+            <div>
+              <h2 id="improvements-title">Improvements: suggested, tested, shipped</h2>
+              <p>The brief asks for at least two suggested improvements and at least one implemented. Four were built and measured on the same 15 questions; one more was tested and deliberately left out. Before/after numbers below come from the evaluation run.</p>
+            </div>
+          </div>
+          <div class="improve-grid">
+            <article class="improve-card is-shipped">
+              <header><span class="improve-num">01</span><span class="status-pill is-shipped">Shipped</span></header>
+              <h3>Heading-aware chunking with section metadata</h3>
+              <p class="improve-problem">Fixed 700-character windows cut across topics and drop headings, so a passage loses where it came from.</p>
+              <p>Improved mode splits at numbered headings, keeps a section path (<em>2. Natural cellulosic fibres › 2.1 Cotton</em>), packs sentences to ~80 words and embeds the title and section with the text. Pages are tracked through each block.</p>
+              <p class="improve-evidence" id="evidence-chunking">Evidence loads with the evaluation report.</p>
+            </article>
+
+            <article class="improve-card is-shipped">
+              <header><span class="improve-num">02</span><span class="status-pill is-shipped">Shipped</span></header>
+              <h3>Hybrid retrieval: FAISS + BM25 fused with RRF</h3>
+              <p class="improve-problem">Dense search blurs exact identifiers and abbreviations; keyword search cannot paraphrase.</p>
+              <p>Improved mode takes the top-12 from each retriever and fuses them with Reciprocal Rank Fusion (<code>Σ 1/(60 + rank)</code>), then keeps the top-6. The BM25 index reads the enriched passage (title + section path + text).</p>
+              <p class="improve-evidence" id="evidence-hybrid">Evidence loads with the evaluation report.</p>
+            </article>
+
+            <article class="improve-card is-tested">
+              <header><span class="improve-num">03</span><span class="status-pill is-tested">Tested · not shipped</span></header>
+              <h3>Cross-encoder reranking</h3>
+              <p class="improve-problem">Re-ranking the fused candidates with a stronger relevance model sounds like a free win.</p>
+              <p><code>ms-marco-MiniLM-L-6-v2</code> was added as the <code>hybrid_rerank</code> ablation variant. On multi-part questions it pushed passages carrying one required fact below the top-6, so full-fact recall fell; it raised MRR slightly but was left out of the shipped pipeline.</p>
+              <p class="improve-evidence" id="evidence-rerank">Evidence loads with the evaluation report.</p>
+            </article>
+
+            <article class="improve-card is-shipped">
+              <header><span class="improve-num">04</span><span class="status-pill is-shipped">Shipped</span></header>
+              <h3>Citation guardrail with attribution fallback and fail-closed refusal</h3>
+              <p class="improve-problem">A naive dense pipeline returns raw model text. With the same Groq model the baseline mostly answered correctly but cited with full-width brackets such as 【2】 or not at all, and nothing checked that a returned answer was actually supported.</p>
+              <p>Improved mode asks for labels like <code>Source: [S2]</code> and anchors the format with a worked example. Explicit labels are checked against the retrieved set. If the model forgets them, every factual sentence must share at least 45% of its content words with a retrieved passage; the matching labels are then appended and marked as auto-attributed. Anything weaker becomes the canonical insufficiency message.</p>
+              <p class="improve-evidence" id="evidence-guardrail">Evidence loads with the evaluation report.</p>
+            </article>
+
+            <article class="improve-card is-future">
+              <header><span class="improve-num">05</span><span class="status-pill is-future">Suggested · next</span></header>
+              <h3>Further ideas (not implemented)</h3>
+              <ul class="future-list">
+                <li><strong>Split multi-part questions</strong> into sub-queries and retrieve per part, or use adaptive top-k, to recover facts that one embedding misses on three-source questions (Q07’s EN ISO 3758 passage).</li>
+                <li><strong>Sentence-level citation verification</strong> against each cited passage, beyond today’s document-level precision metric.</li>
+                <li><strong>Query expansion for cross-market terminology</strong> (e.g. “Germany care symbols” → EN ISO 3758; “EU fibre percentages” → 5 % rule).</li>
+                <li><strong>OCR for scanned PDFs</strong> and table-aware extraction, plus conversation memory and streaming answers.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="method-section" aria-labelledby="limits-title">
+          <div class="section-head">
+            <span class="section-index">04</span>
+            <div>
+              <h2 id="limits-title">Limitations &amp; assumptions</h2>
+              <p>What this system does not do, and what a reviewer should keep in mind when reading the numbers.</p>
+            </div>
+          </div>
+          <ul class="limits-list">
+            <li><strong>One answerable question still fails (Q07).</strong> Hybrid retrieval missed the labelling-compliance passage that names EN ISO 3758 and ranked the sample T-shirt care label first, so the model took 150 °C from the sample instead of the cotton rule (up to 200 °C) and never named the symbol system. The guardrail checks that labels exist, not that every sentence is entailed by the cited passage.</li>
+            <li><strong>Long multi-part questions get one query.</strong> A single embedding has to represent every sub-question; top-6 can miss a third source. Q07 is the one answerable question whose full fact set was not in the retrieved context (3/4 facts); the other 10 answerable questions had every required fact in context.</li>
+            <li><strong>Attribution and citation scoring are coarse.</strong> Explicit labels are validated only for existence. The lexical fallback (45% content-word coverage) is a safety net that no Groq-run answer needed. Citations are scored by document, not by sentence, so a right-document/wrong-section citation still counts as in-gold (Q07 cites the sample label; Q09 cites the claims checklist for the GRS threshold).</li>
+            <li><strong>Small evaluation set and post-run rubric refinements.</strong> 15 questions and regex fact groups on one demo corpus. After the Groq run, saved answers were re-scored deterministically with no new model calls: percent patterns now tolerate a space before % (“110 %”), Q04 accepts “highest to the lowest”, and Q08 accepts “not tumble-dried”. This moved improved Q04/Q05/Q08 and baseline Q04 from FAIL to PASS. The audit is the <code>rescoring</code> block in <code>reports/evaluation.json</code> and in <code>docs/IMPROVEMENT.md</code>.</li>
+            <li><strong>Hosted API dependency and free-tier limits.</strong> Groq’s free tier on this account allows 100 requests/day and 8,000 tokens/minute per model, so the evaluator pauses 9 s between answers (outside the timed call). Without <code>GROQ_API_KEY</code> the server still starts and serves the Evaluation and Method views, but chat returns HTTP 503. Groq can change models or limits; set <code>SOOTRA_GROQ_MODEL</code> to pin another model.</li>
+            <li><strong>Single-turn and English-only.</strong> Each question is independent (no conversation memory). PDF tables are read cell-by-cell and scanned pages would need OCR.</li>
+            <li><strong>Demo corpus.</strong> The nine documents were written for this assignment to model a textile handbook. Figures and tolerances are illustrative and not legal advice.</li>
+          </ul>
+        </section>
+
+        <section class="method-section" aria-labelledby="run-title">
+          <div class="section-head">
+            <span class="section-index">05</span>
+            <div>
+              <h2 id="run-title">Run &amp; configure</h2>
+              <p>See <code>README.md</code> for the full walkthrough, test instructions and submission contents.</p>
+            </div>
+          </div>
+          <div class="run-grid">
+            <div class="code-card">
+              <div class="code-card-head">From a clean checkout</div>
+              <pre><code>py -m pip install -r requirements.txt
+# copy .env.example to .env and paste GROQ_API_KEY
+# (free key: console.groq.com/keys)
+py -m uvicorn app:app --host 127.0.0.1 --port 8010
+# open http://127.0.0.1:8010</code></pre>
+            </div>
+            <div class="code-card">
+              <div class="code-card-head">Rebuild the demo corpus &amp; re-run the evaluation</div>
+              <pre><code>py scripts/build_kb.py           # optional: 7 PDF + 2 TXT + manifest
+py scripts/evaluate.py           # ablation + 30 Groq answers (~5–6 min, paced)
+py scripts/ask.py "What is CIF?" # one question from the CLI
+py -m pytest -q tests            # 25 unit tests (no API calls)</code></pre>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table env-table">
+              <thead><tr><th scope="col">Environment variable</th><th scope="col">Default</th><th scope="col">Purpose</th></tr></thead>
+              <tbody>
+                <tr><td><code>SOOTRA_LLM_PROVIDER</code></td><td><code>groq</code></td><td><code>groq</code>, <code>gemini</code>, <code>openai</code> or <code>auto</code>. <code>auto</code> picks the first provider with a key (Groq → Gemini → OpenAI).</td></tr>
+                <tr><td><code>GROQ_API_KEY</code></td><td>—</td><td>Free key from <code>console.groq.com/keys</code>; required for chat. Can also live in <code>.env</code> or <code>.groq_key</code> (ignored by git).</td></tr>
+                <tr><td><code>SOOTRA_GROQ_MODEL</code></td><td><code>openai/gpt-oss-120b</code></td><td>Any chat model on your Groq account. gpt-oss models get <code>reasoning_effort=low</code> and 600 tokens of hidden-reasoning headroom by default.</td></tr>
+                <tr><td><code>GEMINI_API_KEY</code> / <code>GOOGLE_API_KEY</code></td><td>—</td><td>Enables Gemini (<code>gemini-2.5-flash</code> by default, override with <code>SOOTRA_GEMINI_MODEL</code>).</td></tr>
+                <tr><td><code>OPENAI_API_KEY</code></td><td>—</td><td>Enables OpenAI (<code>gpt-4o-mini</code> by default, override with <code>SOOTRA_OPENAI_MODEL</code>).</td></tr>
+                <tr><td><code>SOOTRA_LLM_MAX_NEW_TOKENS</code></td><td><code>140</code></td><td>Answer token budget; read at module import, so set it before starting Python.</td></tr>
+                <tr><td><code>SOOTRA_EMBED_MODEL</code> / <code>SOOTRA_RERANK_MODEL</code></td><td>MiniLM-L6-v2 / ms-marco MiniLM-L6</td><td>Model overrides for experiments (re-run <code>build_index.py</code> after changing the embedder).</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Sootra</strong> · LabhTex AI/ML Engineer assignment, Project 2 — AI Chatbot Using RAG.</p>
+      <p>Demo handbook written for this assignment; illustrative content, not legal advice. Answers are generated by a hosted Groq model (<code>openai/gpt-oss-120b</code> by default) and should be verified against the linked sources.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

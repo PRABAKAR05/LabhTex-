@@ -1,0 +1,1178 @@
+{
+  "generated_utc": "2026-12-25T16:13:34+00:00",
+  "environment": {
+    "python": "3.13.2",
+    "torch": "2.14.0+cpu",
+    "device": "CPU",
+    "faiss": "1.16.1"
+  },
+  "dataset": {
+    "name": "Lamoda high-resolution fashion subset (Fashion Product Images)",
+    "license": "MIT",
+    "catalog_size": 1000,
+    "categories": 29,
+    "queries_total": 1000,
+    "dev_queries": 301,
+    "test_queries": 699,
+    "relevance_definition": "same article_type (query excluded)",
+    "master_categories": {
+      "Accessories": 150,
+      "Apparel": 690,
+      "Footwear": 160
+    }
+  },
+  "protocol": {
+    "dev_split": "30% stratified by article_type",
+    "test_split": "70% stratified by article_type",
+    "selection_rule": "Pick flip-TTA on/off and colour alpha from the dev grid by highest P@5, then mAP@5; exact ties go to the simpler option (no flip, smaller alpha).",
+    "top_k": 5,
+    "candidates_for_rerank": 50,
+    "alphas_swept": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "bootstrap_resamples": 2000,
+    "test_split_used_for_tuning": false
+  },
+  "dev_selection": {
+    "selected": {
+      "flip_tta": true,
+      "color_alpha": 0.0,
+      "candidates": 5
+    },
+    "sweep": [
+      {
+        "flip_tta": false,
+        "color_alpha": 0.0,
+        "candidates": 5,
+        "precision_at_5": 0.7847,
+        "recall_at_5": 0.1098,
+        "map_at_5": 0.7478,
+        "hit_rate_at_5": 0.9701
+      },
+      {
+        "flip_tta": false,
+        "color_alpha": 0.05,
+        "candidates": 50,
+        "precision_at_5": 0.7787,
+        "recall_at_5": 0.1068,
+        "map_at_5": 0.7392,
+        "hit_rate_at_5": 0.9668
+      },
+      {
+        "flip_tta": false,
+        "color_alpha": 0.1,
+        "candidates": 50,
+        "precision_at_5": 0.7641,
+        "recall_at_5": 0.1046,
+        "map_at_5": 0.7197,
+        "hit_rate_at_5": 0.9568
+      },
+      {
+        "flip_tta": false,
+        "color_alpha": 0.15,
+        "candidates": 50,
+        "precision_at_5": 0.7488,
+        "recall_at_5": 0.1029,
+        "map_at_5": 0.6928,
+        "hit_rate_at_5": 0.9701
+      },
+      {
+        "flip_tta": false,
+        "color_alpha": 0.2,
+        "candidates": 50,
+        "precision_at_5": 0.7256,
+        "recall_at_5": 0.0969,
+        "map_at_5": 0.6705,
+        "hit_rate_at_5": 0.9601
+      },
+      {
+        "flip_tta": false,
+        "color_alpha": 0.25,
+        "candidates": 50,
+        "precision_at_5": 0.7063,
+        "recall_at_5": 0.0935,
+        "map_at_5": 0.6497,
+        "hit_rate_at_5": 0.9502
+      },
+      {
+        "flip_tta": false,
+        "color_alpha": 0.3,
+        "candidates": 50,
+        "precision_at_5": 0.689,
+        "recall_at_5": 0.0878,
+        "map_at_5": 0.632,
+        "hit_rate_at_5": 0.9369
+      },
+      {
+        "flip_tta": false,
+        "color_alpha": 0.4,
+        "candidates": 50,
+        "precision_at_5": 0.6551,
+        "recall_at_5": 0.0817,
+        "map_at_5": 0.5962,
+        "hit_rate_at_5": 0.9336
+      },
+      {
+        "flip_tta": false,
+        "color_alpha": 0.5,
+        "candidates": 50,
+        "precision_at_5": 0.6279,
+        "recall_at_5": 0.0772,
+        "map_at_5": 0.5623,
+        "hit_rate_at_5": 0.9269
+      },
+      {
+        "flip_tta": true,
+        "color_alpha": 0.0,
+        "candidates": 5,
+        "precision_at_5": 0.788,
+        "recall_at_5": 0.1097,
+        "map_at_5": 0.7541,
+        "hit_rate_at_5": 0.9668
+      },
+      {
+        "flip_tta": true,
+        "color_alpha": 0.05,
+        "candidates": 50,
+        "precision_at_5": 0.7854,
+        "recall_at_5": 0.1076,
+        "map_at_5": 0.7486,
+        "hit_rate_at_5": 0.9668
+      },
+      {
+        "flip_tta": true,
+        "color_alpha": 0.1,
+        "candidates": 50,
+        "precision_at_5": 0.7734,
+        "recall_at_5": 0.1062,
+        "map_at_5": 0.73,
+        "hit_rate_at_5": 0.9668
+      },
+      {
+        "flip_tta": true,
+        "color_alpha": 0.15,
+        "candidates": 50,
+        "precision_at_5": 0.7542,
+        "recall_at_5": 0.1033,
+        "map_at_5": 0.7034,
+        "hit_rate_at_5": 0.9635
+      },
+      {
+        "flip_tta": true,
+        "color_alpha": 0.2,
+        "candidates": 50,
+        "precision_at_5": 0.7256,
+        "recall_at_5": 0.0967,
+        "map_at_5": 0.6725,
+        "hit_rate_at_5": 0.9601
+      },
+      {
+        "flip_tta": true,
+        "color_alpha": 0.25,
+        "candidates": 50,
+        "precision_at_5": 0.7056,
+        "recall_at_5": 0.0924,
+        "map_at_5": 0.6515,
+        "hit_rate_at_5": 0.9468
+      },
+      {
+        "flip_tta": true,
+        "color_alpha": 0.3,
+        "candidates": 50,
+        "precision_at_5": 0.6844,
+        "recall_at_5": 0.0877,
+        "map_at_5": 0.633,
+        "hit_rate_at_5": 0.9369
+      },
+      {
+        "flip_tta": true,
+        "color_alpha": 0.4,
+        "candidates": 50,
+        "precision_at_5": 0.6525,
+        "recall_at_5": 0.0811,
+        "map_at_5": 0.5962,
+        "hit_rate_at_5": 0.9302
+      },
+      {
+        "flip_tta": true,
+        "color_alpha": 0.5,
+        "candidates": 50,
+        "precision_at_5": 0.6306,
+        "recall_at_5": 0.0776,
+        "map_at_5": 0.5666,
+        "hit_rate_at_5": 0.9236
+      }
+    ]
+  },
+  "configs": {
+    "baseline": {
+      "id": "baseline",
+      "section": "main",
+      "name": "General CLIP, cosine top-5",
+      "short_name": "Baseline",
+      "description": "OpenCLIP ViT-B/32 (LAION-2B), centre crop, single view, exact cosine search.",
+      "model_key": "clip_vit_b32",
+      "flip_tta": false,
+      "color_alpha": 0.0,
+      "candidates": 5,
+      "model_label": "OpenCLIP ViT-B/32 (LAION-2B)",
+      "metrics": {
+        "precision_at_5": 0.7934,
+        "recall_at_5": 0.1122,
+        "map_at_5": 0.7544,
+        "hit_rate_at_5": 0.9585
+      },
+      "latency_ms": {
+        "encode": 234.57,
+        "search": 0.27,
+        "total": 234.84,
+        "index_encoding": "n/a (measured live, single query, CPU)"
+      }
+    },
+    "general_clip_flip": {
+      "id": "general_clip_flip",
+      "section": "ablation",
+      "name": "+ Flip TTA only",
+      "short_name": "CLIP + flip",
+      "description": "Same general CLIP model; average the embeddings of the query and its horizontal mirror.",
+      "model_key": "clip_vit_b32",
+      "flip_tta": true,
+      "color_alpha": 0.0,
+      "candidates": 5,
+      "model_label": "OpenCLIP ViT-B/32 (LAION-2B)",
+      "metrics": {
+        "precision_at_5": 0.7977,
+        "recall_at_5": 0.113,
+        "map_at_5": 0.7585,
+        "hit_rate_at_5": 0.9571
+      },
+      "latency_ms": {
+        "encode": 497.33,
+        "search": 0.27,
+        "total": 497.6,
+        "index_encoding": "n/a (measured live, single query, CPU)"
+      }
+    },
+    "fashion_siglip": {
+      "id": "fashion_siglip",
+      "section": "ablation",
+      "name": "+ Fashion-tuned backbone only",
+      "short_name": "FashionSigLIP",
+      "description": "Swap the general backbone for Marqo-FashionSigLIP; single view, cosine top-5.",
+      "model_key": "fashion_siglip",
+      "flip_tta": false,
+      "color_alpha": 0.0,
+      "candidates": 5,
+      "model_label": "Marqo-FashionSigLIP",
+      "metrics": {
+        "precision_at_5": 0.8052,
+        "recall_at_5": 0.1116,
+        "map_at_5": 0.764,
+        "hit_rate_at_5": 0.97
+      },
+      "latency_ms": {
+        "encode": 670.44,
+        "search": 0.278,
+        "total": 670.72,
+        "index_encoding": "n/a (measured live, single query, CPU)"
+      }
+    },
+    "fashion_siglip_flip": {
+      "id": "fashion_siglip_flip",
+      "section": "ablation",
+      "name": "+ Flip TTA",
+      "short_name": "FashionSigLIP + flip",
+      "description": "Fashion-tuned backbone with query-side horizontal-flip test-time augmentation.",
+      "model_key": "fashion_siglip",
+      "flip_tta": true,
+      "color_alpha": 0.0,
+      "candidates": 5,
+      "model_label": "Marqo-FashionSigLIP",
+      "metrics": {
+        "precision_at_5": 0.8106,
+        "recall_at_5": 0.1131,
+        "map_at_5": 0.7716,
+        "hit_rate_at_5": 0.9714
+      },
+      "latency_ms": {
+        "encode": 1220.78,
+        "search": 0.278,
+        "total": 1221.06,
+        "index_encoding": "n/a (measured live, single query, CPU)"
+      }
+    },
+    "colour_rerank": {
+      "id": "colour_rerank",
+      "section": "ablation",
+      "name": "FashionSigLIP + colour re-rank at 15%",
+      "short_name": "FashionSigLIP + colour 15%",
+      "description": "Adds foreground-CIELAB colour re-ranking of the top-50 candidates at 15% weight on top of the selected flip-TTA setting; tested as a candidate improvement.",
+      "model_key": "fashion_siglip",
+      "flip_tta": true,
+      "color_alpha": 0.15,
+      "candidates": 50,
+      "model_label": "Marqo-FashionSigLIP",
+      "metrics": {
+        "precision_at_5": 0.7574,
+        "recall_at_5": 0.103,
+        "map_at_5": 0.7081,
+        "hit_rate_at_5": 0.9628
+      },
+      "latency_ms": {
+        "encode": 1220.78,
+        "search": 0.614,
+        "total": 1221.39,
+        "index_encoding": "n/a (measured live, single query, CPU)"
+      }
+    },
+    "improved": {
+      "id": "improved",
+      "section": "main",
+      "name": "FashionSigLIP + flip TTA",
+      "short_name": "Improved",
+      "description": "Selected on the dev split: Marqo-FashionSigLIP backbone, flip test-time augmentation. Colour re-ranking was explored but every non-zero weight lowered dev Precision@5, so the final system leaves it off (the UI keeps it as an optional switch).",
+      "model_key": "fashion_siglip",
+      "flip_tta": true,
+      "color_alpha": 0.0,
+      "candidates": 5,
+      "model_label": "Marqo-FashionSigLIP",
+      "metrics": {
+        "precision_at_5": 0.8106,
+        "recall_at_5": 0.1131,
+        "map_at_5": 0.7716,
+        "hit_rate_at_5": 0.9714
+      },
+      "latency_ms": {
+        "encode": 1220.78,
+        "search": 0.278,
+        "total": 1221.06,
+        "index_encoding": "n/a (measured live, single query, CPU)"
+      }
+    }
+  },
+  "ablation_order": [
+    "baseline",
+    "general_clip_flip",
+    "fashion_siglip",
+    "colour_rerank",
+    "improved"
+  ],
+  "improved_label": "FashionSigLIP + flip TTA",
+  "comparison": {
+    "baseline": {
+      "precision_at_5": 0.7934,
+      "recall_at_5": 0.1122,
+      "map_at_5": 0.7544,
+      "hit_rate_at_5": 0.9585
+    },
+    "improved": {
+      "precision_at_5": 0.8106,
+      "recall_at_5": 0.1131,
+      "map_at_5": 0.7716,
+      "hit_rate_at_5": 0.9714
+    },
+    "delta": {
+      "precision_at_5": 0.0172,
+      "recall_at_5": 0.0009,
+      "map_at_5": 0.0172,
+      "hit_rate_at_5": 0.0129
+    },
+    "relative_delta_pct": {
+      "precision_at_5": 2.2,
+      "recall_at_5": 0.8,
+      "map_at_5": 2.3,
+      "hit_rate_at_5": 1.3
+    },
+    "bootstrap_95ci": {
+      "precision_at_5": {
+        "delta": 0.0172,
+        "ci_low": 0.0052,
+        "ci_high": 0.03,
+        "n_queries": 699.0
+      },
+      "map_at_5": {
+        "delta": 0.0172,
+        "ci_low": 0.0031,
+        "ci_high": 0.0319,
+        "n_queries": 699.0
+      }
+    }
+  },
+  "per_category": [
+    {
+      "article_type": "Tshirts",
+      "queries": 105,
+      "baseline": {
+        "precision_at_5": 0.8076,
+        "map_at_5": 0.7583
+      },
+      "improved": {
+        "precision_at_5": 0.821,
+        "map_at_5": 0.7817
+      },
+      "delta_precision_at_5": 0.0133
+    },
+    {
+      "article_type": "Shirts",
+      "queries": 77,
+      "baseline": {
+        "precision_at_5": 0.9558,
+        "map_at_5": 0.9427
+      },
+      "improved": {
+        "precision_at_5": 0.9766,
+        "map_at_5": 0.9621
+      },
+      "delta_precision_at_5": 0.0208
+    },
+    {
+      "article_type": "Kurtas",
+      "queries": 59,
+      "baseline": {
+        "precision_at_5": 0.8881,
+        "map_at_5": 0.8499
+      },
+      "improved": {
+        "precision_at_5": 0.9051,
+        "map_at_5": 0.8706
+      },
+      "delta_precision_at_5": 0.0169
+    },
+    {
+      "article_type": "Tops",
+      "queries": 53,
+      "baseline": {
+        "precision_at_5": 0.5698,
+        "map_at_5": 0.4646
+      },
+      "improved": {
+        "precision_at_5": 0.6264,
+        "map_at_5": 0.5211
+      },
+      "delta_precision_at_5": 0.0566
+    },
+    {
+      "article_type": "Casual Shoes",
+      "queries": 35,
+      "baseline": {
+        "precision_at_5": 0.68,
+        "map_at_5": 0.6409
+      },
+      "improved": {
+        "precision_at_5": 0.7314,
+        "map_at_5": 0.6871
+      },
+      "delta_precision_at_5": 0.0514
+    },
+    {
+      "article_type": "Sports Shoes",
+      "queries": 31,
+      "baseline": {
+        "precision_at_5": 0.8258,
+        "map_at_5": 0.7892
+      },
+      "improved": {
+        "precision_at_5": 0.8387,
+        "map_at_5": 0.7792
+      },
+      "delta_precision_at_5": 0.0129
+    },
+    {
+      "article_type": "Handbags",
+      "queries": 28,
+      "baseline": {
+        "precision_at_5": 0.9429,
+        "map_at_5": 0.9429
+      },
+      "improved": {
+        "precision_at_5": 0.9357,
+        "map_at_5": 0.9214
+      },
+      "delta_precision_at_5": -0.0071
+    },
+    {
+      "article_type": "Jeans",
+      "queries": 28,
+      "baseline": {
+        "precision_at_5": 0.9429,
+        "map_at_5": 0.9339
+      },
+      "improved": {
+        "precision_at_5": 0.9857,
+        "map_at_5": 0.9843
+      },
+      "delta_precision_at_5": 0.0429
+    },
+    {
+      "article_type": "Trousers",
+      "queries": 28,
+      "baseline": {
+        "precision_at_5": 0.8429,
+        "map_at_5": 0.8236
+      },
+      "improved": {
+        "precision_at_5": 0.8714,
+        "map_at_5": 0.8431
+      },
+      "delta_precision_at_5": 0.0286
+    },
+    {
+      "article_type": "Watches",
+      "queries": 28,
+      "baseline": {
+        "precision_at_5": 1.0,
+        "map_at_5": 1.0
+      },
+      "improved": {
+        "precision_at_5": 1.0,
+        "map_at_5": 1.0
+      },
+      "delta_precision_at_5": 0.0
+    },
+    {
+      "article_type": "Dresses",
+      "queries": 24,
+      "baseline": {
+        "precision_at_5": 0.5167,
+        "map_at_5": 0.4349
+      },
+      "improved": {
+        "precision_at_5": 0.7083,
+        "map_at_5": 0.6793
+      },
+      "delta_precision_at_5": 0.1917
+    },
+    {
+      "article_type": "Shorts",
+      "queries": 21,
+      "baseline": {
+        "precision_at_5": 0.8,
+        "map_at_5": 0.7619
+      },
+      "improved": {
+        "precision_at_5": 0.6476,
+        "map_at_5": 0.593
+      },
+      "delta_precision_at_5": -0.1524
+    },
+    {
+      "article_type": "Heels",
+      "queries": 17,
+      "baseline": {
+        "precision_at_5": 0.8471,
+        "map_at_5": 0.7971
+      },
+      "improved": {
+        "precision_at_5": 0.7529,
+        "map_at_5": 0.6859
+      },
+      "delta_precision_at_5": -0.0941
+    },
+    {
+      "article_type": "Sunglasses",
+      "queries": 17,
+      "baseline": {
+        "precision_at_5": 1.0,
+        "map_at_5": 1.0
+      },
+      "improved": {
+        "precision_at_5": 1.0,
+        "map_at_5": 1.0
+      },
+      "delta_precision_at_5": 0.0
+    },
+    {
+      "article_type": "Sweatshirts",
+      "queries": 17,
+      "baseline": {
+        "precision_at_5": 0.6118,
+        "map_at_5": 0.538
+      },
+      "improved": {
+        "precision_at_5": 0.6,
+        "map_at_5": 0.5076
+      },
+      "delta_precision_at_5": -0.0118
+    },
+    {
+      "article_type": "Track Pants",
+      "queries": 16,
+      "baseline": {
+        "precision_at_5": 0.725,
+        "map_at_5": 0.6733
+      },
+      "improved": {
+        "precision_at_5": 0.8,
+        "map_at_5": 0.7808
+      },
+      "delta_precision_at_5": 0.075
+    },
+    {
+      "article_type": "Sarees",
+      "queries": 15,
+      "baseline": {
+        "precision_at_5": 1.0,
+        "map_at_5": 1.0
+      },
+      "improved": {
+        "precision_at_5": 1.0,
+        "map_at_5": 1.0
+      },
+      "delta_precision_at_5": 0.0
+    },
+    {
+      "article_type": "Backpacks",
+      "queries": 11,
+      "baseline": {
+        "precision_at_5": 0.8727,
+        "map_at_5": 0.843
+      },
+      "improved": {
+        "precision_at_5": 0.8545,
+        "map_at_5": 0.8279
+      },
+      "delta_precision_at_5": -0.0182
+    },
+    {
+      "article_type": "Formal Shoes",
+      "queries": 11,
+      "baseline": {
+        "precision_at_5": 0.8727,
+        "map_at_5": 0.813
+      },
+      "improved": {
+        "precision_at_5": 0.9273,
+        "map_at_5": 0.8967
+      },
+      "delta_precision_at_5": 0.0545
+    },
+    {
+      "article_type": "Sandals",
+      "queries": 11,
+      "baseline": {
+        "precision_at_5": 0.5818,
+        "map_at_5": 0.5294
+      },
+      "improved": {
+        "precision_at_5": 0.6909,
+        "map_at_5": 0.6306
+      },
+      "delta_precision_at_5": 0.1091
+    },
+    {
+      "article_type": "Jackets",
+      "queries": 9,
+      "baseline": {
+        "precision_at_5": 0.4,
+        "map_at_5": 0.3315
+      },
+      "improved": {
+        "precision_at_5": 0.3778,
+        "map_at_5": 0.2644
+      },
+      "delta_precision_at_5": -0.0222
+    },
+    {
+      "article_type": "Kurtis",
+      "queries": 9,
+      "baseline": {
+        "precision_at_5": 0.1111,
+        "map_at_5": 0.0556
+      },
+      "improved": {
+        "precision_at_5": 0.1778,
+        "map_at_5": 0.1
+      },
+      "delta_precision_at_5": 0.0667
+    },
+    {
+      "article_type": "Sweaters",
+      "queries": 8,
+      "baseline": {
+        "precision_at_5": 0.65,
+        "map_at_5": 0.62
+      },
+      "improved": {
+        "precision_at_5": 0.675,
+        "map_at_5": 0.61
+      },
+      "delta_precision_at_5": 0.025
+    },
+    {
+      "article_type": "Belts",
+      "queries": 7,
+      "baseline": {
+        "precision_at_5": 0.9714,
+        "map_at_5": 0.9657
+      },
+      "improved": {
+        "precision_at_5": 0.9714,
+        "map_at_5": 0.9657
+      },
+      "delta_precision_at_5": 0.0
+    },
+    {
+      "article_type": "Caps",
+      "queries": 7,
+      "baseline": {
+        "precision_at_5": 0.8286,
+        "map_at_5": 0.8214
+      },
+      "improved": {
+        "precision_at_5": 0.7429,
+        "map_at_5": 0.7205
+      },
+      "delta_precision_at_5": -0.0857
+    },
+    {
+      "article_type": "Flats",
+      "queries": 7,
+      "baseline": {
+        "precision_at_5": 0.2857,
+        "map_at_5": 0.2238
+      },
+      "improved": {
+        "precision_at_5": 0.2857,
+        "map_at_5": 0.1833
+      },
+      "delta_precision_at_5": 0.0
+    },
+    {
+      "article_type": "Leggings",
+      "queries": 7,
+      "baseline": {
+        "precision_at_5": 0.7429,
+        "map_at_5": 0.6681
+      },
+      "improved": {
+        "precision_at_5": 0.7714,
+        "map_at_5": 0.7452
+      },
+      "delta_precision_at_5": 0.0286
+    },
+    {
+      "article_type": "Wallets",
+      "queries": 7,
+      "baseline": {
+        "precision_at_5": 0.7714,
+        "map_at_5": 0.7529
+      },
+      "improved": {
+        "precision_at_5": 0.6,
+        "map_at_5": 0.5929
+      },
+      "delta_precision_at_5": -0.1714
+    },
+    {
+      "article_type": "Skirts",
+      "queries": 6,
+      "baseline": {
+        "precision_at_5": 0.2667,
+        "map_at_5": 0.2367
+      },
+      "improved": {
+        "precision_at_5": 0.2,
+        "map_at_5": 0.1622
+      },
+      "delta_precision_at_5": -0.0667
+    }
+  ],
+  "examples": [
+    {
+      "query": {
+        "id": 19974,
+        "title": "United Colors of Benetton Women Yellow T-shirt",
+        "article_type": "Tshirts",
+        "base_color": "Yellow",
+        "filename": "19974.jpg"
+      },
+      "baseline": {
+        "hits_at_5": 1,
+        "precision_at_5": 0.2,
+        "results": [
+          {
+            "id": 6688,
+            "title": "UCB Women's V Neck Black T-shirt",
+            "article_type": "Tshirts",
+            "base_color": "Black",
+            "filename": "6688.jpg",
+            "score_pct": 75.2,
+            "visual_pct": 75.2,
+            "relevant": true
+          },
+          {
+            "id": 24406,
+            "title": "Vishudh Women Red Printed Kurta",
+            "article_type": "Kurtas",
+            "base_color": "Red",
+            "filename": "24406.jpg",
+            "score_pct": 74.2,
+            "visual_pct": 74.2,
+            "relevant": false
+          },
+          {
+            "id": 19987,
+            "title": "United Colors of Benetton Women Solid Blue Top",
+            "article_type": "Tops",
+            "base_color": "Blue",
+            "filename": "19987.jpg",
+            "score_pct": 73.4,
+            "visual_pct": 73.4,
+            "relevant": false
+          },
+          {
+            "id": 34001,
+            "title": "Femella Women Brown Top",
+            "article_type": "Tops",
+            "base_color": "Brown",
+            "filename": "34001.jpg",
+            "score_pct": 72.3,
+            "visual_pct": 72.3,
+            "relevant": false
+          },
+          {
+            "id": 21111,
+            "title": "s.Oliver Women Check Purple Top",
+            "article_type": "Tops",
+            "base_color": "Purple",
+            "filename": "21111.jpg",
+            "score_pct": 71.8,
+            "visual_pct": 71.8,
+            "relevant": false
+          }
+        ]
+      },
+      "improved": {
+        "hits_at_5": 5,
+        "precision_at_5": 1.0,
+        "results": [
+          {
+            "id": 15174,
+            "title": "Arrow Men Yellow Polo T-shirt",
+            "article_type": "Tshirts",
+            "base_color": "Yellow",
+            "filename": "15174.jpg",
+            "score_pct": 82.6,
+            "visual_pct": 82.6,
+            "relevant": true
+          },
+          {
+            "id": 6471,
+            "title": "ADIDAS Women's Polo Grey T-shirt",
+            "article_type": "Tshirts",
+            "base_color": "Grey",
+            "filename": "6471.jpg",
+            "score_pct": 81.4,
+            "visual_pct": 81.4,
+            "relevant": true
+          },
+          {
+            "id": 34235,
+            "title": "Proline Men Cream-Coloured Polo T-Shirt",
+            "article_type": "Tshirts",
+            "base_color": "Cream",
+            "filename": "34235.jpg",
+            "score_pct": 80.2,
+            "visual_pct": 80.2,
+            "relevant": true
+          },
+          {
+            "id": 24892,
+            "title": "United Colors of Benetton Men Black T-shirt",
+            "article_type": "Tshirts",
+            "base_color": "Black",
+            "filename": "24892.jpg",
+            "score_pct": 78.5,
+            "visual_pct": 78.5,
+            "relevant": true
+          },
+          {
+            "id": 15189,
+            "title": "Arrow Sport Men Solid Green Polo Tshirts",
+            "article_type": "Tshirts",
+            "base_color": "Green",
+            "filename": "15189.jpg",
+            "score_pct": 78.4,
+            "visual_pct": 78.4,
+            "relevant": true
+          }
+        ]
+      },
+      "extra_hits": 4
+    },
+    {
+      "query": {
+        "id": 49631,
+        "title": "Mineral Cream Dress",
+        "article_type": "Dresses",
+        "base_color": "Cream",
+        "filename": "49631.jpg"
+      },
+      "baseline": {
+        "hits_at_5": 1,
+        "precision_at_5": 0.2,
+        "results": [
+          {
+            "id": 46248,
+            "title": "Fusion Beats Women Teal Top",
+            "article_type": "Tops",
+            "base_color": "Teal",
+            "filename": "46248.jpg",
+            "score_pct": 74.2,
+            "visual_pct": 74.2,
+            "relevant": false
+          },
+          {
+            "id": 51452,
+            "title": "Tonga Women White & Pink Top",
+            "article_type": "Tops",
+            "base_color": "White",
+            "filename": "51452.jpg",
+            "score_pct": 73.8,
+            "visual_pct": 73.8,
+            "relevant": false
+          },
+          {
+            "id": 12108,
+            "title": "W Women Printed Pink Kurtis",
+            "article_type": "Kurtis",
+            "base_color": "Blue",
+            "filename": "12108.jpg",
+            "score_pct": 73.7,
+            "visual_pct": 73.7,
+            "relevant": false
+          },
+          {
+            "id": 33029,
+            "title": "Mother Earth Women Printed Off White Kurti",
+            "article_type": "Kurtis",
+            "base_color": "Off White",
+            "filename": "33029.jpg",
+            "score_pct": 73.6,
+            "visual_pct": 73.6,
+            "relevant": false
+          },
+          {
+            "id": 46277,
+            "title": "109F Red & White A-Line Dress",
+            "article_type": "Dresses",
+            "base_color": "Red",
+            "filename": "46277.jpg",
+            "score_pct": 73.5,
+            "visual_pct": 73.5,
+            "relevant": true
+          }
+        ]
+      },
+      "improved": {
+        "hits_at_5": 5,
+        "precision_at_5": 1.0,
+        "results": [
+          {
+            "id": 6874,
+            "title": "Forever New Women Pink Sleeveless Dress",
+            "article_type": "Dresses",
+            "base_color": "Pink",
+            "filename": "6874.jpg",
+            "score_pct": 81.4,
+            "visual_pct": 81.4,
+            "relevant": true
+          },
+          {
+            "id": 7306,
+            "title": "UCB Women's Sleeveless Off White Dress",
+            "article_type": "Dresses",
+            "base_color": "White",
+            "filename": "7306.jpg",
+            "score_pct": 79.6,
+            "visual_pct": 79.6,
+            "relevant": true
+          },
+          {
+            "id": 46277,
+            "title": "109F Red & White A-Line Dress",
+            "article_type": "Dresses",
+            "base_color": "Red",
+            "filename": "46277.jpg",
+            "score_pct": 79.4,
+            "visual_pct": 79.4,
+            "relevant": true
+          },
+          {
+            "id": 46285,
+            "title": "109F Women Multi Coloured Dress",
+            "article_type": "Dresses",
+            "base_color": "Multi",
+            "filename": "46285.jpg",
+            "score_pct": 78.5,
+            "visual_pct": 78.5,
+            "relevant": true
+          },
+          {
+            "id": 46271,
+            "title": "109F Blue A-Line Dress",
+            "article_type": "Dresses",
+            "base_color": "Blue",
+            "filename": "46271.jpg",
+            "score_pct": 78.4,
+            "visual_pct": 78.4,
+            "relevant": true
+          }
+        ]
+      },
+      "extra_hits": 4
+    },
+    {
+      "query": {
+        "id": 14064,
+        "title": "Flying Machine Men Pack of 2 Stripes Red Blue Tshirts",
+        "article_type": "Tshirts",
+        "base_color": "Red",
+        "filename": "14064.jpg"
+      },
+      "baseline": {
+        "hits_at_5": 2,
+        "precision_at_5": 0.4,
+        "results": [
+          {
+            "id": 19326,
+            "title": "Myntra Men Solid Blue Sweatshirt",
+            "article_type": "Sweatshirts",
+            "base_color": "Blue",
+            "filename": "19326.jpg",
+            "score_pct": 71.2,
+            "visual_pct": 71.2,
+            "relevant": false
+          },
+          {
+            "id": 13812,
+            "title": "Proline Navy Striped Sweater",
+            "article_type": "Sweaters",
+            "base_color": "Navy Blue",
+            "filename": "13812.jpg",
+            "score_pct": 69.0,
+            "visual_pct": 69.0,
+            "relevant": false
+          },
+          {
+            "id": 11175,
+            "title": "Scullers Men Stripes White Sweaters",
+            "article_type": "Sweaters",
+            "base_color": "White",
+            "filename": "11175.jpg",
+            "score_pct": 68.7,
+            "visual_pct": 68.7,
+            "relevant": false
+          },
+          {
+            "id": 13815,
+            "title": "Proline Pack of 3 Printed T-shirts",
+            "article_type": "Tshirts",
+            "base_color": "Grey",
+            "filename": "13815.jpg",
+            "score_pct": 67.9,
+            "visual_pct": 67.9,
+            "relevant": true
+          },
+          {
+            "id": 14294,
+            "title": "Classic Polo Men Stripes Black Tshirts",
+            "article_type": "Tshirts",
+            "base_color": "Black",
+            "filename": "14294.jpg",
+            "score_pct": 66.6,
+            "visual_pct": 66.6,
+            "relevant": true
+          }
+        ]
+      },
+      "improved": {
+        "hits_at_5": 5,
+        "precision_at_5": 1.0,
+        "results": [
+          {
+            "id": 14096,
+            "title": "Flying Machine Men Stripes Blue Tshirts",
+            "article_type": "Tshirts",
+            "base_color": "Blue",
+            "filename": "14096.jpg",
+            "score_pct": 77.7,
+            "visual_pct": 77.7,
+            "relevant": true
+          },
+          {
+            "id": 14090,
+            "title": "Flying Machine Men Stripes Blue Polo Tshirts",
+            "article_type": "Tshirts",
+            "base_color": "Blue",
+            "filename": "14090.jpg",
+            "score_pct": 75.2,
+            "visual_pct": 75.2,
+            "relevant": true
+          },
+          {
+            "id": 9866,
+            "title": "Status Quo Men Pink Polo Tshirts",
+            "article_type": "Tshirts",
+            "base_color": "Pink",
+            "filename": "9866.jpg",
+            "score_pct": 75.2,
+            "visual_pct": 75.2,
+            "relevant": true
+          },
+          {
+            "id": 33285,
+            "title": "Arrow Sport Men Striped Blue Polo T-shirt",
+            "article_type": "Tshirts",
+            "base_color": "Blue",
+            "filename": "33285.jpg",
+            "score_pct": 74.7,
+            "visual_pct": 74.7,
+            "relevant": true
+          },
+          {
+            "id": 14294,
+            "title": "Classic Polo Men Stripes Black Tshirts",
+            "article_type": "Tshirts",
+            "base_color": "Black",
+            "filename": "14294.jpg",
+            "score_pct": 74.2,
+            "visual_pct": 74.2,
+            "relevant": true
+          }
+        ]
+      },
+      "extra_hits": 3
+    }
+  ],
+  "latency_ms": {
+    "encode_ms": {
+      "fashion_siglip:flip=0": 670.44,
+      "fashion_siglip:flip=1": 1220.78,
+      "clip_vit_b32:flip=0": 234.57,
+      "clip_vit_b32:flip=1": 497.33
+    },
+    "search_ms": {
+      "fashion_siglip:top5": 0.278,
+      "fashion_siglip:hybrid50": 0.614,
+      "clip_vit_b32:top5": 0.27,
+      "clip_vit_b32:hybrid50": 0.446
+    }
+  },
+  "notes": [
+    "Relevance is a label proxy (same article_type), not a human style judgement.",
+    "Scores shown in the app are positive cosine similarity x 100 for the final ranking score.",
+    "Colour re-ranking, when enabled, only reorders the top-50 candidates returned by FAISS.",
+    "Only improvements that raise dev Precision@5 are kept in the final system; colour re-ranking was explored and is off by default unless the dev sweep selected it.",
+    "Latency is a single-query CPU median (200 retrieval repeats, 6 encoding repeats) and varies by machine."
+  ],
+  "runtime_seconds": 867.0
+}

@@ -1,0 +1,119 @@
+{
+  "name": "Sootra Textile Knowledge Handbook (demo corpus)",
+  "generated_utc": "2026-12-25T17:53:36Z",
+  "disclaimer": "Demo knowledge-base document prepared for the LabhTex AI/ML Engineer assignment (Project 2). Figures and tolerances are illustrative; verify current standards and regulations with a qualified adviser before commercial use.",
+  "documents": 9,
+  "pdf_documents": 7,
+  "txt_documents": 2,
+  "source_chars": 35100,
+  "files": [
+    {
+      "id": "fibre_selection",
+      "number": 1,
+      "filename": "01_fibre_selection_guide.pdf",
+      "title": "Fibre Selection Guide",
+      "subtitle": "Choosing cotton, linen, viscose, wool, silk and synthetics for apparel programmes",
+      "format": "pdf",
+      "bytes": 81431,
+      "pages": 3,
+      "source_chars": 5387,
+      "sha256": "bc845bf9f8343bca7a3fe6923bdb16fe352a5a33317c193e870d990f09be3f92"
+    },
+    {
+      "id": "care_washing",
+      "number": 2,
+      "filename": "02_fabric_care_and_washing.pdf",
+      "title": "Fabric Care and Washing Guide",
+      "subtitle": "Care symbols, washing temperatures, stain first aid and storage for common apparel fibres",
+      "format": "pdf",
+      "bytes": 79207,
+      "pages": 2,
+      "source_chars": 4506,
+      "sha256": "45d9f7f7f9a07e9d17e4a9addcf2e6993d4b087169433de9053290d7f6cd176c"
+    },
+    {
+      "id": "dyeing_printing",
+      "number": 3,
+      "filename": "03_dyeing_printing_colour.pdf",
+      "title": "Dyeing, Printing and Colour Management",
+      "subtitle": "Dye classes, colourfastness, print methods and colour tolerance from lab dip to bulk",
+      "format": "pdf",
+      "bytes": 79536,
+      "pages": 2,
+      "source_chars": 3572,
+      "sha256": "517de892eb78106383613bdd99ff3275f95b61b7d7ec0e81a6914bfeac2aef46"
+    },
+    {
+      "id": "quality_inspection",
+      "number": 4,
+      "filename": "04_quality_inspection_and_defects.pdf",
+      "title": "Quality Inspection and Defect Classification",
+      "subtitle": "Four-point fabric scoring, AQL garment sampling, tolerances and needle detection",
+      "format": "pdf",
+      "bytes": 78375,
+      "pages": 2,
+      "source_chars": 3504,
+      "sha256": "258fe01322038535344b57fc2770449f0b01d8155185b054bda0a6143aa4c2d9"
+    },
+    {
+      "id": "labelling_compliance",
+      "number": 5,
+      "filename": "05_labelling_and_market_compliance.pdf",
+      "title": "Labelling and Market Compliance Notes",
+      "subtitle": "What must appear on the care label, hangtag and carton for the EU, India and the US",
+      "format": "pdf",
+      "bytes": 80127,
+      "pages": 3,
+      "source_chars": 4031,
+      "sha256": "af3351cdc53f48b2518d3a2fbf1cd2f9a57d26eb6bfd14059401a899eb89adef"
+    },
+    {
+      "id": "export_logistics",
+      "number": 6,
+      "filename": "06_export_documentation_and_logistics.pdf",
+      "title": "Export Documentation and Logistics",
+      "subtitle": "Shipping documents, HS codes, Incoterms 2020, lead times and container planning",
+      "format": "pdf",
+      "bytes": 79371,
+      "pages": 2,
+      "source_chars": 3816,
+      "sha256": "3e62ee5682aa64d7aaab8fa5785179f708b6d99b2f07be64aac3c86feb79e018"
+    },
+    {
+      "id": "sustainability_certifications",
+      "number": 7,
+      "filename": "07_sustainability_and_certifications.pdf",
+      "title": "Sustainability Claims and Certifications",
+      "subtitle": "GOTS, STANDARD 100, GRS and RCS thresholds, recycled polyester and claim hygiene",
+      "format": "pdf",
+      "bytes": 78679,
+      "pages": 2,
+      "source_chars": 3370,
+      "sha256": "8cd509f41442f8c70514102eb233fa169eef9ad63ade5aeb1d5805c6ac6a07dc"
+    },
+    {
+      "id": "supplier_onboarding",
+      "number": 8,
+      "filename": "08_supplier_onboarding_and_lead_times.txt",
+      "title": "Supplier Onboarding, Sampling and Lead Times",
+      "subtitle": "From factory audit and RFQ to PP approval, production slots and vendor scorecards",
+      "format": "txt",
+      "bytes": 4670,
+      "pages": 1,
+      "source_chars": 4058,
+      "sha256": "ba6e0dff0768517f9ed10dd6a7b406939523a730a860d35c5f69c0033441d123"
+    },
+    {
+      "id": "glossary",
+      "number": 9,
+      "filename": "09_glossary_and_abbreviations.txt",
+      "title": "Glossary and Abbreviations",
+      "subtitle": "Short definitions of the textile sourcing, quality and trade terms used across the handbook",
+      "format": "txt",
+      "bytes": 3363,
+      "pages": 1,
+      "source_chars": 2856,
+      "sha256": "33aa23aef3f31ca7252b6c95afbfde8a5d00bc3149e3b5692f7ce80475894fa4"
+    }
+  ]
+}
