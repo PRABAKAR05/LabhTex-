@@ -13,7 +13,7 @@ Use an **Oracle Cloud Always Free Ampere A1** instance (ARM64):
 
 | Resource | Always Free allowance | Suggested |
 |---|---|---|
-| Ampere A1 compute | up to 4 OCPU / 24 GB RAM in total | 2 OCPU / 8 GB RAM |
+| Ampere A1 compute | 2 OCPU / 12 GB RAM in total (since 2026) | 2 OCPU / 8–12 GB RAM |
 | Block storage | 200 GB in total | 50 GB boot volume |
 
 Both apps are CPU-only. At runtime Sootra uses roughly 2 GB of RAM and Tantu roughly 2.5–3 GB, so an Always Free 1 GB micro instance is not enough. Linux ARM64 wheels exist for PyTorch, torchvision and FAISS — no GPU is required.
@@ -23,7 +23,7 @@ Both apps are CPU-only. At runtime Sootra uses roughly 2 GB of RAM and Tantu rou
 1. Sign up at <https://www.oracle.com/cloud/free/>. A credit/debit card is required for identity verification, but **Always Free** resources are not charged.
 2. In the Oracle Cloud console, go to **Compute → Instances → Create instance**.
    - **Image:** Ubuntu 24.04 (or 22.04)
-   - **Shape:** `VM.Standard.A1.Flex` (Ampere), e.g. 2 OCPU / 8 GB RAM (up to 4 OCPU / 24 GB within the free allowance)
+   - **Shape:** `VM.Standard.A1.Flex` (Ampere), e.g. 2 OCPU / 8–12 GB RAM (the Always Free Ampere allowance is 2 OCPU + 12 GB RAM in total)
    - **Networking:** assign a public IPv4 address and save/download the SSH key pair
 3. Open the subnet's **Security List → Add Ingress Rules**:
    - Source `0.0.0.0/0`, IP protocol **TCP**, destination port **80**
